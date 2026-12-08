@@ -1,4 +1,4 @@
-module github.com/juliangodesa/aoe2-trainer
+module github.com/co0p/aoe2-trainer
 
 go 1.26.0
 

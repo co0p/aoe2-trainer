@@ -16,6 +16,13 @@ Guidance for AI agents working in this repository.
 - Do only what was asked. Do not add unrequested sections, documents, diagrams, tables, examples, files, or refactors.
 - If something seems missing or useful, ask before adding it.
 
+## Testing
+
+- Work test-first: write the test, run it, confirm it fails for the expected reason, then implement until it passes.
+- Run `go test ./...` and `go vet ./...` from the repository root before finishing.
+- Put tests next to the package they test, in `_test.go` files.
+- Do not hit the network in unit tests; use local fixtures.
+
 ## Docs
 
 - [README.md](README.md) — project goal and user workflow

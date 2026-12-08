@@ -1,6 +1,8 @@
-package aoebuddy
+// Package parser converts aoebuddy HTML pages into build orders.
+package parser
 
 import (
+	"bytes"
 	"fmt"
 	"net/url"
 	"path"
@@ -10,8 +12,27 @@ import (
 
 	"golang.org/x/net/html"
 
-	"github.com/juliangodesa/aoe2-trainer/internal/buildorder"
+	"github.com/co0p/aoe2-trainer/internal/buildorder"
 )
+
+// Parser converts aoebuddy HTML pages into build orders.
+type Parser struct{}
+
+// New returns a Parser.
+func New() *Parser { return &Parser{} }
+
+// Parse reads an HTML page and returns its build order.
+func (p *Parser) Parse(page []byte, sourceURL string) (*buildorder.BuildOrder, error) {
+	doc, err := html.Parse(bytes.NewReader(page))
+	if err != nil {
+		return nil, fmt.Errorf("parse html: %w", err)
+	}
+	source, err := url.Parse(sourceURL)
+	if err != nil {
+		return nil, fmt.Errorf("parse url: %w", err)
+	}
+	return parse(doc, source)
+}
 
 var (
 	popPattern       = regexp.MustCompile(`(?i)(\d+)\s*pop`)

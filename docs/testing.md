@@ -1,3 +1,33 @@
 # Testing
 
-TBD — how the project is tested.
+Tests are the safety net for agentic changes. A change without a test is unverified, and a test that has never failed proves nothing.
+
+## Workflow
+
+1. Write the test first, describing the behaviour that should exist.
+2. Run it and confirm it fails for the expected reason.
+3. Write the smallest implementation that makes it pass.
+4. Rerun the full suite and `go vet`.
+
+## Commands
+
+Run from the repository root:
+
+```sh
+go test ./...
+go vet ./...
+```
+
+## Placement
+
+- Tests live next to the package they test, in `_test.go` files.
+- Test the public behaviour of a package, not its internals, unless the test is in the same package and needs unexported helpers.
+- Parser and extractor tests use local fixtures. Unit tests must not call the network.
+
+## What to test
+
+- Extraction: page markup becomes the expected build order model.
+- Serialisation: the JSON output round-trips and keeps its fields.
+- Future timeline and progression logic: step selection, timing, and drift.
+
+Prefer table-driven tests for input/output cases. A bug fix gets a regression test that fails before the fix.

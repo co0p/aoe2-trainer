@@ -1,5 +1,5 @@
-// Package aoebuddy extracts build orders from aoebuddy.com.
-package aoebuddy
+// Package pagefetch fetches pages over HTTP.
+package pagefetch
 
 import (
 	"context"
@@ -8,18 +8,22 @@ import (
 	"net/http"
 	"net/url"
 	"time"
-
-	"golang.org/x/net/html"
-
-	"github.com/juliangodesa/aoe2-trainer/internal/buildorder"
 )
 
 const maxPageSize = 10 << 20
 
-var client = &http.Client{Timeout: 30 * time.Second}
+// Client fetches aoebuddy pages over HTTP.
+type Client struct {
+	http *http.Client
+}
 
-// Extract fetches the page at rawURL and returns its build order.
-func Extract(ctx context.Context, rawURL string) (*buildorder.BuildOrder, error) {
+// NewClient returns an aoebuddy client.
+func NewClient() *Client {
+	return &Client{http: &http.Client{Timeout: 30 * time.Second}}
+}
+
+// Fetch returns the HTML body of rawURL.
+func (c *Client) Fetch(ctx context.Context, rawURL string) ([]byte, error) {
 	u, err := url.Parse(rawURL)
 	if err != nil {
 		return nil, fmt.Errorf("parse url: %w", err)
@@ -34,7 +38,7 @@ func Extract(ctx context.Context, rawURL string) (*buildorder.BuildOrder, error)
 	}
 	req.Header.Set("User-Agent", "aoe2-trainer/0.1 build-order-extract")
 
-	resp, err := client.Do(req)
+	resp, err := c.http.Do(req)
 	if err != nil {
 		return nil, fmt.Errorf("fetch page: %w", err)
 	}
@@ -44,10 +48,12 @@ func Extract(ctx context.Context, rawURL string) (*buildorder.BuildOrder, error)
 		return nil, fmt.Errorf("fetch page: unexpected status %s", resp.Status)
 	}
 
-	doc, err := html.Parse(io.LimitReader(resp.Body, maxPageSize))
+	body, err := io.ReadAll(io.LimitReader(resp.Body, maxPageSize+1))
 	if err != nil {
-		return nil, fmt.Errorf("parse html: %w", err)
+		return nil, fmt.Errorf("read page: %w", err)
 	}
-
-	return parse(doc, u)
+	if len(body) > maxPageSize {
+		return nil, fmt.Errorf("page exceeds %d bytes", maxPageSize)
+	}
+	return body, nil
 }

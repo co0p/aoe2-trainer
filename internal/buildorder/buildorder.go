@@ -1,10 +1,5 @@
-// Package buildorder defines the build order model shared by all apps.
+// Package buildorder defines the build order domain model.
 package buildorder
-
-import (
-	"encoding/json"
-	"os"
-)
 
 // BuildOrder is the extracted representation of a build order.
 type BuildOrder struct {
@@ -49,14 +44,4 @@ type Move struct {
 	Amount int    `json:"amount"`
 	From   string `json:"from,omitempty"`
 	To     string `json:"to"`
-}
-
-// WriteFile writes a build order as indented JSON.
-func WriteFile(path string, order *BuildOrder) error {
-	data, err := json.MarshalIndent(order, "", "  ")
-	if err != nil {
-		return err
-	}
-	data = append(data, '\n')
-	return os.WriteFile(path, data, 0o644)
 }
