@@ -1,0 +1,31 @@
+# AGENTS.md
+
+Guidance for AI agents working in this repository.
+
+## Communication
+
+- **Never ask multiple-choice questions.** Do not present options as a numbered or bulleted menu, and do not use question/selection UI to force a pick.
+- **Never invent or assume.** Do not guess requirements, APIs, file formats, library behavior, or intent. If something is unclear or underspecified, stop and ask one direct question before acting.
+- Do not pick a default silently. State what you don't know, then ask.
+- Keep messages short and concise. Lead with what you did, then any caveats. No filler, no restating the request.
+- One question at a time, in plain prose.
+- Do not ask for confirmation before routine work (creating files, running builds, committing when asked). Ask only when an action is destructive or irreversible.
+
+## Scope
+
+- Do only what was asked. Do not add unrequested sections, documents, diagrams, tables, examples, files, or refactors.
+- If something seems missing or useful, ask before adding it.
+
+## Docs
+
+- [README.md](README.md) — project goal and user workflow
+- [docs/testing.md](docs/testing.md) — testing approach
+- [docs/architecture.md](docs/architecture.md) — project structure
+- [docs/milestones.md](docs/milestones.md) — planned milestones
+- [docs/adr/README.md](docs/adr/README.md) — architecture decision records
+- [docs/glossary.md](docs/glossary.md) - domain terms used throughout the project
+
+## Links
+
+- `AGENTS.md` is the root document and the only place that links to other documents.
+- Do not add links between any other documents. Refer to another document by its plain path instead.
