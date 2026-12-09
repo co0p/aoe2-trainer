@@ -1,0 +1,27 @@
+// Package gamestate models the observed Age of Empires II game state.
+package gamestate
+
+// Resources is the amount of each resource in the stockpile.
+type Resources struct {
+	Wood  int
+	Food  int
+	Gold  int
+	Stone int
+}
+
+// Villagers is the current villager assignment.
+type Villagers struct {
+	Wood  int
+	Food  int
+	Gold  int
+	Stone int
+	Total int
+	Idle  int
+}
+
+// State is the observed game state.
+type State struct {
+	Resources Resources
+	Villagers Villagers
+	Age       string
+}

@@ -1,0 +1,301 @@
+{
+  "id": "11-2-range-archer-flank-team-game",
+  "name": "2-Range Archer Flank: Team Game",
+  "sourceUrl": "https://aoebuddy.com/build-orders/11-2-range-archer-flank-team-game",
+  "extractedAt": "2026-12-08T10:15:02.750911Z",
+  "author": "Dragonstar",
+  "guideUrl": "https://www.youtube.com/watch?v=icudl14VNUE",
+  "summary": "Follow the 2-Range Archer Flank: Team Game AoE2 build order across 23 executable steps, with population and resource splits.",
+  "target": {
+    "population": 19,
+    "villagers": 18,
+    "feudalTime": "8:25"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send the 6 starting villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 6,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send villagers 7 and 8 to food for 8 on food",
+      "icon": "Sheep",
+      "villagers": 8,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 2,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Lure the first boar early. Scout the front of the base and secure every sheep before pushing all the deer",
+      "icon": "Deer",
+      "villagers": 8,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send villagers 9 through 11 to wood and take the second boar",
+      "icon": "Wood",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 3,
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Villager 12 builds a house, then joins food",
+      "icon": "House",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 1,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Once 100 wood is available, villager 13 builds a mining camp and gathers gold",
+      "icon": "Gold",
+      "villagers": 13,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 9,
+        "gold": 1,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 1,
+          "to": "gold"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send villagers 14 through 18 to food under the Town Center",
+      "icon": "Boar",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 14,
+        "gold": 1,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 5,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Click Feudal Age at 19 population",
+      "icon": "Feudal Age",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 14,
+        "gold": 1,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "During the transition, move villagers from finished hunt to wood until 8 are on wood, including 2 on straggler trees",
+      "icon": "Wood",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 9,
+        "gold": 1,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 5,
+          "from": "food",
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Build a house and a forward-facing Barracks during the Feudal transition; bank roughly 350 wood for the opening",
+      "icon": "Barracks",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 9,
+        "gold": 1,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "On reaching Feudal Age, build 2 Archery Ranges and immediately train 1 Spearman",
+      "icon": "Feudal Age",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 9,
+        "gold": 1,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Drop the Blacksmith almost immediately and send new villagers to gold until 7 are on gold",
+      "icon": "Blacksmith",
+      "villagers": 24,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 9,
+        "gold": 7,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 6,
+          "to": "gold"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Produce Archers and houses continuously, research Fletching and move out with 4 Archers, the Spearman and the starting Scout",
+      "icon": "Fletching",
+      "villagers": 24,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 9,
+        "gold": 7,
+        "stone": 0
+      }
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Skip Double-Bit Axe for now: it prevents simultaneous Villager and two-range Archer production at this timing",
+      "icon": "Double-Bit Axe",
+      "villagers": 24,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 9,
+        "gold": 7,
+        "stone": 0
+      }
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "After reaching 7 on gold, rally new villagers to stragglers until the Mill is affordable, then build toward 8 on berries",
+      "icon": "Mill on berries"
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Keep 7 on gold, reach 8 on berries and seed 7 farms while maintaining two-range Archer production",
+      "icon": "Archer"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "Stop Archer production around 14–15 Archers, build a Market, sell the starting stone and buy only the food needed to click Castle Age",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "During the Castle transition, aim for 13 on gold, keep the initial wood economy, add up to 10 farms, research Double-Bit Axe and Gold Mining, and resume Archer production",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 19,
+      "age": "Feudal Age",
+      "text": "Add a third range only if the mass fell below 15 Archers; the Castle Age target is at least 15 Crossbowmen",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 20,
+      "age": "Castle Age",
+      "text": "On reaching Castle Age, research Crossbowman and Bodkin Arrow, then build a University",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 21,
+      "age": "Castle Age",
+      "text": "Research Wheelbarrow, Ballistics and finally Horse Collar while maintaining two-range Crossbowman production",
+      "icon": "Horse Collar"
+    },
+    {
+      "number": 22,
+      "age": "Castle Age",
+      "text": "Stay on 1 Town Center, build toward 20 farms and preserve 35–40 Crossbowmen before clicking Imperial Age",
+      "icon": "Imperial Age"
+    },
+    {
+      "number": 23,
+      "age": "Imperial Age",
+      "text": "During the Imperial transition, add 2 more ranges, research Thumb Ring and the second Gold Mining upgrade; on arrival get Bracer, Chemistry and Arbalester before adding Town Centers",
+      "icon": "Archery Range"
+    }
+  ]
+}

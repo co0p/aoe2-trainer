@@ -1,6 +1,5 @@
 # 0002 — Use Go as the main language
 
-- Status: Accepted
 - Date: 2026-12-08
 
 ## Context

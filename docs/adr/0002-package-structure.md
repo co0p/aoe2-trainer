@@ -1,6 +1,6 @@
 # 0002 — Go package structure
 
-- Status: Accepted
+- Superseded by: 0006
 - Date: 2026-12-08
 
 ## Context

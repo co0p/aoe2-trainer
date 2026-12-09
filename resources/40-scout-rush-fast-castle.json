@@ -1,0 +1,311 @@
+{
+  "id": "40-scout-rush-fast-castle",
+  "name": "3 Scouts → Fast Castle",
+  "sourceUrl": "https://aoebuddy.com/build-orders/40-scout-rush-fast-castle",
+  "extractedAt": "2026-12-08T10:15:20.634416Z",
+  "author": "Sitaux",
+  "guideUrl": "https://www.youtube.com/watch?v=jS5gr92wg7Y",
+  "summary": "Follow the 3 Scouts → Fast Castle AoE2 build order across 22 executable steps, with population and resource splits.",
+  "target": {
+    "population": 35,
+    "villagers": 20,
+    "feudalTime": "9:40"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Build the 2 starting houses with the initial villagers, then establish the first 6 villagers on sheep under the Town Center",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 6,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send villagers 7 through 9 to wood and build a Lumber Camp",
+      "icon": "Lumber Camp",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 3,
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Villager 10 lures the first boar; finish the current sheep before switching the food villagers",
+      "icon": "Boar",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 1,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send villagers 11 and 12 to food under the Town Center",
+      "icon": "Sheep",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 2,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "At 13 population, take one food villager to build 2 houses, then return it to food",
+      "icon": "House",
+      "villagers": 12
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send the next 4 villagers to berries and build a Mill",
+      "icon": "Mill on berries",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 13,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 4,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Lure the second boar before the first one runs out so food remains under the Town Center",
+      "icon": "Boar"
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Send villager 17 to food and villagers 18 through 20 to wood; seed 1 Dark Age farm and research Loom",
+      "icon": "Loom",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 6,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 3,
+          "to": "wood"
+        },
+        {
+          "amount": 1,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Click Feudal Age at 21 population: 20 villagers plus the starting Scout",
+      "icon": "Feudal Age",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 6,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "During the transition, move 2 food villagers to wood, then build a Barracks and a house",
+      "icon": "Barracks",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 2,
+          "from": "food",
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "age": "Dark Age",
+      "text": "Queue 2 villagers before reaching Feudal and rally them to straggler trees",
+      "icon": "Villager"
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "On reaching Feudal Age, build a Stable with 2 villagers and research Double-Bit Axe and Horse Collar",
+      "icon": "Feudal Age",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Produce exactly 3 new Scouts, then stop Stable production: the starting Scout makes this a group of 4",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Move out as one group, avoid Spearmen and Town Center fire, and use the threat to finish walling your own base",
+      "icon": "Palisade Wall"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Send villagers 21 through 24 to straggler trees and turn them into farmers as soon as each 60 wood is available",
+      "icon": "Farm",
+      "villagers": 24,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 16,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 4,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Stabilize at 10–12 farms; do not buy Bloodlines, Forging or additional Scouts before the Castle click",
+      "icon": "Bloodlines"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "Send villagers 25 through 29 to gold and build a Mining Camp; stop adding farms once roughly 400 food is banked",
+      "icon": "Mining Camp",
+      "villagers": 29,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 16,
+        "gold": 5,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 5,
+          "to": "gold"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Build a Blacksmith with one walling villager and click Castle Age as soon as 800 food and 200 gold are secured",
+      "icon": "Castle Age",
+      "villagers": 29,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 16,
+        "gold": 5,
+        "stone": 0
+      }
+    },
+    {
+      "number": 19,
+      "age": "Feudal Age",
+      "text": "During the Castle transition, move 2–3 exhausted hunt or berry villagers to wood, reach 6 on gold and keep the rest on farms",
+      "icon": "Wood",
+      "villagers": 29,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 13,
+        "gold": 6,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 2,
+          "from": "food",
+          "to": "wood"
+        },
+        {
+          "amount": 1,
+          "from": "food",
+          "to": "gold"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "age": "Feudal Age",
+      "text": "Add the second Stable during the transition only if you can still queue a Knight immediately on reaching Castle Age",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 21,
+      "age": "Castle Age",
+      "text": "On reaching Castle Age, queue the first Knight immediately; add Bloodlines after the first units rather than delaying the initial power spike",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 22,
+      "age": "Castle Age",
+      "text": "Use the surviving Scouts for vision and surrounds while the Knights raid; add a Town Center only after military production is stable",
+      "icon": "Scout Cavalry"
+    }
+  ]
+}

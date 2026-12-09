@@ -1,0 +1,226 @@
+{
+  "id": "12-fast-castle-boom",
+  "name": "27-pop Fast Castle Boom",
+  "sourceUrl": "https://aoebuddy.com/build-orders/12-fast-castle-boom",
+  "extractedAt": "2026-12-08T10:14:39.786787Z",
+  "author": "Morley Games",
+  "guideUrl": "https://www.youtube.com/watch?v=Ae2k3ah1mRA",
+  "summary": "An economic route for closed maps such as Arena: 26 villagers plus the Scout when advancing to Feudal, then two more villagers before Castle Age. The goal is three working Town Centers, not just three buildings.",
+  "target": {
+    "population": 2,
+    "villagers": 26,
+    "feudalTime": "11:45"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Build the 2 starting houses, then place the first 6 villagers on sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 6,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send villagers 7 through 10 to wood and build a Lumber Camp",
+      "icon": "Lumber Camp",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 4,
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Villager 11 lures the first boar",
+      "icon": "Boar",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 1,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "The next villager builds 2 houses and a Mill, then the next 4 join it for 5 on berries",
+      "icon": "Mill on berries",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 5,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send the next 2 villagers to food under the Town Center and lure the second boar before the first expires",
+      "icon": "Boar",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 2,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send the next 5 villagers to a second woodline and build a second Lumber Camp",
+      "icon": "Lumber Camp",
+      "villagers": 23,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 5,
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send the final 3 Dark Age villagers to gold and build a Mining Camp",
+      "icon": "Mining Camp",
+      "villagers": 26,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 14,
+        "gold": 3,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 3,
+          "to": "gold"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Research Loom, then click Feudal at 27 population. On a fully closed map, skip Loom to save roughly 25 seconds",
+      "icon": "Loom",
+      "villagers": 26,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 14,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Transition to Feudal",
+      "text": "During the transition, turn 4 food villagers into farmers; the last 3 sheep villagers farm as the sheep expire",
+      "icon": "Farm",
+      "villagers": 26,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 14,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Feudal Age",
+      "text": "Queue 2 Feudal villagers to wood. Build the Market with 2 lumberjacks and the Blacksmith with 1 so both complete together",
+      "icon": "Blacksmith",
+      "villagers": 28,
+      "villagerSplit": {
+        "wood": 11,
+        "food": 14,
+        "gold": 3,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 2,
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Click Castle Age immediately when both buildings and the 2 villagers complete",
+      "icon": "Castle Age",
+      "villagers": 28,
+      "villagerSplit": {
+        "wood": 11,
+        "food": 14,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Transition to Castle",
+      "text": "Wall vulnerable entrances during the Castle transition, especially on an open map",
+      "icon": "Palisade Wall"
+    },
+    {
+      "number": 13,
+      "age": "Castle Age",
+      "text": "On reaching Castle Age, place 2 additional Town Centers immediately, one on a strong woodline and one covering gold, stone or another key resource",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 14,
+      "age": "Castle Age",
+      "text": "Keep all 3 Town Centers producing and grow toward 100–120 villagers before committing to a large late-game army",
+      "icon": "Villager",
+      "villagers": 100
+    }
+  ]
+}

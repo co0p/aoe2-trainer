@@ -1,3 +1,0 @@
-# Milestones
-
-TBD — planned milestones.

@@ -1,0 +1,241 @@
+{
+  "id": "02-1-stable-scouts",
+  "name": "Scout Rush",
+  "sourceUrl": "https://aoebuddy.com/build-orders/02-1-stable-scouts",
+  "extractedAt": "2026-12-08T10:12:10.393583Z",
+  "author": "Sitaux",
+  "guideUrl": "https://www.youtube.com/watch?v=jS5gr92wg7Y",
+  "summary": "A starting point for learning pressure on open maps such as Arabia. Advance with 20 villagers and the starting Scout, then use one Stable. Find exposed resources before moving out.",
+  "target": {
+    "population": 21,
+    "villagers": 20,
+    "feudalTime": "9:40"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Build the 2 starting houses with the initial villagers, then establish the first 6 villagers on sheep under the Town Center",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 6,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send villagers 7 through 9 to wood and build a Lumber Camp",
+      "icon": "Lumber Camp",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 3,
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Villager 10 lures the first boar; finish the current sheep before switching the food villagers",
+      "icon": "Boar",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 1,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send villagers 11 and 12 to food under the Town Center",
+      "icon": "Sheep",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 2,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "At 13 population, take one food villager to build 2 houses, then return it to food",
+      "icon": "House",
+      "villagers": 12
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send the next 4 villagers to berries and build a Mill",
+      "icon": "Mill on berries",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 13,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 4,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Lure the second boar before the first one runs out so food remains under the Town Center",
+      "icon": "Boar"
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Send villager 17 to food and villagers 18 through 20 to wood; seed 1 Dark Age farm and research Loom",
+      "icon": "Loom",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 6,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 3,
+          "to": "wood"
+        },
+        {
+          "amount": 1,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Click Feudal Age at 21 population: 20 villagers plus the starting Scout",
+      "icon": "Feudal Age",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 6,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "During the transition, move 2 food villagers to wood, then build a Barracks and a house",
+      "icon": "Barracks",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 2,
+          "from": "food",
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "age": "Dark Age",
+      "text": "Queue 2 villagers before reaching Feudal and rally them to straggler trees",
+      "icon": "Villager"
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "On reaching Feudal Age, build a Stable with 2 villagers and research Double-Bit Axe and Horse Collar",
+      "icon": "Feudal Age",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Produce villagers and Scouts continuously, turning straggler villagers into farmers as wood allows",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Move out with 4 Scouts; add more only when they can create damage or win the Scout war",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Use one villager per gap to finish the walls while the Scout group applies pressure",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "At roughly 400 banked food, stop adding farms and rally new villagers to gold",
+      "icon": "Gold"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "Build a Mining Camp and a Blacksmith, then click Castle Age once 200 gold and 800 food are secured",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "During the Castle transition, refresh the Lumber Camp, add a second Stable and research Bloodlines when affordable",
+      "icon": "Bloodlines"
+    },
+    {
+      "number": 19,
+      "age": "Castle Age",
+      "text": "On reaching Castle Age, make the first Knights and add a Town Center on a strong woodline",
+      "icon": "Castle Age"
+    }
+  ]
+}

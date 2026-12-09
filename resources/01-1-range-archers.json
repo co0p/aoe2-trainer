@@ -1,0 +1,296 @@
+{
+  "id": "01-1-range-archers",
+  "name": "1-Range Archers",
+  "sourceUrl": "https://aoebuddy.com/build-orders/01-1-range-archers",
+  "extractedAt": "2026-12-08T10:14:25.594289Z",
+  "author": "Survivalist",
+  "guideUrl": "https://www.youtube.com/watch?v=9dYOn2oiTgU",
+  "summary": "Follow the 1-Range Archers AoE2 build order across 21 executable steps, with population and resource splits.",
+  "target": {
+    "population": 20,
+    "villagers": 19,
+    "feudalTime": "9:15"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 6,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send 3 villagers to wood",
+      "icon": "Wood",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 3,
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 1,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send 1 vil to make house then mill on berries",
+      "icon": "Mill on berries",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 1,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "[Recommended] Lure deer with your scout once you've found all your sheep",
+      "icon": "Deer"
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Next 6 vils to hunt under TC (get the second boar during this time)",
+      "icon": "Boar",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 6,
+          "to": "food"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send 2 villagers to wood",
+      "icon": "Wood",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 2,
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Research Loom",
+      "icon": "Loom"
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 9:15)",
+      "icon": "Feudal Age",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Feudal Age",
+      "text": "Move 5 vils from under TC and make a lumber camp on a second woodline",
+      "icon": "Lumber Camp",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 5,
+          "from": "food",
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Move 2 vils from under TC and send them to straggler trees",
+      "icon": "Wood",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 2,
+          "from": "food",
+          "to": "wood"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Move 1 vil from under TC and make a house \u003ebarracks \u003eback to food",
+      "icon": "Barracks",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Move 2 vils from under TC and make a mining camp on the gold",
+      "icon": "Mining Camp",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 5,
+        "gold": 2,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 2,
+          "from": "food",
+          "to": "gold"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Get Double-Bit Axe (we will skip Horse Collar for now)",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Make a range and start producing archers asap",
+      "icon": "Archer"
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Send 2 villagers to gold",
+      "icon": "Gold",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 5,
+        "gold": 4,
+        "stone": 0
+      },
+      "moves": [
+        {
+          "amount": 2,
+          "to": "gold"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "Make a blacksmith and get Fletching when you can afford it",
+      "icon": "Fletching"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "[Optional] Make 1-4 spears if you are scared of enemy scouts",
+      "icon": "Spearman"
+    },
+    {
+      "number": 19,
+      "age": "Feudal Age",
+      "text": "Move 4 more vils from TC to berries (5 total on berries)",
+      "icon": "Mill on berries",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 5,
+        "gold": 4,
+        "stone": 0
+      }
+    },
+    {
+      "number": 20,
+      "age": "Feudal Age",
+      "text": "Start making farms as soon as you have the wood for it",
+      "icon": "Farm"
+    },
+    {
+      "number": 21,
+      "age": "Feudal Age",
+      "text": "Start walling with 2-3 vils using a mix of houses and palisades",
+      "icon": "Palisade Wall"
+    }
+  ]
+}

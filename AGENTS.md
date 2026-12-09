@@ -7,6 +7,7 @@ Guidance for AI agents working in this repository.
 - **Never ask multiple-choice questions.** Do not present options as a numbered or bulleted menu, and do not use question/selection UI to force a pick.
 - **Never invent or assume.** Do not guess requirements, APIs, file formats, library behavior, or intent. If something is unclear or underspecified, stop and ask one direct question before acting.
 - Do not pick a default silently. State what you don't know, then ask.
+- **Follow the order of the user's commands.** If a message asks for several steps, execute them in the order written. Do not skip, merge, or reorder them. Finish and report one step before starting the next. For example, "research x, write a doc, then refactor" means do the research, then create the doc, then refactor.
 - Keep messages short and concise. Lead with what you did, then any caveats. No filler, no restating the request.
 - One question at a time, in plain prose.
 - Do not ask for confirmation before routine work (creating files, running builds, committing when asked). Ask only when an action is destructive or irreversible.
@@ -27,7 +28,10 @@ Guidance for AI agents working in this repository.
 
 - [README.md](README.md) — project goal and user workflow
 - [docs/testing.md](docs/testing.md) — testing approach
+- [docs/coding.md](docs/coding.md) — system metaphor, domain language, and review checklist
 - [docs/architecture.md](docs/architecture.md) — project structure
+- [docs/build.md](docs/build.md) — build commands and output
+- [docs/observability.md](docs/observability.md) — logging and status output
 - [docs/milestones.md](docs/milestones.md) — planned milestones
 - [docs/adr/README.md](docs/adr/README.md) — architecture decision records
 - [docs/glossary.md](docs/glossary.md) - domain terms used throughout the project
