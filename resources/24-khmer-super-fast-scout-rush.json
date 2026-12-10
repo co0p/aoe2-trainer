@@ -1,0 +1,158 @@
+{
+  "id": "24-khmer-super-fast-scout-rush",
+  "name": "Khmer 18-pop Fast Scouts → Knights",
+  "sourceUrl": "https://aoebuddy.com/build-orders/24-khmer-super-fast-scout-rush",
+  "extractedAt": "2026-12-10T09:10:58.561973Z",
+  "author": "St4rk",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=hL3spWaAgYw",
+  "summary": "Follow the Khmer 18-pop Fast Scouts → Knights AoE2 build order across 13 executable steps, with population and resource splits.",
+  "target": {
+    "population": 18,
+    "villagers": 17,
+    "feudalTime": "8:00"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Place the first 6 villagers on sheep; the Khmer opening deliberately delays the Lumber Camp",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Build a Mill and establish 4 villagers on berries while the remaining villagers stay on sheep and boar",
+      "icon": "Mill on berries",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Lure both boars and keep almost every new villager on food until the click; this version does not require deer",
+      "icon": "Deer"
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send the final 2 Dark Age villagers to wood and click Feudal at 18 population",
+      "icon": "Feudal Age",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Transition to Feudal",
+      "text": "During the transition, move villagers aggressively to wood until 9 are chopping and leave about 5 finishing food under the Town Center",
+      "icon": "Wood",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 5,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Feudal Age",
+      "text": "Build the delayed Lumber Camp, then use 2–3 villagers to place the Stable immediately on reaching Feudal",
+      "icon": "Stable",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 5,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Feudal Age",
+      "text": "Research Double-Bit Axe and produce the first 4 Scouts continuously; the group should reach the opponent before 11:00",
+      "icon": "Double-Bit Axe",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Feudal Age",
+      "text": "Research Horse Collar after the first Scout queue, then seed farms continuously while maintaining roughly 10 on wood",
+      "icon": "Horse Collar",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Feudal Age",
+      "text": "Continue toward 8 Scouts only if they can still raid or win map control; use houses to protect the key resources",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 10,
+      "age": "Feudal Age",
+      "text": "When berries expire, send 4 foragers to gold and turn the rest of the food economy into farms",
+      "icon": "Gold",
+      "villagers": 26,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 12,
+        "gold": 4,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Grow toward 18–20 farms, research Wheelbarrow around 16–17 farms, and take Bloodlines when the Scouts will keep fighting",
+      "icon": "Wheelbarrow",
+      "villagers": 34,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 20,
+        "gold": 4,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Click Castle Age directly, Khmer need no Blacksmith or Market, then add a second Stable during the transition",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 13,
+      "age": "Castle Age",
+      "text": "On reaching Castle Age, upgrade Light Cavalry if the Scouts survived and produce Knights from 2 Stables; add Town Centers only after military production is secure",
+      "icon": "Castle Age"
+    }
+  ]
+}

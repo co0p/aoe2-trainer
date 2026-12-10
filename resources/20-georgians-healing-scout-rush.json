@@ -1,0 +1,113 @@
+{
+  "id": "20-georgians-healing-scout-rush",
+  "name": "Georgians 17-pop Fast Scout Rush",
+  "sourceUrl": "https://aoebuddy.com/build-orders/20-georgians-healing-scout-rush",
+  "extractedAt": "2026-12-10T09:10:56.783811Z",
+  "author": "Survivalist",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=3l2rqXQdt-4",
+  "summary": "Follow the Georgians 17-pop Fast Scout Rush AoE2 build order across 9 executable steps, with population and resource splits.",
+  "target": {
+    "population": 17,
+    "villagers": 16,
+    "feudalTime": "7:35"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Put every villager on food until the Feudal click. Bring in boar immediately, push every deer, remember the house and add the Mill",
+      "icon": "Deer",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 16,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Use the Town Center to kill the first boar quickly. Letting a sheep decay is acceptable because the entire timing is limited by immediate food",
+      "icon": "Boar"
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Click Feudal at 17 population with 16 villagers and no Loom as soon as 500 food is available",
+      "icon": "Loom",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 16,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Transition to Feudal",
+      "text": "During the transition, move 10 villagers to wood: roughly 4 at the Mule Cart or woodline and 6 on straggler trees near the Town Center",
+      "icon": "Wood",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Transition to Feudal",
+      "text": "Collect roughly 425 wood for the Barracks, Stable, house and Double-Bit Axe. Build the Barracks during the transition",
+      "icon": "Double-Bit Axe",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Feudal Age",
+      "text": "On reaching Feudal, build the Stable and house and queue Scouts immediately. Double-Bit Axe is valuable but must not delay Scout production",
+      "icon": "Double-Bit Axe",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Feudal Age",
+      "text": "Shift-queue the temporary straggler villagers back to food. Whenever 60 wood is available, seed another farm while Scouts keep producing",
+      "icon": "Scout Cavalry",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Feudal Age",
+      "text": "Exploit regeneration: attack a selected villager, then shift-queue the Scouts away so they disengage while attention returns to the economy",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 9,
+      "age": "Feudal Age",
+      "text": "Against Militia or archers, add an Archery Range and choose archers or skirmishers; otherwise continue Scouts and add Horse Collar later",
+      "icon": "Horse Collar"
+    }
+  ]
+}

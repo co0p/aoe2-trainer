@@ -7,7 +7,7 @@ went wrong. Messages must be useful without reading the source.
 
 - Log every error. Do not discard an error with `_` or an empty `continue`.
 - Write errors in human-readable language: say what failed and include the
-  underlying cause. For example: `could not read the game screen: no digits`.
+  underlying cause. For example: `could not read the telemetry data: no complete snapshot`.
 - Keep the `aoe2-trainer:` prefix so the source is clear in a busy terminal.
 - Send errors to standard error and status updates to standard output.
 - Do not repeat the same error on every polling tick. Log it once, then log it
@@ -18,10 +18,11 @@ went wrong. Messages must be useful without reading the source.
 Tell the user where the process is at each meaningful transition:
 
 - selecting and loading the build order
+- waiting for the telemetry data file
+- build order started
 - waiting for the game window
-- waiting for the start command
 - opening the hint overlay
-- tracking the game screen
+- tracking the telemetry data
 - the current step when it changes
 - build order complete
 - build order stopped

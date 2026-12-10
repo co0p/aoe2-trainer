@@ -10,6 +10,7 @@ type BuildOrder struct {
 	SourceURL   string    `json:"sourceUrl"`
 	ExtractedAt time.Time `json:"extractedAt"`
 	Author      string    `json:"author,omitempty"`
+	Signature   bool      `json:"signature,omitempty"`
 	GuideURL    string    `json:"guideUrl,omitempty"`
 	Summary     string    `json:"summary,omitempty"`
 	Target      Target    `json:"target"`
@@ -31,7 +32,6 @@ type Step struct {
 	Icon          string         `json:"icon,omitempty"`
 	Villagers     *int           `json:"villagers,omitempty"`
 	VillagerSplit *VillagerSplit `json:"villagerSplit,omitempty"`
-	Moves         []Move         `json:"moves,omitempty"`
 }
 
 // VillagerSplit is the villager count assigned to each resource at a step.
@@ -40,11 +40,4 @@ type VillagerSplit struct {
 	Food  int `json:"food"`
 	Gold  int `json:"gold"`
 	Stone int `json:"stone"`
-}
-
-// Move is a villager reassignment between resources.
-type Move struct {
-	Amount int    `json:"amount"`
-	From   string `json:"from,omitempty"`
-	To     string `json:"to"`
 }

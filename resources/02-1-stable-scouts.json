@@ -2,7 +2,7 @@
   "id": "02-1-stable-scouts",
   "name": "Scout Rush",
   "sourceUrl": "https://aoebuddy.com/build-orders/02-1-stable-scouts",
-  "extractedAt": "2026-12-08T10:12:10.393583Z",
+  "extractedAt": "2026-12-10T09:10:51.934317Z",
   "author": "Sitaux",
   "guideUrl": "https://www.youtube.com/watch?v=jS5gr92wg7Y",
   "summary": "A starting point for learning pressure on open maps such as Arabia. Advance with 20 villagers and the starting Scout, then use one Stable. Find exposed resources before moving out.",
@@ -23,13 +23,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 6,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 2,
@@ -42,13 +36,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 3,
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 3,
@@ -61,13 +49,7 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 1,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 4,
@@ -80,13 +62,7 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 2,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 5,
@@ -106,13 +82,7 @@
         "food": 13,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 4,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 7,
@@ -131,17 +101,7 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 3,
-          "to": "wood"
-        },
-        {
-          "amount": 1,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 9,
@@ -167,14 +127,7 @@
         "food": 12,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 2,
-          "from": "food",
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 11,

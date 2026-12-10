@@ -40,7 +40,7 @@ func (t *Tracker) Previous() (buildorder.Step, bool) {
 }
 
 // Update advances to the first step whose target villager count is above the
-// observed total. It never moves backwards, so an OCR misread cannot rewind the
+// observed total. It never moves backwards, so a bad count cannot rewind the
 // build order.
 func (t *Tracker) Update(totalVillagers int) bool {
 	next := selectStep(t.steps, totalVillagers)

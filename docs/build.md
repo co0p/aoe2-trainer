@@ -36,6 +36,6 @@ make clean
 ## Apps
 
 - `build-order-extract` — fetches a build order page and writes the JSON to `resources/`.
-- `aoe2-trainer` — asks for a build order and waits for the game to start.
-- `aoe2-trainer-mod` — asks for a build order and tracks an XS telemetry snapshot.
+- `aoe2-trainer` — asks for a build order, waits for the `.xsdat` telemetry file, and runs the overlay. Run it as `./bin/aoe2-trainer <snapshot.xsdat>`. Stop it with Ctrl+C.
+- `install` — finds the Age of Empires II install and profile, copies the telemetry script, and creates the Trainer Telemetry local mod. Run it as `./bin/install`.
 - `xsdata-dump` — prints the latest snapshot from an `.xsdat` file.

@@ -1,0 +1,186 @@
+{
+  "id": "06-cuman-2-tc-boom",
+  "name": "Cuman 22-pop Feudal 2-TC Boom",
+  "sourceUrl": "https://aoebuddy.com/build-orders/06-cuman-2-tc-boom",
+  "extractedAt": "2026-12-10T09:10:53.271676Z",
+  "author": "St4rk",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=2eSZvky3hEw",
+  "summary": "Follow the Cuman 22-pop Feudal 2-TC Boom AoE2 build order across 14 executable steps, with population and resource splits.",
+  "target": {
+    "population": 22,
+    "villagers": 21,
+    "feudalTime": "9:40"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Build 2 houses, then place the first 6 villagers on sheep or herdables",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send the next 3 villagers to wood and build a Lumber Camp",
+      "icon": "Lumber Camp",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send one more villager to wood, then lure the first boar with a food villager",
+      "icon": "Boar",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Build a house and Mill, then establish 4 villagers on berries",
+      "icon": "Mill on berries",
+      "villagers": 14,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Keep adding villagers to hunt until 10 gather under the Town Center; lure the second boar around 150 food on the first",
+      "icon": "Boar",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send the remaining villagers to wood, then move 2 hunters to wood so the transition starts with 9 on wood and 12 on food",
+      "icon": "Wood",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Click Feudal Age at 22 population. Do not seed Dark Age farms; save the wood for the Town Center and research Loom only if the boar lure is unsafe",
+      "icon": "Feudal Age",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Transition to Feudal",
+      "text": "Before reaching Feudal, select 5 food villagers and 5 wood villagers for the second Town Center; leave 4 lumberjacks working",
+      "icon": "town_center",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Feudal Age",
+      "text": "On reaching Feudal, place the second Town Center immediately and research Double-Bit Axe and Horse Collar",
+      "icon": "Double-Bit Axe",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Feudal Age",
+      "text": "Never idle either Town Center. Reach 12 food villagers first, 8 farmers plus 4 foragers, then spend every 60 wood on another farm",
+      "icon": "Farm",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Grow to 20–22 food villagers, replacing exhausted berries with farms; keep the rest on wood and build houses early",
+      "icon": "Farm",
+      "villagers": 31,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 22,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "After 22 food villagers, send about 5 villagers to gold and build a Market plus Blacksmith while both Town Centers keep producing",
+      "icon": "Blacksmith",
+      "villagers": 36,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 22,
+        "gold": 5,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Click Castle Age around 17:30 with roughly 51 villagers; continue producing from the other Town Center during the research",
+      "icon": "Castle Age",
+      "villagers": 51
+    },
+    {
+      "number": 14,
+      "age": "Castle Age",
+      "text": "Choose the follow-up from the game: add 1–2 Town Centers for a pure boom, or convert the Feudal lead into Castle Age military",
+      "icon": "Castle Age"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": "33-scouts-into-skirms",
+  "name": "Scouts → Skirmishers",
+  "sourceUrl": "https://aoebuddy.com/build-orders/33-scouts-into-skirms",
+  "extractedAt": "2026-12-10T09:11:01.464999Z",
+  "author": "Morley Games",
+  "guideUrl": "https://www.youtube.com/watch?v=Ap-j_hbr7h0",
+  "summary": "Follow the Scouts → Skirmishers AoE2 build order across 28 executable steps, with population and resource splits.",
+  "target": {
+    "population": 18,
+    "villagers": 18,
+    "feudalTime": "8:50"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send 2 villagers to wood",
+      "icon": "Wood",
+      "villagers": 8,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send 1 vil to hunt under TC",
+      "icon": "Boar",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "1 to make a house then mill",
+      "icon": "House",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "1 to get second boar",
+      "icon": "Boar",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "[Recommended] Lure deer with scout once you've found all sheep",
+      "icon": "Deer"
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Send 6 vils to hunt under TC",
+      "icon": "Boar",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 16,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Research Loom",
+      "icon": "Loom"
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 8:50)",
+      "icon": "Feudal Age",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 16,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Move 6 vils from hunt to wood until you have 8 on one lumber camp",
+      "icon": "Wood",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Move 4 vils from hunt to berries",
+      "icon": "Mill on berries",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Send 2 vils from hunt to make barracks and a house",
+      "icon": "Barracks",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Make a stable with 2 villagers and then wall your base with them or send them to wood",
+      "icon": "Stable"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Research Double-Bit Axe",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "[Optional] Get Horse Collar",
+      "icon": "Horse Collar"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "Vils from TC go to hunt or straggler trees",
+      "icon": "Wood"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Make scouts",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 19,
+      "age": "Feudal Age",
+      "text": "Start making farms as soon as you can afford them",
+      "icon": "Farm"
+    },
+    {
+      "number": 20,
+      "age": "Feudal Age",
+      "text": "NOTE: Make the range pretty quickly after spotting the opponent going for archers",
+      "icon": "Archer"
+    },
+    {
+      "number": 21,
+      "age": "Feudal Age",
+      "text": "Send 2 villagers from TC or stragglers to woodline",
+      "icon": "Wood"
+    },
+    {
+      "number": 22,
+      "age": "Feudal Age",
+      "text": "Start making skirm",
+      "icon": "Skirmisher"
+    },
+    {
+      "number": 23,
+      "age": "Feudal Age",
+      "text": "NOTE: You can keep making scouts or cut production, depending on the situation. Keep making farms until about 13-15",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 24,
+      "age": "Feudal Age",
+      "text": "Make a blacksmith and get Fletching and armor ASAP",
+      "icon": "Fletching"
+    },
+    {
+      "number": 25,
+      "age": "Feudal Age",
+      "text": "When berries run out, send villagers to another woodline and make a 2nd lumber camp",
+      "icon": "Mill on berries"
+    },
+    {
+      "number": 26,
+      "age": "Feudal Age",
+      "text": "Once you have enough farms, go to gold with 6 villagers and make a mining camp",
+      "icon": "Mining Camp"
+    },
+    {
+      "number": 27,
+      "age": "Feudal Age",
+      "text": "Get Wheelbarrow",
+      "icon": "Wheelbarrow"
+    },
+    {
+      "number": 28,
+      "age": "Feudal Age",
+      "text": "Any New vils go to farms",
+      "icon": "Farm"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": "37-scout-rush-ciskhan",
+  "name": "Scout Rush 18 pop chicken",
+  "sourceUrl": "https://aoebuddy.com/build-orders/37-scout-rush-ciskhan",
+  "extractedAt": "2026-12-10T09:11:02.763342Z",
+  "author": "Ciskhan",
+  "guideUrl": "https://www.youtube.com/watch?v=MDk-KyJwa1M",
+  "summary": "Follow the Scout Rush 18 pop chicken AoE2 build order across 21 executable steps, with population and resource splits.",
+  "target": {
+    "population": 19,
+    "villagers": 18,
+    "feudalTime": "8:50"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send the first 6 villagers to sheep or buffalo under the Town Center",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Use your starting animals to extend vision, then scout the opponent as soon as your boars and extra food are found",
+      "icon": "Sheep"
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send villager 7 to build a mill by the chickens, then gather chicken",
+      "icon": "Food",
+      "villagers": 7,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send villager 8 and one villager from under the Town Center to the chickens; keep 3 villagers on the same chicken",
+      "icon": "Food",
+      "villagers": 8,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send villagers 9 and 10 to wood",
+      "icon": "Wood",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Build a house with one chicken villager and use it as part of your wall",
+      "icon": "House",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Use villager 11 to lure the first boar",
+      "icon": "Boar",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Send villagers 12 through 16 to food under the Town Center",
+      "icon": "Boar",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "After the house, build one lumber camp with the 2 wood villagers and place both on the same side",
+      "icon": "Lumber Camp",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Lure the second boar when the first has roughly 150 food remaining",
+      "icon": "Boar"
+    },
+    {
+      "number": 11,
+      "age": "Dark Age",
+      "text": "Send villagers 17 and 18 to wood, then research Loom",
+      "icon": "Loom",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Dark Age",
+      "text": "Click Feudal Age at 19 population: 18 villagers plus the starting scout",
+      "icon": "Feudal Age",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Dark Age",
+      "text": "During the transition, move 4 food villagers to wood for an 8 wood / 10 food split",
+      "icon": "Wood",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 14,
+      "age": "Dark Age",
+      "text": "Start the barracks around 60% of the Feudal transition; use 2 villagers if you are late",
+      "icon": "Barracks",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 15,
+      "age": "Dark Age",
+      "text": "Keep adding houses as part of your wall and protect exposed production buildings from early pressure",
+      "icon": "House"
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "As Feudal Age completes, build the stable with the 2 closest food villagers",
+      "icon": "Feudal Age",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "Produce scouts continuously and make the first Spearman; add more spears if the opponent also opens scouts",
+      "icon": "Spearman"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Research Double-Bit Axe first, then Horse Collar when the economy allows it",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 19,
+      "age": "Feudal Age",
+      "text": "Send new villagers to berries until you have 5 there; use 6 if you want food faster",
+      "icon": "Mill on berries"
+    },
+    {
+      "number": 20,
+      "age": "Feudal Age",
+      "text": "Seed farms after the eco upgrades; keep scouting and add a quick range if the enemy opening makes pure scouts unsafe",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 21,
+      "age": "Feudal Age",
+      "text": "Around 11 minutes, send most new villagers to wood to sustain farms; shift-queue them onto a tree to prevent idle time",
+      "icon": "Wood"
+    }
+  ]
+}

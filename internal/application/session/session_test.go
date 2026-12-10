@@ -28,13 +28,13 @@ func TestGuideAdvancesHintOnGameState(t *testing.T) {
 
 	var mu sync.Mutex
 	calls := 0
-	readState := func([]byte) (gamestate.State, error) {
+	readState := func() (gamestate.State, error) {
 		mu.Lock()
 		defer mu.Unlock()
 		calls++
 		switch calls {
 		case 1:
-			return gamestate.State{}, errors.New("ocr failed")
+			return gamestate.State{}, errors.New("read failed")
 		case 2:
 			return gamestate.State{Villagers: gamestate.Villagers{Total: 3}}, nil
 		case 3:
@@ -43,7 +43,6 @@ func TestGuideAdvancesHintOnGameState(t *testing.T) {
 			return gamestate.State{Villagers: gamestate.Villagers{Total: 9}}, nil
 		}
 	}
-	capture := func() ([]byte, error) { return []byte("frame"), nil }
 
 	images := make(chan []byte, 4)
 	writer := recordingHintWriter{images: images}
@@ -52,7 +51,7 @@ func TestGuideAdvancesHintOnGameState(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Capture: capture, Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond)
 	}()
 
 	for i := 0; i < 2; i++ {
@@ -82,14 +81,13 @@ func TestGuideAlertsOnSplitMismatch(t *testing.T) {
 	tracker := progression.New(steps)
 
 	calls := 0
-	readState := func([]byte) (gamestate.State, error) {
+	readState := func() (gamestate.State, error) {
 		calls++
 		if calls == 1 {
 			return gamestate.State{Villagers: gamestate.Villagers{Total: 3}}, nil
 		}
 		return gamestate.State{Villagers: gamestate.Villagers{Food: 3, Total: 3}}, nil
 	}
-	capture := func() ([]byte, error) { return []byte("frame"), nil }
 
 	images := make(chan []byte, 4)
 	writer := recordingHintWriter{images: images}
@@ -98,7 +96,7 @@ func TestGuideAlertsOnSplitMismatch(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Capture: capture, Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond)
 	}()
 
 	for i := 0; i < 2; i++ {
@@ -125,7 +123,7 @@ func TestGuideCompletesBuildOrder(t *testing.T) {
 	tracker := progression.New(steps)
 
 	calls := 0
-	readState := func([]byte) (gamestate.State, error) {
+	readState := func() (gamestate.State, error) {
 		calls++
 		switch {
 		case calls == 1:
@@ -136,7 +134,6 @@ func TestGuideCompletesBuildOrder(t *testing.T) {
 			return gamestate.State{Villagers: gamestate.Villagers{Total: 10}}, nil
 		}
 	}
-	capture := func() ([]byte, error) { return []byte("frame"), nil }
 
 	images := make(chan []byte, 4)
 	writer := recordingHintWriter{images: images}
@@ -145,7 +142,7 @@ func TestGuideCompletesBuildOrder(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Capture: capture, Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond)
 	}()
 
 	var last []byte
@@ -186,10 +183,9 @@ func TestGuideReportsCurrentStep(t *testing.T) {
 	}
 	tracker := progression.New(steps)
 
-	readState := func([]byte) (gamestate.State, error) {
+	readState := func() (gamestate.State, error) {
 		return gamestate.State{Villagers: gamestate.Villagers{Total: 6}}, nil
 	}
-	capture := func() ([]byte, error) { return []byte("frame"), nil }
 
 	images := make(chan []byte, 4)
 	writer := recordingHintWriter{images: images}
@@ -199,7 +195,7 @@ func TestGuideReportsCurrentStep(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Capture: capture, Read: readState, Label: "game screen"}, writer, &out, io.Discard, time.Millisecond)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, &out, io.Discard, time.Millisecond)
 	}()
 
 	select {
@@ -220,10 +216,9 @@ func TestGuideReportsCurrentStep(t *testing.T) {
 func TestGuideLogsReadErrorOnce(t *testing.T) {
 	tracker := progression.New([]buildorder.Step{{Number: 1}})
 
-	readState := func([]byte) (gamestate.State, error) {
-		return gamestate.State{}, errors.New("ocr failed")
+	readState := func() (gamestate.State, error) {
+		return gamestate.State{}, errors.New("read failed")
 	}
-	capture := func() ([]byte, error) { return []byte("frame"), nil }
 
 	writer := recordingHintWriter{images: make(chan []byte, 1)}
 
@@ -232,14 +227,14 @@ func TestGuideLogsReadErrorOnce(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Capture: capture, Read: readState, Label: "game screen"}, writer, io.Discard, &errOut, time.Millisecond)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, &errOut, time.Millisecond)
 	}()
 
 	time.Sleep(20 * time.Millisecond)
 	cancel()
 	<-done
 
-	const want = "could not read the game screen: ocr failed"
+	const want = "could not read the game screen: read failed"
 	got := errOut.String()
 	if !strings.Contains(got, want) {
 		t.Fatalf("output missing error:\n%s", got)

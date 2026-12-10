@@ -1,0 +1,313 @@
+{
+  "id": "35-turk-fast-imperial",
+  "name": "Turk Fast Imperial",
+  "sourceUrl": "https://aoebuddy.com/build-orders/35-turk-fast-imperial",
+  "extractedAt": "2026-12-10T09:11:02.077057Z",
+  "author": "Morley Games",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=7TVgpsKBxWk",
+  "summary": "A committed gunpowder timing for a protected base, usually Arena. This sequence requires three pushed deer and skips Loom. Its 12:35 / 16:05 / 20:05 age arrivals are theoretical game-clock benchmarks with uninterrupted production, not guaranteed results.",
+  "target": {
+    "feudalTime": "12:35"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send 4 villagers to wood",
+      "icon": "Wood",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send 1 vil to make house then mill on berries",
+      "icon": "Mill on berries",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send 2 villagers to berries",
+      "icon": "Mill on berries",
+      "villagers": 14,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "[Required] Lure 3 deer with your scout into your TC",
+      "icon": "Deer"
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 15,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 11,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Send 1 vil to make house then go to berries (4 total)",
+      "icon": "Mill on berries",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Send next 3 vils to gather food under TC",
+      "icon": "Boar",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Send 4 villagers to wood",
+      "icon": "Wood",
+      "villagers": 23,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Dark Age",
+      "text": "Make farms with your sheep vils gradually as your sheep start to run out",
+      "icon": "Sheep"
+    },
+    {
+      "number": 12,
+      "age": "Dark Age",
+      "text": "Send 5 villagers to gold",
+      "icon": "Gold",
+      "villagers": 28,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 15,
+        "gold": 5,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 12:35)",
+      "icon": "Feudal Age",
+      "villagers": 28,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 15,
+        "gold": 5,
+        "stone": 0
+      }
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "As hunt finishes, move 1 vil to berries and 3 vils to straggler trees",
+      "icon": "Mill on berries",
+      "villagers": 28,
+      "villagerSplit": {
+        "wood": 11,
+        "food": 12,
+        "gold": 5,
+        "stone": 0
+      }
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Send 1 villager to make a blacksmith",
+      "icon": "Blacksmith"
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Send 2 villagers to make a market (usually the ones on straggler trees)",
+      "icon": "Market"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "Send 2 villagers to gold",
+      "icon": "Gold",
+      "villagers": 30,
+      "villagerSplit": {
+        "wood": 11,
+        "food": 12,
+        "gold": 7,
+        "stone": 0
+      }
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Research Castle Age (perfect landing time: 16:05)",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 19,
+      "age": "Castle Age",
+      "text": "Send the vils that made the Feudal buildings to farms",
+      "icon": "Farm",
+      "villagers": 30,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 15,
+        "gold": 7,
+        "stone": 0
+      }
+    },
+    {
+      "number": 20,
+      "age": "Castle Age",
+      "text": "Research Double-Bit Axe",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 21,
+      "age": "Castle Age",
+      "text": "Research Gold Mining",
+      "icon": "Gold"
+    },
+    {
+      "number": 22,
+      "age": "Castle Age",
+      "text": "Sell 200 stone",
+      "icon": "Stone"
+    },
+    {
+      "number": 23,
+      "age": "Castle Age",
+      "text": "Send 2 villagers to gold",
+      "icon": "Gold",
+      "villagers": 32,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 15,
+        "gold": 9,
+        "stone": 0
+      }
+    },
+    {
+      "number": 24,
+      "age": "Castle Age",
+      "text": "Send 3 vils from wood to make a siege workshop and monastery",
+      "icon": "Siege Workshop"
+    },
+    {
+      "number": 25,
+      "age": "Castle Age",
+      "text": "Research Imperial Age (perfect landing time: 20:05)",
+      "icon": "Imperial Age"
+    },
+    {
+      "number": 26,
+      "age": "Imperial Age",
+      "text": "As berries expire, move the vils to a second mining camp",
+      "icon": "Mill on berries",
+      "villagers": 32,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 11,
+        "gold": 13,
+        "stone": 0
+      }
+    },
+    {
+      "number": 27,
+      "age": "Imperial Age",
+      "text": "Use the market to get enough wood to make a barracks and 2 ranges",
+      "icon": "Archery Range"
+    },
+    {
+      "number": 28,
+      "age": "Imperial Age",
+      "text": "Get the first archer armor upgrade",
+      "icon": "Archer"
+    },
+    {
+      "number": 29,
+      "age": "Imperial Age",
+      "text": "[Optional] Make a monk and pick up relics",
+      "icon": "Monk"
+    },
+    {
+      "number": 30,
+      "age": "Imperial Age",
+      "text": "Keep making villagers and send them to whichever resources you need",
+      "icon": "Villager"
+    },
+    {
+      "number": 31,
+      "age": "Imperial Age",
+      "text": "Make hand cannoneers from 2 ranges and make 1-2 bombard cannons",
+      "icon": "Hand Cannoneer"
+    }
+  ]
+}

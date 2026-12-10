@@ -6,7 +6,7 @@
 
 ## Question
 
-Can the trainer replace the `hud.Reader` OCR path with an exact game-state source, and is a mod a better delivery vehicle than the standalone overlay?
+Can the trainer replace the OCR path (`hud.Reader`, since removed) with an exact game-state source, and is a mod a better delivery vehicle than the standalone overlay?
 
 The answer must cover wood, food, gold, stone, population, villager split, age, idle villagers, and game time. Resources and population alone are not enough; the hint strip needs the villager split to decide whether the player must act.
 
@@ -18,7 +18,7 @@ The answer must cover wood, food, gold, stone, population, villager split, age, 
 - It does not create a cheating risk in ranked multiplayer.
 - It can sit behind the existing `stateReader` seam without changing progression or hint rendering.
 
-The current seam is `func([]byte) (gamestate.State, error)` because the only source is a captured frame. A file or pipe source does not have a frame, so the seam should become `func() (gamestate.State, error)` and the OCR adapter should capture inside it. That is a small change in `cmd/aoe2-trainer`, not a domain change.
+The seam is now `func() (gamestate.State, error)`. The original OCR seam took a captured frame, which a file source does not have, so the frame was removed along with OCR.
 
 ## Assumption
 
@@ -128,11 +128,11 @@ Start with Option 1. It is the only option that is both exact and injection-free
 
 If Option 1 cannot flush live or cannot run outside a custom map, move to Option 2 for ordinary single-player practice. Treat Option 3 as a fallback only after both fail.
 
-None of the three is a safe replacement for OCR in ranked multiplayer. The current OCR path should stay as the multiplayer-compatible source.
+None of the three is a safe replacement for OCR in ranked multiplayer. OCR was the only multiplayer-compatible source and has been removed, so the trainer now works only in single-player.
 
 ## Option 1 implementation
 
-The XS side is `mods/xsdata/xsdata.xs`. Copy it to the game's `resources\_common\xs` folder, then load it from a custom scenario's Script Call or add `#includeXS xsdata.xs` to a random map. A random map must live in an enabled local mod. The script overwrites `<scenario or map name>.xsdat` once per second in the player's profile folder, which is the location the Forgotten Empires reference describes. The exact folder is still worth confirming on the first run.
+The XS side is `resources/xs/xsdata.xs`. Copy it to the game's `resources\_common\xs` folder, then load it from a custom scenario's Script Call or add `#includeXS xsdata.xs` to a random map. A random map must live in an enabled local mod. The script overwrites `<scenario or map name>.xsdat` once per second in the player's profile folder, which is the location the Forgotten Empires reference describes. The exact folder is still worth confirming on the first run.
 
 The Go side is `internal/adapters/xsdata`. `Parse` returns the last complete snapshot in the file. It validates a magic value, a version, and a trailing checksum, so a partial write is skipped rather than misread. `cmd/xsdata-dump` prints a file for manual checks:
 
@@ -143,7 +143,7 @@ go run ./cmd/xsdata-dump path/to/scenario.xsdat
 The same file drives the overlay trainer:
 
 ```sh
-go run ./cmd/aoe2-trainer-mod path/to/scenario.xsdat
+go run ./cmd/aoe2-trainer path/to/scenario.xsdat
 ```
 
 The record is 16 little-endian signed 32-bit integers. Its magic value is
@@ -160,11 +160,11 @@ totalVillagers, idleVillagers, age, check
 
 The script classifies a villager by the class of its target: tree or stump to wood; gold mine to gold; stone mine to stone; farm, forage bush, prey animal, domestic animal, livestock, shore fish, or sea fish to food. A villager with no target is counted as idle. This is the part most likely to need adjustment after the first live run, because a villager walking to a resource, building, or returning a carry may not report the gathering target.
 
-The reader is wired into `cmd/aoe2-trainer-mod`, a second binary that takes the `.xsdat` path and runs the same overlay session with `internal/application/session`. `cmd/aoe2-trainer` keeps the OCR path. The script also chats `xsdata: script loaded` when `main()` runs, `xsdata: writing snapshots` on the first successful write, and an error when `xsCreateFile` fails, so a silent load failure is visible in game.
+The reader is wired into `cmd/aoe2-trainer`, which takes the `.xsdat` path and runs the overlay session in `internal/application/session`. The script also chats `xsdata: script loaded` when `main()` runs, `xsdata: writing snapshots` on the first successful write, and an error when `xsCreateFile` fails, so a silent load failure is visible in game.
 
 ## Remaining experiment
 
-1. Install `mods/xsdata/xsdata.xs` and load it from a custom scenario or a random map.
+1. Install `resources/xs/xsdata.xs` and load it from a custom scenario or a random map.
 2. Run a two-minute single-player match. Locate the `.xsdat` and confirm it changes while the match is running with `go run ./cmd/xsdata-dump path/to/file.xsdat`.
 3. Read the file from macOS. If it is inside a CrossOver bottle, confirm the path is visible without a relay. If it is in a VM, copy it through a shared folder and measure the delay.
 4. Compare the decoded resources, age, total villagers, idle villagers, and four-way split with the HUD at several moments.

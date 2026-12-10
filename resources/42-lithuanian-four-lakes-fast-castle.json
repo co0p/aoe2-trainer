@@ -1,0 +1,238 @@
+{
+  "id": "42-lithuanian-four-lakes-fast-castle",
+  "name": "Lithuanian Four Lakes Fast Castle",
+  "sourceUrl": "https://aoebuddy.com/build-orders/42-lithuanian-four-lakes-fast-castle",
+  "extractedAt": "2026-12-10T09:11:04.432328Z",
+  "author": "Survivalist",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=ek7-ojHwBI4",
+  "summary": "Follow the Lithuanian Four Lakes Fast Castle AoE2 build order across 17 executable steps, with population and resource splits.",
+  "target": {
+    "population": 30,
+    "villagers": 22,
+    "feudalTime": "9:40"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Build 2 houses with the initial 3 villagers, then put the first 5 villagers on one woodline and build a Lumber Camp; scout your pond after finding the woodline",
+      "icon": "Scout Cavalry",
+      "villagers": 5,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 0,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send villager 6 to shore fish; once 150 wood is available, build the Dock, quick-wall the villager and return to shore fish. Queue a Fishing Ship every 75 wood",
+      "icon": "Fishing",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 1,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send villagers 7 through 10 to sheep; force-drop food for Villagers and wood for Fishing Ships whenever a production queue would idle",
+      "icon": "Sheep",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 5,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send villagers 11 and 12 to wood, reaching 7 lumberjacks; build a house with one lumberjack before queueing the second Fishing Ship",
+      "icon": "House",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 7,
+        "food": 5,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Use villager 13 to lure the first boar; shoot it with the Town Center and ungarrison to finish it",
+      "icon": "Boar",
+      "villagers": 13,
+      "villagerSplit": {
+        "wood": 7,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send villagers 14 through 17 to hunt; use lumberjacks for houses that help form the wall and bring the second boar as the first one finishes",
+      "icon": "Boar",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 7,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send villagers 18 through 20 to wood, reaching 10 lumberjacks; do not add another Lumber Camp before the Castle click",
+      "icon": "Castle",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Research Loom at 20 villagers",
+      "icon": "Loom",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Click Feudal Age after Loom; continue Fishing Ship production until you have 7 ships in Dark Age",
+      "icon": "Feudal Age",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Transition to Feudal",
+      "text": "When the boars run out during the Feudal transition, send 3 hunters to gold and keep 6 villagers on sheep",
+      "icon": "Gold",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 7,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Transition to Feudal",
+      "text": "At roughly 60% of the Feudal transition, use one shepherd to build the Barracks so it finishes with the age-up",
+      "icon": "Barracks",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 7,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "On reaching Feudal Age, create 2 villagers and send both to sheep",
+      "icon": "Sheep",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 9,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Build a Blacksmith with 1 villager and a Stable with 2 shepherds; if 350 wood is not ready, build the Blacksmith first and use 3 villagers on the Stable afterward",
+      "icon": "Stable",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 9,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Click Castle Age before 11:00 once both Feudal buildings are complete; the original written build ends here",
+      "icon": "Castle Age",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 9,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 15,
+      "age": "Transition to Castle",
+      "text": "After the buildings are paid for, resume Fishing Ship production toward 10–12 ships and research Double-Bit Axe Double-Bit Axe Feudal Age Lumber Camp Improves Villager wood gathering. 50 100 during the Castle transition.",
+      "icon": "Double-Bit Axe",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 9,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 16,
+      "age": "Castle Age",
+      "text": "With the Stable route, research Bloodlines during the transition when affordable, then open Castle Age with Knights and a Monastery for relic control",
+      "icon": "Castle Age",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 9,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 17,
+      "age": "Castle Age",
+      "text": "Research Bow Saw Bow Saw Castle Age · Feudal for Burgundians Lumber Camp Further improves Villager wood gathering. 100 150 and Gillnets Gillnets Castle Age · Feudal for Burgundians Dock Fishing Ships gather food 25% faster. 125 100 as the economy stabilizes; use the Knight timing to secure relics and additional ponds.",
+      "icon": "Bow Saw",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 9,
+        "gold": 3,
+        "stone": 0
+      }
+    }
+  ]
+}

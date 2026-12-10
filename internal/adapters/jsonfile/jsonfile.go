@@ -4,7 +4,9 @@ package jsonfile
 import (
 	"encoding/json"
 	"fmt"
+	"io/fs"
 	"os"
+	"path"
 	"path/filepath"
 	"sort"
 
@@ -39,23 +41,24 @@ func (w *Writer) Write(order *buildorder.BuildOrder) (string, error) {
 	return path, nil
 }
 
-// LoadDir reads every .json build order in dir, sorted by file name.
-func LoadDir(dir string) ([]*buildorder.BuildOrder, error) {
-	paths, err := filepath.Glob(filepath.Join(dir, "*.json"))
+// LoadFS reads every .json build order directly in dir of fsys, sorted by file
+// name.
+func LoadFS(fsys fs.FS, dir string) ([]*buildorder.BuildOrder, error) {
+	paths, err := fs.Glob(fsys, path.Join(dir, "*.json"))
 	if err != nil {
 		return nil, fmt.Errorf("list build orders: %w", err)
 	}
 	sort.Strings(paths)
 
 	orders := make([]*buildorder.BuildOrder, 0, len(paths))
-	for _, path := range paths {
-		data, err := os.ReadFile(path)
+	for _, file := range paths {
+		data, err := fs.ReadFile(fsys, file)
 		if err != nil {
-			return nil, fmt.Errorf("read %s: %w", path, err)
+			return nil, fmt.Errorf("read %s: %w", file, err)
 		}
 		var order buildorder.BuildOrder
 		if err := json.Unmarshal(data, &order); err != nil {
-			return nil, fmt.Errorf("decode %s: %w", path, err)
+			return nil, fmt.Errorf("decode %s: %w", file, err)
 		}
 		orders = append(orders, &order)
 	}

@@ -1,0 +1,205 @@
+{
+  "id": "34-teuton-tower-rush",
+  "name": "Teuton Tower Rush",
+  "sourceUrl": "https://aoebuddy.com/build-orders/34-teuton-tower-rush",
+  "extractedAt": "2026-12-10T09:11:01.779395Z",
+  "author": "Dragonstar",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=efm0Cp8vRy8",
+  "summary": "Follow the Teuton Tower Rush AoE2 build order across 19 executable steps, with population and resource splits.",
+  "target": {
+    "feudalTime": "8:25"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send 2 villagers to wood",
+      "icon": "Wood",
+      "villagers": 8,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send 1 vil to hunt under TC",
+      "icon": "Boar",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "1 to make a house then mill",
+      "icon": "House",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "1 to get second boar",
+      "icon": "Boar",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send 5 vils to hunt under TC",
+      "icon": "Boar",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Research Loom",
+      "icon": "Loom"
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "NOTE: You MUST find your opponent with the scout before you click up to Feudal age, so you know where to send your villagers",
+      "icon": "Feudal Age"
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 8:25)",
+      "icon": "Feudal Age",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Move 1 vil from hunt to wood",
+      "icon": "Wood",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Move 2 vils from hunt to stone and make a mining camp",
+      "icon": "Mining Camp",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 12,
+        "gold": 0,
+        "stone": 2
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Send 10 vils from hunt forward towards your opponent NOTE: we keep 1 vil on hunt under tc so that opponent cant take our sheep",
+      "icon": "Sheep",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 2,
+        "gold": 0,
+        "stone": 2
+      }
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "if he runs his scout past. Most players wont realize you have only 1 vil and will continue running away from the TC",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "NOTE: Do NOT get any economy upgrades for now"
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Make villagers and send them to hunt under TC",
+      "icon": "Boar"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "Make your first tower around 8 tiles away from his woodline or berries",
+      "icon": "Mill on berries"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Send villagers to stone/wood/food as you see fit, and make farms and houses as you can afford them",
+      "icon": "Farm"
+    },
+    {
+      "number": 19,
+      "age": "Feudal Age",
+      "text": "NOTE: Try to make houses with the forward villagers, allowing your few vils at home to focus on resource collection",
+      "icon": "House"
+    }
+  ]
+}

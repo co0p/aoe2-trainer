@@ -1,0 +1,267 @@
+{
+  "id": "08-double-stable-scouts",
+  "name": "Double Stable Scouts",
+  "sourceUrl": "https://aoebuddy.com/build-orders/08-double-stable-scouts",
+  "extractedAt": "2026-12-10T09:10:53.535355Z",
+  "author": "Dragonstar",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=9mxLeB-nvHg",
+  "summary": "Follow the Double Stable Scouts AoE2 build order across 28 executable steps, with population and resource splits.",
+  "target": {
+    "feudalTime": "8:50"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send 2 villagers to wood",
+      "icon": "Wood",
+      "villagers": 8,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send 1 vil to make house and then mill on berries",
+      "icon": "Mill on berries",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "[Recommended] Lure deer with scout when you have found all sheep",
+      "icon": "Deer"
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Next 6 vils to hunt under TC",
+      "icon": "Boar",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send 2 villagers to wood",
+      "icon": "Wood",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Research Loom",
+      "icon": "Loom"
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 8:50)",
+      "icon": "Feudal Age",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Feudal Age",
+      "text": "Move 5 vils from hunt to wood and build a second lumber camp",
+      "icon": "Lumber Camp",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Move 4 vils from under TC to berries",
+      "icon": "Mill on berries",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Use 1 vil from under TC to make a barracks",
+      "icon": "Barracks",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Use 2 vils to make a stable",
+      "icon": "Stable",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Research Double-Bit Axe",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Research Horse Collar",
+      "icon": "Horse Collar"
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Use the 2 vils that build the stable to wall opposite sides of your base",
+      "icon": "Stable"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "Start seeding farms as soon as you have extra wood in the bank",
+      "icon": "Farm"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Keep adding scouts and use them to attack your opponent or defend",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 19,
+      "age": "Feudal Age",
+      "text": "[Optional] Make 1-4 spears if you are scared of enemy scouts",
+      "icon": "Spearman"
+    },
+    {
+      "number": 20,
+      "age": "Feudal Age",
+      "text": "At around 15 farms (+-2) add a second stable",
+      "icon": "Stable"
+    },
+    {
+      "number": 21,
+      "age": "Feudal Age",
+      "text": "Send 2 villagers to gold",
+      "icon": "Gold",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 7,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 22,
+      "age": "Feudal Age",
+      "text": "Go back to making more farms",
+      "icon": "Farm"
+    },
+    {
+      "number": 23,
+      "age": "Feudal Age",
+      "text": "Research bloodlines",
+      "icon": "Bloodlines"
+    },
+    {
+      "number": 24,
+      "age": "Feudal Age",
+      "text": "Berry vils spread out to whatever resource you need once they run out",
+      "icon": "Mill on berries"
+    },
+    {
+      "number": 25,
+      "age": "Feudal Age",
+      "text": "Make a blacksmith",
+      "icon": "Blacksmith"
+    },
+    {
+      "number": 26,
+      "age": "Feudal Age",
+      "text": "Get armor and attack in the order you prefer",
+      "icon": "Blacksmith"
+    },
+    {
+      "number": 27,
+      "age": "Feudal Age",
+      "text": "Get Wheelbarrow once were on 20 farms",
+      "icon": "Wheelbarrow"
+    },
+    {
+      "number": 28,
+      "age": "Feudal Age",
+      "text": "Be aggressive with your scouts, either aim for economy damage or try to kill enemy army",
+      "icon": "Scout Cavalry"
+    }
+  ]
+}

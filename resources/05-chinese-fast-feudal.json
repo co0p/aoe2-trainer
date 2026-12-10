@@ -1,0 +1,162 @@
+{
+  "id": "05-chinese-fast-feudal",
+  "name": "Chinese Fast Feudal",
+  "sourceUrl": "https://aoebuddy.com/build-orders/05-chinese-fast-feudal",
+  "extractedAt": "2026-12-10T09:10:52.916684Z",
+  "author": "Hera",
+  "signature": true,
+  "summary": "Follow the Chinese Fast Feudal AoE2 build order across 13 executable steps, with population and resource splits.",
+  "target": {
+    "feudalTime": "8:25"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 vils to sheep right away (no houses needed)",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Research Loom",
+      "icon": "Loom"
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 1 villager to sheep",
+      "icon": "Sheep",
+      "villagers": 7,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send 3 villagers to wood",
+      "icon": "Wood",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send 1 vil to make 2 houses then mill on berries",
+      "icon": "Mill on berries",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "[Highly Recommended] Lure deer - food runs out quickly with Chinese",
+      "icon": "Deer"
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Next 4 vils to hunt under TC (get the second boar during this time)",
+      "icon": "Boar",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 13,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Send 4 villagers to berries",
+      "icon": "Mill on berries",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 17,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 8:25)",
+      "icon": "Feudal Age",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 17,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Move 2 vils from under TC to first lumber camp",
+      "icon": "Wood",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Move 5 vils from under TC and send them to make a second lumber mill",
+      "icon": "Lumber Camp",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Build a barracks when you can afford it",
+      "icon": "Barracks"
+    }
+  ]
+}

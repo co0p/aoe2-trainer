@@ -20,20 +20,9 @@ go vet ./...
 
 ## Integration tests
 
-Tests that need the running game or the screen are guarded by the `integration`
-build tag, so `go test ./...` never runs them. Run them explicitly from the
-repository root:
-
-```sh
-go test -tags integration ./cmd/aoe2-trainer -run TestGameChatStartCommand
-```
-
-The chat test needs macOS screen recording permission, Age of Empires II
-running, and the command `aoe2-trainer start` typed in the in-game chat. It
-polls for up to 60 seconds, capturing the window and reading it with OCR, until
-the command is found.
-
-Compile integration tests without running them with:
+Tests that need the running game are guarded by the `integration` build tag,
+so `go test ./...` never runs them. No such tests exist yet. Compile integration
+tests without running them with:
 
 ```sh
 go test -tags integration -run '^$' ./...
@@ -50,7 +39,7 @@ go test -tags integration -run '^$' ./...
 
 - Extraction: page markup becomes the expected build order model.
 - Serialisation: the JSON output round-trips and keeps its fields.
-- Chat commands: OCR noise still matches the start command.
+- Telemetry reading: a partial or corrupt `.xsdat` record is skipped, and the last complete snapshot is used.
 - Future timeline and progression logic: step selection, timing, and drift.
 
 Prefer table-driven tests for input/output cases. A bug fix gets a regression test that fails before the fix.

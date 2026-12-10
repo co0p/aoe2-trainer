@@ -1,0 +1,229 @@
+{
+  "id": "39-ethiopian-20-pop-archer-rush",
+  "name": "Ethiopian 20-Pop Archer Rush",
+  "sourceUrl": "https://aoebuddy.com/build-orders/39-ethiopian-20-pop-archer-rush",
+  "extractedAt": "2026-12-10T09:11:03.414659Z",
+  "author": "Morley Games",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=T1x0oh8NOKM",
+  "summary": "Follow the Ethiopian 20-Pop Archer Rush AoE2 build order across 19 executable steps, with population and resource splits.",
+  "target": {
+    "population": 20,
+    "villagers": 19,
+    "feudalTime": "8:50"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send the 6 starting villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send villagers 7 through 9 to wood and build a Lumber Camp",
+      "icon": "Lumber Camp",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Villager 10 lures the first boar; move the original 6 sheep villagers onto it",
+      "icon": "Boar",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send villagers 11 through 13 to sheep; use one wood villager to build the next house, then return to wood",
+      "icon": "House",
+      "villagers": 13,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send villagers 14 through 16 to boar and lure the second boar with an existing food villager",
+      "icon": "Boar",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 13,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send villager 17 to gold and build a Mining Camp",
+      "icon": "Mining Camp",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 13,
+        "gold": 1,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send villagers 18 and 19 to sheep, research Loom, then click Feudal Age at 20 population",
+      "icon": "Feudal Age",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 15,
+        "gold": 1,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "During the transition, move 6 food villagers to the main woodline",
+      "icon": "Wood",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 9,
+        "gold": 1,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Move 5 more food villagers to straggler trees; one remaining food villager builds a house and then a Barracks",
+      "icon": "Barracks",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 14,
+        "food": 3,
+        "gold": 1,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "When the final sheep are exhausted, send those 3 villagers to stragglers as well",
+      "icon": "Wood",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 17,
+        "food": 0,
+        "gold": 1,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Dark Age",
+      "text": "Just before Feudal Age, send 4 straggler villagers to berries and 1 to build the Mill; send another straggler villager to join the Barracks builder",
+      "icon": "Mill on berries",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 4,
+        "gold": 1,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "On reaching Feudal Age, use the 2 Barracks builders to make 2 Archery Ranges and research Double-Bit Axe immediately",
+      "icon": "Feudal Age",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 4,
+        "gold": 1,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Send the next 5 villagers to gold; after the ranges finish, send 1 range builder to gold for 7 on gold total",
+      "icon": "Gold",
+      "villagers": 24,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 4,
+        "gold": 7,
+        "stone": 0
+      }
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "The other range builder makes houses, small walls and a Blacksmith; begin continuous Archer and Villager production as each range completes",
+      "icon": "Archer"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Turn 2 straggler villagers into farmers, then send every new villager after the seventh gold miner to farms",
+      "icon": "Farm",
+      "villagers": 24,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 6,
+        "gold": 7,
+        "stone": 0
+      }
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Move out with the first Archer mass even if Fletching is not finished; preserve the Archers and keep both ranges producing behind the attack",
+      "icon": "Fletching"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "Research Fletching as the farm economy comes online; add a few Skirmishers only when the opposing Archer or Skirmisher mass requires them",
+      "icon": "Fletching"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Keep adding farms and houses. Around 16 minutes, consider Wheelbarrow, then rebalance toward the Castle Age click without sacrificing the surviving Archer mass",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 19,
+      "age": "Castle Age",
+      "text": "AoE Buddy follow-up: on reaching Castle Age, use the new 100 food and 100 gold to accelerate Crossbowman and Bodkin Arrow; surviving Spearmen also upgrade to Pikemen for free",
+      "icon": "Castle Age"
+    }
+  ]
+}

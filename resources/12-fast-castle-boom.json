@@ -2,7 +2,7 @@
   "id": "12-fast-castle-boom",
   "name": "27-pop Fast Castle Boom",
   "sourceUrl": "https://aoebuddy.com/build-orders/12-fast-castle-boom",
-  "extractedAt": "2026-12-08T10:14:39.786787Z",
+  "extractedAt": "2026-12-10T09:10:54.545836Z",
   "author": "Morley Games",
   "guideUrl": "https://www.youtube.com/watch?v=Ae2k3ah1mRA",
   "summary": "An economic route for closed maps such as Arena: 26 villagers plus the Scout when advancing to Feudal, then two more villagers before Castle Age. The goal is three working Town Centers, not just three buildings.",
@@ -23,13 +23,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 6,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 2,
@@ -42,13 +36,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 4,
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 3,
@@ -61,13 +49,7 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 1,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 4,
@@ -80,13 +62,7 @@
         "food": 12,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 5,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 5,
@@ -99,13 +75,7 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 2,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 6,
@@ -118,13 +88,7 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 5,
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 7,
@@ -137,13 +101,7 @@
         "food": 14,
         "gold": 3,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 3,
-          "to": "gold"
-        }
-      ]
+      }
     },
     {
       "number": 8,
@@ -182,13 +140,7 @@
         "food": 14,
         "gold": 3,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 2,
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 11,

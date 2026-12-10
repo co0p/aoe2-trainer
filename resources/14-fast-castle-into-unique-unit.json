@@ -1,0 +1,179 @@
+{
+  "id": "14-fast-castle-into-unique-unit",
+  "name": "Fast Castle into Food \u0026 Gold Unique Unit",
+  "sourceUrl": "https://aoebuddy.com/build-orders/14-fast-castle-into-unique-unit",
+  "extractedAt": "2026-12-10T09:10:55.17714Z",
+  "author": "Morley Games",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=XHtzL4r_PGY",
+  "summary": "A castle opening for Conquistadors, Janissaries or Mamelukes. Advance with 27 villagers plus the Scout, add two villagers in Feudal, and reserve 650 stone for the castle. This economy does not transfer unchanged to wood-heavy unique units.",
+  "target": {
+    "population": 2,
+    "villagers": 27,
+    "feudalTime": "12:10"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Build 2 houses, then place the first 6 villagers on sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send villagers 7 through 10 to wood and build a Lumber Camp",
+      "icon": "Lumber Camp",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Villager 11 lures the first boar",
+      "icon": "Boar",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "The next villager builds 2 houses and a Mill; establish 5 villagers on berries while an existing villager lures the second boar",
+      "icon": "Mill on berries",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send the next villager to food under the Town Center; turn the 2 weakened boar hunters into farmers",
+      "icon": "Farm",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 13,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send the next 5 villagers to a second woodline and build a second Lumber Camp",
+      "icon": "Lumber Camp",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 13,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send the next 2 villagers to gold and build a Mining Camp",
+      "icon": "Mining Camp",
+      "villagers": 24,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 13,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Send the final villagers to stone and start the stone income before clicking up",
+      "icon": "Stone",
+      "villagers": 27,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 13,
+        "gold": 2,
+        "stone": 3
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Research Loom, then click Feudal at 28 population; gradually move the exhausted sheep villagers onto a total of 5 farms",
+      "icon": "Loom",
+      "villagers": 27,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 13,
+        "gold": 2,
+        "stone": 3
+      }
+    },
+    {
+      "number": 10,
+      "age": "Feudal Age",
+      "text": "On reaching Feudal, build a Market with 2 lumberjacks and a Blacksmith with 1; queue 2 villagers to stone and rebalance to 6 stone miners",
+      "icon": "Blacksmith",
+      "villagers": 29,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 13,
+        "gold": 2,
+        "stone": 6
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Click Castle Age as soon as the buildings and 2 villagers finish. Research Double-Bit Axe and Horse Collar after the click when affordable",
+      "icon": "Castle Age",
+      "villagers": 29
+    },
+    {
+      "number": 12,
+      "age": "Transition to Castle",
+      "text": "When berries expire, send 1 forager to gold and turn the other 4 into farmers; send about 5 new villagers to gold",
+      "icon": "Gold",
+      "villagers": 35,
+      "villagerSplit": {
+        "wood": 9,
+        "food": 12,
+        "gold": 8,
+        "stone": 6
+      }
+    },
+    {
+      "number": 13,
+      "age": "Castle Age",
+      "text": "As 650 stone is secured, move the stone miners into position and build the castle immediately on reaching Castle Age, defensively, or forward if they left early enough",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 14,
+      "age": "Castle Age",
+      "text": "Produce continuously from the castle. Move with 3–4 Conquistadors or a slightly larger group of slower units, then add farms, gold and Town Centers behind the pressure",
+      "icon": "Town Center"
+    }
+  ]
+}

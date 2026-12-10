@@ -1,0 +1,205 @@
+{
+  "id": "30-romans-5-man-at-arms-rush",
+  "name": "Romans 5 Man-at-Arms Rush",
+  "sourceUrl": "https://aoebuddy.com/build-orders/30-romans-5-man-at-arms-rush",
+  "extractedAt": "2026-12-10T09:11:00.230733Z",
+  "author": "DauT",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=aHBhsuLk5Mk",
+  "summary": "Follow the Romans 5 Man-at-Arms Rush AoE2 build order across 21 executable steps, with population and resource splits.",
+  "target": {
+    "population": 20,
+    "villagers": 19,
+    "feudalTime": "9:15"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send 3 villagers to wood",
+      "icon": "Wood",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 2 villagers to boar",
+      "icon": "Boar",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "1 to make a house then mill on berries",
+      "icon": "Mill on berries",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "NOTE: you should get 2nd boar when 1st one is at half food, using with 1 vil on hunt",
+      "icon": "Boar"
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send 4 villagers to berries",
+      "icon": "Mill on berries",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 13,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "1 to make barracks then a house at the front of the base",
+      "icon": "Barracks"
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Send 2 villagers to wood",
+      "icon": "Wood",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 13,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Research Loom",
+      "icon": "Loom"
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 9:15)",
+      "icon": "Feudal Age",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 13,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Move - villagers from food to gold",
+      "icon": "Gold",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 11,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Move - villagers from food to wood",
+      "icon": "Wood",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 7,
+        "food": 9,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Start making militia, up to 5, then send them out towards opponent",
+      "icon": "Militia"
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "NOTE: when hunt under tc runs out, send vils to straggler and start seeding farms until you have 5",
+      "icon": "Farm"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Research Man-at-Arms",
+      "icon": "Man-at-Arms"
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Research Double-Bit Axe",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "New villagers should go to straggler trees",
+      "icon": "Wood"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Make an blacksmith once you have 5 farms",
+      "icon": "Blacksmith"
+    },
+    {
+      "number": 19,
+      "age": "Feudal Age",
+      "text": "Get infantry armor",
+      "icon": "Blacksmith"
+    },
+    {
+      "number": 20,
+      "age": "Feudal Age",
+      "text": "Keep pressuring with scout and maa",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 21,
+      "age": "Feudal Age",
+      "text": "NOTE: Try to buy time with them and keep running around looking for damage, DONT lose them too fast, especially to the TC!"
+    }
+  ]
+}

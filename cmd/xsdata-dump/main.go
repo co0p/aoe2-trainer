@@ -4,6 +4,7 @@ package main
 import (
 	"fmt"
 	"os"
+	"sort"
 
 	"github.com/co0p/aoe2-trainer/internal/adapters/xsdata"
 )
@@ -29,4 +30,22 @@ func main() {
 	fmt.Printf("villagers: wood=%d food=%d gold=%d stone=%d total=%d idle=%d\n",
 		state.Villagers.Wood, state.Villagers.Food, state.Villagers.Gold, state.Villagers.Stone,
 		state.Villagers.Total, state.Villagers.Idle)
+
+	researched := make([]int, 0, len(state.Researched))
+	for id, done := range state.Researched {
+		if done {
+			researched = append(researched, id)
+		}
+	}
+	sort.Ints(researched)
+	fmt.Printf("researched: %v\n", researched)
+
+	buildings := make([]int, 0, len(state.Buildings))
+	for id := range state.Buildings {
+		buildings = append(buildings, id)
+	}
+	sort.Ints(buildings)
+	for _, id := range buildings {
+		fmt.Printf("building %d: %d\n", id, state.Buildings[id])
+	}
 }

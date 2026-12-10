@@ -1,0 +1,264 @@
+{
+  "id": "29-portuguese-monk-rush-strategy",
+  "name": "Portuguese Monk Rush Strategy",
+  "sourceUrl": "https://aoebuddy.com/build-orders/29-portuguese-monk-rush-strategy",
+  "extractedAt": "2026-12-10T09:10:59.852648Z",
+  "author": "Hera",
+  "signature": true,
+  "summary": "Follow the Portuguese Monk Rush Strategy AoE2 build order across 29 executable steps, with population and resource splits.",
+  "target": {
+    "feudalTime": "9:40"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send 3 villagers to wood",
+      "icon": "Wood",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send 1 vil to hunt under TC",
+      "icon": "Boar",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "1 to make 2 houses then mill",
+      "icon": "House",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "1 to get second boar",
+      "icon": "Boar",
+      "villagers": 13,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send 5 villagers to berries",
+      "icon": "Mill on berries",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "NOTE: lure deer if there are, or send 3 villagers from hunt to mill the chickens after both boars run out.",
+      "icon": "Deer"
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Send 1 villager to wood",
+      "icon": "Wood",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "NOTE: make 1 extra villager here and send it to wood on chicken variations",
+      "icon": "Food"
+    },
+    {
+      "number": 11,
+      "age": "Dark Age",
+      "text": "Send 2 villagers to gold",
+      "icon": "Gold",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 15,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 9:40)",
+      "icon": "Feudal Age",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 15,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Take one sheep at a time and keep your villagers efficient while you wait for Feudal age to hit",
+      "icon": "Sheep"
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Take 3 wood villagers and make a market and a blacksmith (2 on market, 1 on blacksmith)",
+      "icon": "Blacksmith"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Send 1 villager to wood",
+      "icon": "Wood",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 15,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Research Loom",
+      "icon": "Loom"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "sell 200 stone and buy 100 food",
+      "icon": "Stone"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Research Castle Age (perfect landing time: 13:10)",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 19,
+      "age": "Castle Age",
+      "text": "Research Double-Bit Axe",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 20,
+      "age": "Castle Age",
+      "text": "Research Gold Mining",
+      "icon": "Gold"
+    },
+    {
+      "number": 21,
+      "age": "Castle Age",
+      "text": "send all villagers from hunt/berries/chickens to wood or gold. NOTE: having 8-9 villagers on wood seems to be the sweet spot, but it",
+      "icon": "Mill on berries"
+    },
+    {
+      "number": 22,
+      "age": "Castle Age",
+      "text": "doesn't matter too much because we will use the market to balance the economy",
+      "icon": "Market"
+    },
+    {
+      "number": 23,
+      "age": "Castle Age",
+      "text": "make a barracks and 2 spears",
+      "icon": "Spearman"
+    },
+    {
+      "number": 24,
+      "age": "Castle Age",
+      "text": "Send 2 villagers with your scout towards the center of the map",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 25,
+      "age": "Castle Age",
+      "text": "Make 2 monasteries near the center of the map, towards your opponents base",
+      "icon": "Monastery"
+    },
+    {
+      "number": 26,
+      "age": "Castle Age",
+      "text": "Make villagers and send them to straggler trees while waiting for wood to make farms",
+      "icon": "Farm"
+    },
+    {
+      "number": 27,
+      "age": "Castle Age",
+      "text": "NOTE: you want to buy a bit of food if needed to keep early villager production going while we set up farms",
+      "icon": "Farm"
+    },
+    {
+      "number": 28,
+      "age": "Castle Age",
+      "text": "Pick up the relics"
+    },
+    {
+      "number": 29,
+      "age": "Castle Age",
+      "text": "Make a siege workshop and make a ram to break opponents walls",
+      "icon": "Battering Ram"
+    }
+  ]
+}

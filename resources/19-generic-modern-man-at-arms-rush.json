@@ -2,7 +2,7 @@
   "id": "19-generic-modern-man-at-arms-rush",
   "name": "Man-at-Arms Rush",
   "sourceUrl": "https://aoebuddy.com/build-orders/19-generic-modern-man-at-arms-rush",
-  "extractedAt": "2026-12-08T10:14:17.976029Z",
+  "extractedAt": "2026-12-10T09:10:56.500542Z",
   "author": "Sitaux",
   "guideUrl": "https://www.youtube.com/watch?v=ifOTdD6nscw",
   "summary": "Follow the Man-at-Arms Rush AoE2 build order across 19 executable steps, with population and resource splits.",
@@ -23,13 +23,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 6,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 2,
@@ -42,13 +36,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 3,
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 3,
@@ -61,13 +49,7 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 1,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 4,
@@ -80,13 +62,7 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 1,
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 5,
@@ -99,13 +75,7 @@
         "food": 11,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 4,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 6,
@@ -124,13 +94,7 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 3,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 8,
@@ -156,23 +120,7 @@
         "food": 8,
         "gold": 3,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 1,
-          "to": "gold"
-        },
-        {
-          "amount": 4,
-          "from": "food",
-          "to": "wood"
-        },
-        {
-          "amount": 2,
-          "from": "food",
-          "to": "gold"
-        }
-      ]
+      }
     },
     {
       "number": 10,

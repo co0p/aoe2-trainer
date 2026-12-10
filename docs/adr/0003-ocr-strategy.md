@@ -1,5 +1,6 @@
 # 0003 — Field-level OCR for the game state
 
+- Superseded by: 0007
 - Date: 2026-12-08
 
 ## Context

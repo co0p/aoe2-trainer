@@ -1,0 +1,158 @@
+{
+  "id": "13-fast-castle-light-cav-relic-control",
+  "name": "Arena 27+2 Light Cav \u0026 Relic Boom",
+  "sourceUrl": "https://aoebuddy.com/build-orders/13-fast-castle-light-cav-relic-control",
+  "extractedAt": "2026-12-10T09:10:54.883925Z",
+  "author": "Survivalist",
+  "guideUrl": "https://www.youtube.com/watch?v=bJKtl1bg50c",
+  "summary": "Follow the Arena 27+2 Light Cav \u0026 Relic Boom AoE2 build order across 14 executable steps, with population and resource splits.",
+  "target": {
+    "population": 2,
+    "villagers": 26,
+    "feudalTime": "11:45"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Place the first 6 villagers on sheep and push deer efficiently with the Scout",
+      "icon": "Deer",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send the next 4 villagers to wood; this route plans roughly 4 Dark Age farms",
+      "icon": "Wood",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Bring both boars under the Town Center and prioritize efficient hunt; start farms whenever hunters cannot fit cleanly",
+      "icon": "Boar"
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Establish 4 villagers on berries, then grow the wood count to 7–9 depending on how early you want the Castle Town Centers",
+      "icon": "Mill on berries",
+      "villagers": 24,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 16,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send the final 2 Dark Age villagers to gold",
+      "icon": "Gold",
+      "villagers": 26,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 16,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Click Feudal Age at 27 population",
+      "icon": "Feudal Age",
+      "villagers": 26,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 16,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Transition to Feudal",
+      "text": "At about 60% of the Feudal transition, build a Barracks where the opponent cannot see it; keep scouting relics and return the Scout before the enemy reaches Feudal",
+      "icon": "Scout Cavalry",
+      "villagers": 26
+    },
+    {
+      "number": 8,
+      "age": "Feudal Age",
+      "text": "Queue 2 Feudal villagers. Start the Market immediately, add the Stable, and research Double-Bit Axe when food allows",
+      "icon": "Double-Bit Axe",
+      "villagers": 28,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 16,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Feudal Age",
+      "text": "Click Castle Age as soon as the two Feudal buildings finish; research Horse Collar after the click if it would delay the uptime",
+      "icon": "Castle Age",
+      "villagers": 28
+    },
+    {
+      "number": 10,
+      "age": "Transition to Castle",
+      "text": "During the Castle transition, add farms according to the plan: more farms sustain more Scouts, fewer farms preserve wood for faster Town Centers",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 11,
+      "age": "Castle Age",
+      "text": "Produce about 6 Scouts, upgrade them to Light Cavalry on reaching Castle Age, and use them to watch the gates and stop forward villagers",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 12,
+      "age": "Castle Age",
+      "text": "Place a forward Monastery and produce 2 Monks; the initial 2 gold miners are enough for them if relic control is the priority",
+      "icon": "Monk",
+      "villagers": 26,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 16,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Castle Age",
+      "text": "Add the second and third Town Centers as wood allows, then spend wood continuously on farms and houses while all Town Centers produce",
+      "icon": "Town Center"
+    },
+    {
+      "number": 14,
+      "age": "Castle Age",
+      "text": "At roughly 18 farms, decide between Castle Age pressure, stone for a castle, or continuing to about 30 farms and 70 villagers for an Imperial click",
+      "icon": "Castle Age",
+      "villagers": 70,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 18,
+        "gold": 2,
+        "stone": 0
+      }
+    }
+  ]
+}

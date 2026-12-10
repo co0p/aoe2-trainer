@@ -62,20 +62,6 @@ func TestParse(t *testing.T) {
 	if first.VillagerSplit == nil || first.VillagerSplit.Wood != 0 || first.VillagerSplit.Food != 6 || first.VillagerSplit.Gold != 0 || first.VillagerSplit.Stone != 0 {
 		t.Errorf("first villager split = %+v", first.VillagerSplit)
 	}
-	if len(first.Moves) != 1 || first.Moves[0].Amount != 6 || first.Moves[0].To != "food" || first.Moves[0].From != "" {
-		t.Errorf("first moves = %+v", first.Moves)
-	}
-
-	second := order.Steps[1]
-	if len(second.Moves) != 1 || second.Moves[0].Amount != 3 || second.Moves[0].To != "wood" {
-		t.Errorf("second moves = %+v", second.Moves)
-	}
-
-	tenth := order.Steps[9]
-	if len(tenth.Moves) != 1 || tenth.Moves[0].Amount != 2 || tenth.Moves[0].From != "food" || tenth.Moves[0].To != "wood" {
-		t.Errorf("tenth moves = %+v", tenth.Moves)
-	}
-
 	last := order.Steps[18]
 	if last.Number != 19 || last.Age != "Castle Age" {
 		t.Errorf("last step = %+v", last)
@@ -91,4 +77,34 @@ func countByAge(steps []buildorder.Step) map[string]int {
 		counts[step.Age]++
 	}
 	return counts
+}
+
+func TestParseSignatureStrategy(t *testing.T) {
+	page, err := os.ReadFile("../../../testdata/04-armenian-spear-rush-into-fast-castle-relic-control.html")
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	order, err := New().Parse(page, "https://aoebuddy.com/build-orders/04-armenian-spear-rush-into-fast-castle-relic-control")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !order.Signature {
+		t.Error("signature = false, want true for a signature strategy")
+	}
+}
+
+func TestParseStandardStrategyIsNotSignature(t *testing.T) {
+	page, err := os.ReadFile("../../../testdata/02-1-stable-scouts.html")
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	order, err := New().Parse(page, sourceURL)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if order.Signature {
+		t.Error("signature = true, want false for a standard strategy")
+	}
 }

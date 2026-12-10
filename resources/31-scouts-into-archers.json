@@ -1,0 +1,249 @@
+{
+  "id": "31-scouts-into-archers",
+  "name": "Scouts → Archers",
+  "sourceUrl": "https://aoebuddy.com/build-orders/31-scouts-into-archers",
+  "extractedAt": "2026-12-10T09:11:00.847934Z",
+  "author": "Morley Games",
+  "guideUrl": "https://www.youtube.com/watch?v=d565j04Jn6E",
+  "summary": "An open-map transition that uses Archers to clear the Spearmen made against your Scouts. This version advances with 18 villagers plus the Scout: 19 total population. Two ranges and eight gold miners are a substantial Feudal commitment.",
+  "target": {
+    "population": 19,
+    "villagers": 18,
+    "feudalTime": "8:50"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send 2 villagers to wood",
+      "icon": "Wood",
+      "villagers": 8,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send 1 vil to hunt under TC",
+      "icon": "Boar",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "1 to make a house then mill",
+      "icon": "House",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "1 to get second boar",
+      "icon": "Boar",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "[Optional] Lure deer with scout once you've found all sheep",
+      "icon": "Deer"
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Send 6 vils to hunt under TC",
+      "icon": "Boar",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 16,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Research Loom",
+      "icon": "Loom"
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 8:50)",
+      "icon": "Feudal Age",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 16,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Move 6 vils from hunt to wood until you have 8 on one lumber camp or 9 on two lumber camps",
+      "icon": "Wood",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Move 4 vils from hunt to berries",
+      "icon": "Mill on berries",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Send 2 vils from hunt to make barracks and a house",
+      "icon": "Barracks",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Research Double-Bit Axe",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "[Optional] Get Horse Collar",
+      "icon": "Horse Collar"
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Make a stable",
+      "icon": "Stable"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "Vils from TC go to hunt or straggler trees",
+      "icon": "Wood"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Make 1 spear minimum, more is optional depending on situation",
+      "icon": "Spearman"
+    },
+    {
+      "number": 19,
+      "age": "Feudal Age",
+      "text": "Make scouts",
+      "icon": "Scout Cavalry"
+    },
+    {
+      "number": 20,
+      "age": "Feudal Age",
+      "text": "Start making farms as soon as you can afford them, until around 8 farms",
+      "icon": "Farm"
+    },
+    {
+      "number": 21,
+      "age": "Feudal Age",
+      "text": "Send 8 vils from tc to gold and make a mining camp",
+      "icon": "Mining Camp"
+    },
+    {
+      "number": 22,
+      "age": "Feudal Age",
+      "text": "Make 2 ranges as soon as you can afford them",
+      "icon": "Archery Range"
+    },
+    {
+      "number": 23,
+      "age": "Feudal Age",
+      "text": "Start making archers",
+      "icon": "Archer"
+    },
+    {
+      "number": 24,
+      "age": "Feudal Age",
+      "text": "When berries run out send them to either wood or farms",
+      "icon": "Mill on berries"
+    },
+    {
+      "number": 25,
+      "age": "Feudal Age",
+      "text": "Make a blacksmith and get Fletching",
+      "icon": "Fletching"
+    },
+    {
+      "number": 26,
+      "age": "Feudal Age",
+      "text": "Vils from the TC go back to making farms",
+      "icon": "Farm"
+    }
+  ]
+}

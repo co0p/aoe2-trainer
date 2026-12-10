@@ -2,7 +2,7 @@
   "id": "11-2-range-archer-flank-team-game",
   "name": "2-Range Archer Flank: Team Game",
   "sourceUrl": "https://aoebuddy.com/build-orders/11-2-range-archer-flank-team-game",
-  "extractedAt": "2026-12-08T10:15:02.750911Z",
+  "extractedAt": "2026-12-10T09:10:54.186082Z",
   "author": "Dragonstar",
   "guideUrl": "https://www.youtube.com/watch?v=icudl14VNUE",
   "summary": "Follow the 2-Range Archer Flank: Team Game AoE2 build order across 23 executable steps, with population and resource splits.",
@@ -23,13 +23,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 6,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 2,
@@ -42,13 +36,7 @@
         "food": 8,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 2,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 3,
@@ -74,13 +62,7 @@
         "food": 8,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 3,
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 5,
@@ -93,13 +75,7 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 1,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 6,
@@ -112,13 +88,7 @@
         "food": 9,
         "gold": 1,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 1,
-          "to": "gold"
-        }
-      ]
+      }
     },
     {
       "number": 7,
@@ -131,13 +101,7 @@
         "food": 14,
         "gold": 1,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 5,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 8,
@@ -163,14 +127,7 @@
         "food": 9,
         "gold": 1,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 5,
-          "from": "food",
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 10,
@@ -209,13 +166,7 @@
         "food": 9,
         "gold": 7,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 6,
-          "to": "gold"
-        }
-      ]
+      }
     },
     {
       "number": 13,

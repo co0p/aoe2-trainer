@@ -2,7 +2,7 @@
   "id": "01-1-range-archers",
   "name": "1-Range Archers",
   "sourceUrl": "https://aoebuddy.com/build-orders/01-1-range-archers",
-  "extractedAt": "2026-12-08T10:14:25.594289Z",
+  "extractedAt": "2026-12-10T09:10:51.563284Z",
   "author": "Survivalist",
   "guideUrl": "https://www.youtube.com/watch?v=9dYOn2oiTgU",
   "summary": "Follow the 1-Range Archers AoE2 build order across 21 executable steps, with population and resource splits.",
@@ -23,13 +23,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 6,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 2,
@@ -42,13 +36,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 3,
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 3,
@@ -61,13 +49,7 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 1,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 4,
@@ -80,13 +62,7 @@
         "food": 8,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 1,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 5,
@@ -105,13 +81,7 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 6,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 7,
@@ -124,13 +94,7 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 2,
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 8,
@@ -162,14 +126,7 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 5,
-          "from": "food",
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 11,
@@ -182,14 +139,7 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 2,
-          "from": "food",
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 12,
@@ -215,14 +165,7 @@
         "food": 5,
         "gold": 2,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 2,
-          "from": "food",
-          "to": "gold"
-        }
-      ]
+      }
     },
     {
       "number": 14,
@@ -247,13 +190,7 @@
         "food": 5,
         "gold": 4,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 2,
-          "to": "gold"
-        }
-      ]
+      }
     },
     {
       "number": 17,

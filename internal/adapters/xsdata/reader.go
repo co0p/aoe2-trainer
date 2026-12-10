@@ -9,13 +9,25 @@ import (
 	"github.com/co0p/aoe2-trainer/internal/domain/gamestate"
 )
 
+// telemetryTechs are the tech IDs in bit order: bit i of techBits reports
+// telemetryTechs[i]. The XS script uses the same order.
+var telemetryTechs = [...]int{14, 22, 101, 102, 103, 199, 200, 203, 202, 435, 213}
+
+// telemetryBuildings are the building object IDs in record order. The XS
+// script writes one count for each, in this order.
+var telemetryBuildings = [...]int{10, 12, 18, 50, 49, 68, 70, 71, 72, 79, 82, 84, 86, 30, 45, 562, 584}
+
 const (
 	// snapshotMagic identifies an xsdata record. In the XS script the same
 	// value is written as a decimal literal.
 	snapshotMagic   = 481851953
-	snapshotVersion = 1
-	recordFields    = 16
-	recordSize      = recordFields * 4
+	snapshotVersion = 2
+
+	headerFields   = 15
+	techBitsField  = headerFields
+	buildingsField = headerFields + 1
+	recordFields   = buildingsField + len(telemetryBuildings) + 1
+	recordSize     = recordFields * 4
 )
 
 var ages = [...]string{"Dark Age", "Feudal Age", "Castle Age", "Imperial Age"}
@@ -91,6 +103,17 @@ func parseRecord(data []byte) (Snapshot, bool) {
 		return Snapshot{}, false
 	}
 
+	researched := make(map[int]bool)
+	for i, id := range telemetryTechs {
+		if fields[techBitsField]&(1<<i) != 0 {
+			researched[id] = true
+		}
+	}
+	buildings := make(map[int]int, len(telemetryBuildings))
+	for i, id := range telemetryBuildings {
+		buildings[id] = int(fields[buildingsField+i])
+	}
+
 	return Snapshot{
 		Sequence: int(fields[2]),
 		GameTime: int(fields[3]),
@@ -109,7 +132,9 @@ func parseRecord(data []byte) (Snapshot, bool) {
 				Total: int(fields[12]),
 				Idle:  int(fields[13]),
 			},
-			Age: ageName(fields[14]),
+			Age:        ageName(fields[14]),
+			Researched: researched,
+			Buildings:  buildings,
 		},
 	}, true
 }

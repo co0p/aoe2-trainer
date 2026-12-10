@@ -1,18 +1,18 @@
 package jsonfile
 
 import (
-	"os"
-	"path/filepath"
 	"testing"
+	"testing/fstest"
 )
 
-func TestLoadDir(t *testing.T) {
-	dir := t.TempDir()
-	write(t, filepath.Join(dir, "b.json"), `{"id":"b","name":"Second","steps":[]}`)
-	write(t, filepath.Join(dir, "a.json"), `{"id":"a","name":"First","steps":[]}`)
-	write(t, filepath.Join(dir, "notes.txt"), `ignored`)
+func TestLoadFSReadsBuildOrdersInNameOrder(t *testing.T) {
+	fsys := fstest.MapFS{
+		"b.json":    {Data: []byte(`{"id":"b","name":"Second","steps":[]}`)},
+		"a.json":    {Data: []byte(`{"id":"a","name":"First","steps":[]}`)},
+		"notes.txt": {Data: []byte(`ignored`)},
+	}
 
-	orders, err := LoadDir(dir)
+	orders, err := LoadFS(fsys, ".")
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -27,19 +27,16 @@ func TestLoadDir(t *testing.T) {
 	}
 }
 
-func TestLoadDirMissing(t *testing.T) {
-	orders, err := LoadDir(filepath.Join(t.TempDir(), "missing"))
+func TestLoadFSKeepsSignatureAndAuthor(t *testing.T) {
+	fsys := fstest.MapFS{
+		"a.json": {Data: []byte(`{"id":"a","name":"First","author":"Sitaux","signature":true,"steps":[]}`)},
+	}
+
+	orders, err := LoadFS(fsys, ".")
 	if err != nil {
 		t.Fatal(err)
 	}
-	if len(orders) != 0 {
-		t.Errorf("orders = %d", len(orders))
-	}
-}
-
-func write(t *testing.T, path, data string) {
-	t.Helper()
-	if err := os.WriteFile(path, []byte(data), 0o644); err != nil {
-		t.Fatal(err)
+	if !orders[0].Signature || orders[0].Author != "Sitaux" {
+		t.Errorf("order = %+v, want signature and author", orders[0])
 	}
 }

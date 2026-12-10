@@ -1,0 +1,208 @@
+{
+  "id": "38-phosphoru-fast-castle-organ-guns",
+  "name": "Fast Castle → Organ Guns",
+  "sourceUrl": "https://aoebuddy.com/build-orders/38-phosphoru-fast-castle-organ-guns",
+  "extractedAt": "2026-12-10T09:11:03.087822Z",
+  "author": "Red Phosphorus",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=LK1bnJh7qAA",
+  "summary": "Follow the Fast Castle → Organ Guns AoE2 build order across 22 executable steps, with population and resource splits.",
+  "target": {},
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Queue villagers immediately. Build two houses with the 3 starting villagers, then send all 3 to sheep",
+      "icon": "House",
+      "villagers": 3,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 3,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send villagers 4 through 6 to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Use villager 7 to lure the first boar",
+      "icon": "Boar",
+      "villagers": 7,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send villagers 8 through 11 to wood. Villager 8 builds the lumber camp; villager 9 builds two houses and at most 5 palisade tiles back to the Town Center before joining wood",
+      "icon": "Wood",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send villagers 12 through 16 to boar, deer or sheep under the Town Center. Lure the second boar around villager 11 and avoid unnecessary food decay",
+      "icon": "Boar",
+      "villagers": 16,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Villager 17 builds a mill on berries. Move 4 villagers from food under the Town Center to berries, then send villager 18 there for 6 on berries total",
+      "icon": "Mill on berries",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Villager 19 builds a mining camp on your safest stone. Send villagers 19 through 22 plus 2 villagers from food under the Town Center to stone",
+      "icon": "Stone",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 12,
+        "gold": 0,
+        "stone": 6
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Keep the base extremely compact: small-wall the wood and stone and use the resource camps as part of the enclosure",
+      "icon": "Palisade Wall",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 12,
+        "gold": 0,
+        "stone": 6
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Research Loom, then click Feudal Age",
+      "icon": "Feudal Age",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 12,
+        "gold": 0,
+        "stone": 6
+      }
+    },
+    {
+      "number": 10,
+      "age": "Feudal Age",
+      "text": "Against Men-at-Arms or archers, build a defensive tower covering the stone and overload the protected stone rather than surrendering it",
+      "icon": "Man-at-Arms"
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Build the market with 2 villagers and the blacksmith with 1. Make up to 2 Feudal villagers only when safe; make none under heavy pressure",
+      "icon": "Blacksmith"
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Use the market to force the Castle click. Under Feudal pressure, usually sell 100 stone and 100 wood. Against another Fast Castle, sell 300 stone and 100 wood, then buy 100 food",
+      "icon": "Market"
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "If stone access was badly damaged, do not sell stone: sell roughly 300 wood or food instead, accept a later click and preserve the 650 stone required for the castle",
+      "icon": "Market"
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Click Castle Age. The target state is Castle Age by 14:30 or earlier, 650 stone, 20+ surviving villagers and enough resources banked for the first units",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "During the Castle transition, keep mining until 650 stone and preserve the compact walls. Villager fights are acceptable if they keep the opponent away from berries and stone",
+      "icon": "Stone"
+    },
+    {
+      "number": 16,
+      "age": "Castle Age",
+      "text": "On reaching Castle Age, use the stone miners to place a defensive castle that protects both stone and wood whenever possible",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 17,
+      "age": "Castle Age",
+      "text": "Shift the economy toward wood and gold and produce Organ Guns continuously. Sell food when a critical military tool is missing instead of growing the economy",
+      "icon": "Organ Gun"
+    },
+    {
+      "number": 18,
+      "age": "Castle Age",
+      "text": "Circle an open base and deny wood, gold, berries and farms. Break palisades while denying re-walls; if the opponent is stonewalled, make the 3rd or 4th castle unit a Petard",
+      "icon": "Castle"
+    },
+    {
+      "number": 19,
+      "age": "Castle Age",
+      "text": "Against extended Feudal and defensive towers, camp with 2 mutually covering Organ Guns and add a Siege Workshop. Prefer a Mangonel normally; use Rams when urgently forcing the Town Center",
+      "icon": "Battering Ram"
+    },
+    {
+      "number": 20,
+      "age": "Castle Age",
+      "text": "Once the opponent reaches Castle Age, usually open a Monastery: research Sanctity, then idle the castle and sell wood if necessary to afford Redemption and convert enemy Mangonels",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 21,
+      "age": "Castle Age",
+      "text": "Against defensive monks, add Rams quickly and send one repair villager with the push. Keep monks from repairing the Town Center while the Rams attack",
+      "icon": "Monk"
+    },
+    {
+      "number": 22,
+      "age": "Castle Age",
+      "text": "Resume farms and villager production only when the push already has every tool it needs. This is an all-in timing attack: do not boom while a missing unit or technology would decide the game",
+      "icon": "Farm"
+    }
+  ]
+}

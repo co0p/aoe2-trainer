@@ -15,19 +15,10 @@ import (
 	"github.com/co0p/aoe2-trainer/internal/domain/progression"
 )
 
-// FrameSource captures the game window. It is nil when the state source reads
-// from somewhere other than a captured frame.
-type FrameSource func() ([]byte, error)
-
-// StateReader turns a captured frame into the live game state. When the source
-// has no FrameSource, the frame is nil.
-type StateReader func([]byte) (gamestate.State, error)
-
 // Source describes where the session reads the live game state from.
 type Source struct {
-	Capture FrameSource
-	Read    StateReader
-	Label   string
+	Read  func() (gamestate.State, error)
+	Label string
 }
 
 func (s Source) label() string {
@@ -102,17 +93,7 @@ func guide(ctx context.Context, tracker *progression.Tracker, source Source, wri
 		case <-ticker.C:
 		}
 
-		var frame []byte
-		if source.Capture != nil {
-			var err error
-			frame, err = source.Capture()
-			if err != nil {
-				errors.log("could not capture the game window", err)
-				continue
-			}
-		}
-
-		state, err := source.Read(frame)
+		state, err := source.Read()
 		if err != nil {
 			errors.log("could not read the "+source.label(), err)
 			continue

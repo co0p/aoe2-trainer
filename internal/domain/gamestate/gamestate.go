@@ -24,4 +24,8 @@ type State struct {
 	Resources Resources
 	Villagers Villagers
 	Age       string
+	// Researched holds the technology IDs the game reports as done.
+	Researched map[int]bool
+	// Buildings counts the alive buildings of each tracked object ID.
+	Buildings map[int]int
 }

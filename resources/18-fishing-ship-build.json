@@ -1,0 +1,136 @@
+{
+  "id": "18-fishing-ship-build",
+  "name": "Generic 19-pop Hybrid Opening",
+  "sourceUrl": "https://aoebuddy.com/build-orders/18-fishing-ship-build",
+  "extractedAt": "2026-12-10T09:10:56.142152Z",
+  "author": "Survivalist",
+  "guideUrl": "https://www.youtube.com/watch?v=5KBobgUFNdw",
+  "summary": "Follow the Generic 19-pop Hybrid Opening AoE2 build order across 12 executable steps, with population and resource splits.",
+  "target": {
+    "population": 20,
+    "feudalTime": "8:25"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Place the first 6 villagers on food, bringing in boar or deer as soon as they are found",
+      "icon": "Deer",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send the next 4 villagers to wood and build a Lumber Camp",
+      "icon": "Lumber Camp",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send the next villager toward the pond. Use a lumberjack for the next house and force-drop wood as needed to reach 150 for the Dock",
+      "icon": "Dock",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Build the Dock, small-wall the dock villager when possible, and produce Fishing Ships continuously",
+      "icon": "Dock"
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Grow to 7 villagers on wood, then send the remaining Dark Age villagers to hunt or food under the Town Center",
+      "icon": "Wood",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 7,
+        "food": 11,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "After the third Fishing Ship is queued, research Loom and click Feudal at 19 population if execution is clean; 20 population is acceptable",
+      "icon": "Loom",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 7,
+        "food": 11,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Transition to Feudal",
+      "text": "During Loom, send 1 villager across the map toward the opponent’s pond to contest or place a dock",
+      "icon": "Loom"
+    },
+    {
+      "number": 8,
+      "age": "Transition to Feudal",
+      "text": "Rebalance during the transition toward 13 on wood, 4 on gold and 1 forward; the Fishing Ships provide most of the food income",
+      "icon": "Wood",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 13,
+        "food": 0,
+        "gold": 4,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Feudal Age",
+      "text": "On reaching Feudal, research Double-Bit Axe and queue 2 Fire Galleys immediately when the opponent already has a dock in the contested pond",
+      "icon": "Double-Bit Axe",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 13,
+        "food": 0,
+        "gold": 4,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Feudal Age",
+      "text": "If land aggression is coming, add a Barracks for Spearmen. Otherwise an Archery Range is the natural follow-up because the economy is already on wood and gold",
+      "icon": "Archery Range"
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Keep spending wood on houses and Fishing Ships; add a Mill before the Market, then use the strong fish economy to click Castle quickly",
+      "icon": "Market"
+    },
+    {
+      "number": 12,
+      "age": "Castle Age",
+      "text": "A ranged continuation aims for 8–10 Crossbowmen at the Castle timing; avoid an automatic 3-TC boom because the fish already represents extra economy",
+      "icon": "Crossbowman"
+    }
+  ]
+}

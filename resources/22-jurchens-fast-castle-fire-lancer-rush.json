@@ -1,0 +1,247 @@
+{
+  "id": "22-jurchens-fast-castle-fire-lancer-rush",
+  "name": "Fast Castle into Fire Lancers",
+  "sourceUrl": "https://aoebuddy.com/build-orders/22-jurchens-fast-castle-fire-lancer-rush",
+  "extractedAt": "2026-12-10T09:10:57.513712Z",
+  "author": "Morley Games",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=9ZF-vpOUiIE",
+  "summary": "Follow the Fast Castle into Fire Lancers AoE2 build order across 26 executable steps, with population and resource splits.",
+  "target": {
+    "feudalTime": "10:30"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send 4 villagers to wood",
+      "icon": "Wood",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "1 to make a house then mill",
+      "icon": "House",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "1 to get second boar",
+      "icon": "Boar",
+      "villagers": 13,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "NOTE: Lure deer (2 at least mandatory)",
+      "icon": "Deer"
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send 2 vil to hunt under TC",
+      "icon": "Boar",
+      "villagers": 15,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 11,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Send 4 vils to berries",
+      "icon": "Mill on berries",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Send 3 villagers to gold",
+      "icon": "Gold",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 15,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Research Loom",
+      "icon": "Loom"
+    },
+    {
+      "number": 11,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 10:30)",
+      "icon": "Feudal Age",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 15,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Nothing to do but stay sharp and watch out for any aggression from opponent NOTE: If you want to be extra safe, small wall your wood/gold using a few",
+      "icon": "Wood"
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "palisades, to protect yourself against melee units. If berries get attacked you can simply run the vils away and send them to the hunt under TC",
+      "icon": "Mill on berries"
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Take 3 wood villagers and make a market and a blacksmith (2 on market, 1 on blacksmith)",
+      "icon": "Blacksmith"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Send 2 villagers to wood",
+      "icon": "Wood",
+      "villagers": 24,
+      "villagerSplit": {
+        "wood": 6,
+        "food": 15,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Research Castle Age (perfect landing time: 14:00)",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 17,
+      "age": "Castle Age",
+      "text": "NOTE: Do NOT sell stone unless you need to, we might need a tower to defend ourselves",
+      "icon": "Stone"
+    },
+    {
+      "number": 18,
+      "age": "Castle Age",
+      "text": "Send all 10 vils from TC to wood and make a 2nd lumber camp",
+      "icon": "Lumber Camp",
+      "villagers": 24,
+      "villagerSplit": {
+        "wood": 16,
+        "food": 5,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 19,
+      "age": "Castle Age",
+      "text": "Make 2 barracks",
+      "icon": "Barracks"
+    },
+    {
+      "number": 20,
+      "age": "Castle Age",
+      "text": "Get infantry armor",
+      "icon": "Blacksmith"
+    },
+    {
+      "number": 21,
+      "age": "Castle Age",
+      "text": "NOTE: We skip all economy techs for now"
+    },
+    {
+      "number": 22,
+      "age": "Castle Age",
+      "text": "Make Fire Lancers from both barracks",
+      "icon": "Barracks"
+    },
+    {
+      "number": 23,
+      "age": "Castle Age",
+      "text": "When you get control of the map, send a villager forward to make a siege workshop close to opponents base",
+      "icon": "Siege Workshop"
+    },
+    {
+      "number": 24,
+      "age": "Castle Age",
+      "text": "New villagers from TC go to wood/gold (whatever is needed most)",
+      "icon": "Wood"
+    },
+    {
+      "number": 25,
+      "age": "Castle Age",
+      "text": "when berries run out make farms around the TC with them",
+      "icon": "Mill on berries"
+    },
+    {
+      "number": 26,
+      "age": "Castle Age",
+      "text": "Get Squires When you can afford it (buy 100 food from market if needed)",
+      "icon": "Market"
+    }
+  ]
+}

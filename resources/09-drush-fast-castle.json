@@ -1,0 +1,242 @@
+{
+  "id": "09-drush-fast-castle",
+  "name": "Drush Fast Castle → Crossbow",
+  "sourceUrl": "https://aoebuddy.com/build-orders/09-drush-fast-castle",
+  "extractedAt": "2026-12-10T09:10:53.881539Z",
+  "author": "Liereyy",
+  "guideUrl": "https://www.youtube.com/watch?v=ewxs37O5ECM",
+  "summary": "Follow the Drush Fast Castle → Crossbow AoE2 build order across 26 executable steps, with population and resource splits.",
+  "target": {
+    "population": 33,
+    "villagers": 2,
+    "feudalTime": "12:35"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send 4 villagers to wood",
+      "icon": "Wood",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send 1 vil to make 2 houses then barracks. NOTE: After making the barracks, continue walling your map with palisades and 1-2 houses (don't get housed)",
+      "icon": "Barracks"
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send 1 vil to get 10 gold, then go back to boar",
+      "icon": "Boar",
+      "villagers": 13,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Make 3 militias and send them forward to harass opponent",
+      "icon": "Militia"
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send 1 vil to get second boar",
+      "icon": "Boar",
+      "villagers": 14,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Send next 5 vils to berries and build a mill",
+      "icon": "Mill on berries",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Send next 4 vils to wood on 1 lumber camp",
+      "icon": "Wood",
+      "villagers": 23,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Research Loom (you don't want to delay Loom too much so you don't lose vils to a Feudal Age scout)",
+      "icon": "Feudal Age"
+    },
+    {
+      "number": 11,
+      "age": "Dark Age",
+      "text": "Send 4 villagers to gold",
+      "icon": "Gold",
+      "villagers": 27,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 14,
+        "gold": 4,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 12:35)",
+      "icon": "Feudal Age",
+      "villagers": 27,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 14,
+        "gold": 4,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Finish walling your map using any villager that's available. Once finished walling, they can go on any resource you deem necessary",
+      "icon": "Villager"
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Continue harassing opponent with your militia and scout",
+      "icon": "Militia"
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Send 2 villagers to gold",
+      "icon": "Gold",
+      "villagers": 29,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 14,
+        "gold": 6,
+        "stone": 0
+      }
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Make a range with 2 vils + blacksmith with 1",
+      "icon": "Archery Range"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "NOTE: If you get attacked or things go wrong, feel free to spend more time in Feudal Age, and even abandon the FC plan if necessary",
+      "icon": "Feudal Age"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Research Castle Age (perfect landing time: 16:05)",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 19,
+      "age": "Castle Age",
+      "text": "Start massing archers from 1 range",
+      "icon": "Archer"
+    },
+    {
+      "number": 20,
+      "age": "Castle Age",
+      "text": "Research Double-Bit Axe",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 21,
+      "age": "Castle Age",
+      "text": "Research Horse Collar",
+      "icon": "Horse Collar"
+    },
+    {
+      "number": 22,
+      "age": "Castle Age",
+      "text": "Research Fletching",
+      "icon": "Fletching"
+    },
+    {
+      "number": 23,
+      "age": "Castle Age",
+      "text": "When berries run out, send the vils to whatver you think is best for your follow-up",
+      "icon": "Mill on berries"
+    },
+    {
+      "number": 24,
+      "age": "Feudal Age",
+      "text": "Add the second Archery Range during the Castle transition and preserve the Archer mass",
+      "icon": "Archery Range"
+    },
+    {
+      "number": 25,
+      "age": "Castle Age",
+      "text": "On reaching Castle Age, research Crossbowman and Bodkin Arrow immediately, then move out as one group",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 26,
+      "age": "Castle Age",
+      "text": "Add a Siege Workshop against compact ranged defense or Town Centers; otherwise keep both ranges producing and grow the farm economy",
+      "icon": "Siege Workshop"
+    }
+  ]
+}

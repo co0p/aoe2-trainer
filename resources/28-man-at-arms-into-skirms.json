@@ -1,0 +1,177 @@
+{
+  "id": "28-man-at-arms-into-skirms",
+  "name": "22-pop MAA into Archers / Skirmishers",
+  "sourceUrl": "https://aoebuddy.com/build-orders/28-man-at-arms-into-skirms",
+  "extractedAt": "2026-12-10T09:10:59.569129Z",
+  "author": "St4rk",
+  "guideUrl": "https://www.youtube.com/watch?v=ONYiSjug-a4",
+  "summary": "Follow the 22-pop MAA into Archers / Skirmishers AoE2 build order across 14 executable steps, with population and resource splits.",
+  "target": {
+    "population": 22,
+    "villagers": 21,
+    "feudalTime": "10:05"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Place the first 6 villagers on sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send the next 4 villagers to wood and build a Lumber Camp",
+      "icon": "Lumber Camp",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Lure the first boar, then build a house and Mill with the next available villager",
+      "icon": "Boar"
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Establish 6 villagers on berries and keep 8 hunters on boar or sheep under the Town Center; lure the second boar in time",
+      "icon": "Mill on berries",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send 1 villager forward to build the Barracks early enough for Militia production during the transition",
+      "icon": "Militia",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send the final 2 Dark Age villagers to gold; skip Loom only when both boar lures are safe",
+      "icon": "Loom",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 14,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Click Feudal at 22 population and queue 3 Militia immediately so they are already crossing the map before the age completes",
+      "icon": "Militia",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 14,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Transition to Feudal",
+      "text": "During the transition, seed about 3 farms and move food villagers to a second Lumber Camp until the economy reaches roughly 12 on wood",
+      "icon": "Wood",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 7,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Feudal Age",
+      "text": "On reaching Feudal, research Man-at-Arms and Double-Bit Axe, then attack before the opponent’s first Scouts or archers are ready",
+      "icon": "Double-Bit Axe",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 7,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Feudal Age",
+      "text": "Build the first Archery Range after the wood economy is organized; add the second Range next and immediately follow it with a Blacksmith",
+      "icon": "Archery Range",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 7,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Produce an archer/skirmisher mix by default and research Fletching by the time the first 5 ranged units are ready",
+      "icon": "Fletching"
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "If committing to pure archers, grow to 6 gold miners. For more skirmishers, keep adding farms instead",
+      "icon": "Skirmisher",
+      "villagers": 30,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 12,
+        "gold": 6,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Grow toward 18–20 farms, add Padded Archer Armor when fighting ranged units, then research Wheelbarrow before the Castle click",
+      "icon": "Wheelbarrow",
+      "villagers": 38,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 20,
+        "gold": 6,
+        "stone": 0
+      }
+    },
+    {
+      "number": 14,
+      "age": "Transition to Castle",
+      "text": "During the Castle transition, move 6–8 farmers to wood for a Crossbow and Town Center continuation; keep the farms if switching to Knights instead",
+      "icon": "Crossbowman"
+    }
+  ]
+}

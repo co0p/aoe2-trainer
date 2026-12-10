@@ -1,0 +1,263 @@
+{
+  "id": "36-generic-man-at-arms-into-skirmishers",
+  "name": "Generic Man-at-Arms into Skirmishers",
+  "sourceUrl": "https://aoebuddy.com/build-orders/36-generic-man-at-arms-into-skirmishers",
+  "extractedAt": "2026-12-10T09:11:02.400029Z",
+  "author": "AoE Buddy",
+  "summary": "Follow the Generic Man-at-Arms into Skirmishers AoE2 build order across 23 executable steps, with population and resource splits.",
+  "target": {
+    "feudalTime": "8:50"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "3 vils to wood and make a house as part of a wall near the lumber camp",
+      "icon": "Lumber Camp",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "[Mandatory] Lure at least 2 deer once you've found both boars",
+      "icon": "Deer"
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Next 5 vils to hunt under TC (get the second boar when needed)",
+      "icon": "Boar",
+      "villagers": 15,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "1 to make barracks then a house at the front of the base",
+      "icon": "Barracks"
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Next 2 vils to hunt under TC",
+      "icon": "Boar",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "After luring deer make sure to find the rest of your sheep, then find your opponent with your scout",
+      "icon": "Sheep"
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Research Loom",
+      "icon": "Loom"
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 8:50)",
+      "icon": "Feudal Age",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Move 5 vils from hunt to wood",
+      "icon": "Wood",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Send 2 vils from hunt and/or the barracks builder to build a mining camp on gold",
+      "icon": "Barracks",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 7,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Make 3 militia then send them out",
+      "icon": "Militia"
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Make a mill on berries with 1",
+      "icon": "Mill on berries",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 7,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Research Man-at-Arms",
+      "icon": "Man-at-Arms"
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "Research Double-Bit Axe",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "Send 5 more vils to berries and start seeding farms when hunt runs out",
+      "icon": "Mill on berries",
+      "villagers": 23,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 12,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Make an archery range as soon as villager production is secured",
+      "icon": "Archery Range",
+      "villagers": 23,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 12,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 19,
+      "age": "Feudal Age",
+      "text": "After the Man-at-Arms upgrade, move the 2 gold villagers to wood unless you plan an archer switch",
+      "icon": "Man-at-Arms",
+      "villagers": 23,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 11,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 20,
+      "age": "Feudal Age",
+      "text": "Produce 3–5 skirmishers and join the surviving Men-at-Arms; do not overproduce if the opponent leaves archers",
+      "icon": "Man-at-Arms",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 11,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 21,
+      "age": "Feudal Age",
+      "text": "Send the next 2 villagers to wood to sustain skirmisher production and farms",
+      "icon": "Skirmisher",
+      "villagers": 25,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 11,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 22,
+      "age": "Feudal Age",
+      "text": "Add a blacksmith and research Fletching only when you will keep the skirmishers active",
+      "icon": "Fletching",
+      "villagers": 23,
+      "villagerSplit": {
+        "wood": 12,
+        "food": 11,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 23,
+      "age": "Feudal Age",
+      "text": "Seed farms steadily; scout the opponent and either add a second range, switch to archers, or prepare Castle Age",
+      "icon": "Castle Age",
+      "villagers": 25,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    }
+  ]
+}

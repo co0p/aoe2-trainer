@@ -1,0 +1,191 @@
+{
+  "id": "21-japanese-man-at-arms-rush",
+  "name": "Japanese 20-pop MAA into Archers",
+  "sourceUrl": "https://aoebuddy.com/build-orders/21-japanese-man-at-arms-rush",
+  "extractedAt": "2026-12-10T09:10:57.161645Z",
+  "author": "Morley Games",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=WKxwOYb589g",
+  "summary": "Follow the Japanese 20-pop MAA into Archers AoE2 build order across 15 executable steps, with population and resource splits.",
+  "target": {
+    "population": 20,
+    "villagers": 19,
+    "feudalTime": "8:50"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Build 2 houses, then place the first 6 villagers on sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send villagers 7 and 8 to wood and build a Lumber Camp",
+      "icon": "Lumber Camp",
+      "villagers": 8,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Villager 9 lures the first boar",
+      "icon": "Boar",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "The next villager builds a house and Mill, then the next 4 join it for 5 on berries",
+      "icon": "Mill on berries",
+      "villagers": 14,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send the next villager to food under the Town Center and lure the second boar before the first expires",
+      "icon": "Boar",
+      "villagers": 15,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 13,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send the next 2 villagers to wood",
+      "icon": "Wood",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 13,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Villager 18 builds the Barracks, then moves to gold",
+      "icon": "Barracks",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 13,
+        "gold": 1,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Villager 19 builds a house, then joins gold for 2 miners total",
+      "icon": "Gold",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 13,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Research Loom and click Feudal at 20 population; force-drop food if necessary",
+      "icon": "Loom",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 4,
+        "food": 13,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Transition to Feudal",
+      "text": "Queue 3 Militia during the transition and send them forward immediately; move the exhausted sheep villagers to a second Lumber Camp",
+      "icon": "Militia",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 7,
+        "gold": 2,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Send the first 2 Feudal villagers to gold, then rally new villagers to straggler trees and turn them into farms whenever 60 wood is available",
+      "icon": "Gold",
+      "villagers": 21,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 7,
+        "gold": 4,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Research Man-at-Arms immediately, then Double-Bit Axe. Keep the infantry on stand-ground or controlled patrol around the enemy resources",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Build the first Archery Range as soon as the economy allows; a forward Range shortens reinforcement time but is a higher-risk option",
+      "icon": "Archery Range"
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Research Horse Collar, keep seeding farms, and when berries expire send 3 foragers to wood and 2 to gold for 6 gold miners",
+      "icon": "Mill on berries",
+      "villagers": 26,
+      "villagerSplit": {
+        "wood": 13,
+        "food": 7,
+        "gold": 6,
+        "stone": 0
+      }
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Add the second Archery Range only after the economy supports it; mass archers behind the surviving Men-at-Arms",
+      "icon": "Man-at-Arms"
+    }
+  ]
+}

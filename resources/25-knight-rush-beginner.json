@@ -1,0 +1,256 @@
+{
+  "id": "25-knight-rush-beginner",
+  "name": "Fast Castle Knights",
+  "sourceUrl": "https://aoebuddy.com/build-orders/25-knight-rush-beginner",
+  "extractedAt": "2026-12-10T09:10:58.858375Z",
+  "author": "Dragonstar",
+  "guideUrl": "https://www.youtube.com/watch?v=J0A2cWxPMLg",
+  "summary": "Follow the Fast Castle Knights AoE2 build order across 26 executable steps, with population and resource splits.",
+  "target": {
+    "population": 30,
+    "villagers": 4,
+    "feudalTime": "11:45"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Make 2 houses to start",
+      "icon": "House"
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 3 villagers to wood",
+      "icon": "Wood",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "[Optional] Get Loom before luring boar if you need it",
+      "icon": "Boar"
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send 1 vil to build 2 houses and then mill berries",
+      "icon": "Mill on berries",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "1 to hunt under tc",
+      "icon": "Boar",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "1 to get second boar",
+      "icon": "Boar",
+      "villagers": 13,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Send 4 more to berries",
+      "icon": "Mill on berries",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Send 5 villagers to wood",
+      "icon": "Wood",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Dark Age",
+      "text": "Make a house",
+      "icon": "House"
+    },
+    {
+      "number": 12,
+      "age": "Dark Age",
+      "text": "Send 3 villagers to gold",
+      "icon": "Gold",
+      "villagers": 25,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 14,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Dark Age",
+      "text": "Get Loom if you didn't get it earlier",
+      "icon": "Loom"
+    },
+    {
+      "number": 14,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 11:45)",
+      "icon": "Feudal Age",
+      "villagers": 25,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 14,
+        "gold": 3,
+        "stone": 0
+      }
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Make a barracks and a house",
+      "icon": "Barracks"
+    },
+    {
+      "number": 16,
+      "age": "Feudal Age",
+      "text": "[Optional] Wall up your base slightly to defend yourself if you need to",
+      "icon": "Palisade Wall"
+    },
+    {
+      "number": 17,
+      "age": "Feudal Age",
+      "text": "When food runs our under tc make a few farms and send the rest to wood",
+      "icon": "Farm"
+    },
+    {
+      "number": 18,
+      "age": "Feudal Age",
+      "text": "Build a Stable and Blacksmith with 2 villagers",
+      "icon": "Stable"
+    },
+    {
+      "number": 19,
+      "age": "Feudal Age",
+      "text": "Send 4 villagers to gold",
+      "icon": "Gold",
+      "villagers": 29,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 14,
+        "gold": 7,
+        "stone": 0
+      }
+    },
+    {
+      "number": 20,
+      "age": "Feudal Age",
+      "text": "Research Castle Age (perfect landing time: 16:05)",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 21,
+      "age": "Feudal Age",
+      "text": "During the Castle transition, research Double-Bit Axe and Horse Collar, reach 8 farms and add the second Stable",
+      "icon": "Double-Bit Axe"
+    },
+    {
+      "number": 22,
+      "age": "Castle Age",
+      "text": "On reaching Castle Age, make Knights from both Stables and research Scale Barding Armor when the opponent can fight back",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 23,
+      "age": "Castle Age",
+      "text": "Grow to 12–14 farms and keep roughly 6 on gold; accept brief Stable idle time while the economy catches up",
+      "icon": "Farm",
+      "villagers": 28,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 14,
+        "gold": 6,
+        "stone": 0
+      }
+    },
+    {
+      "number": 24,
+      "age": "Castle Age",
+      "text": "After the first 6–10 Knights, add a second Town Center on wood and preserve the army for raids and ally support",
+      "icon": "Knight"
+    },
+    {
+      "number": 25,
+      "age": "Castle Age",
+      "text": "Add the third Town Center and build toward 25 farms before sustaining 3 Town Centers and both Stables continuously",
+      "icon": "Stable"
+    },
+    {
+      "number": 26,
+      "age": "Castle Age",
+      "text": "Once the farm economy is stable, resume constant Knight production and add Bloodlines, attack and armor upgrades according to the fights",
+      "icon": "Bloodlines"
+    }
+  ]
+}

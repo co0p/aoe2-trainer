@@ -1,0 +1,152 @@
+{
+  "id": "30-romans-fast-castle-double-scorpion",
+  "name": "Romans 20-pop FC Double Scorpions",
+  "sourceUrl": "https://aoebuddy.com/build-orders/30-romans-fast-castle-double-scorpion",
+  "extractedAt": "2026-12-10T09:11:00.520931Z",
+  "author": "Morley Games",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=OvKf2teF004",
+  "summary": "Follow the Romans 20-pop FC Double Scorpions AoE2 build order across 13 executable steps, with population and resource splits.",
+  "target": {
+    "population": 20,
+    "villagers": 19,
+    "feudalTime": "8:50"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Place 4 villagers on sheep. The first new villager lures the first boar, then the next 2 join food under the Town Center for 7 total",
+      "icon": "Boar",
+      "villagers": 7,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send the next 3 villagers to wood; build a house and Lumber Camp and begin pushing every deer",
+      "icon": "Deer",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send the next 2 villagers to hunt under the Town Center and lure the second boar with an existing villager",
+      "icon": "Boar",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Build a Mill and send the next 5 villagers to berries; all 5 are required to hit the food timing without buying food",
+      "icon": "Mill on berries",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send the final 2 Dark Age villagers to wood for 5 lumberjacks total",
+      "icon": "Wood",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Click Feudal at 20 population without Loom; force-drop food only if the final 500 is not ready",
+      "icon": "Loom",
+      "villagers": 19,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 14,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Feudal Age",
+      "text": "On reaching Feudal, send the first new villager to sheep, build the Market with 3 villagers and the Blacksmith with 1, then research Loom",
+      "icon": "Loom",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 5,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Feudal Age",
+      "text": "Sell 200 stone at the Market and click Castle Age immediately; no food purchase should be required",
+      "icon": "Castle Age",
+      "villagers": 20
+    },
+    {
+      "number": 9,
+      "age": "Transition to Castle",
+      "text": "Move 5 sheep villagers to wood or straggler trees and 5 others to gold; research Double-Bit Axe during the transition",
+      "icon": "Double-Bit Axe",
+      "villagers": 20,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 5,
+        "gold": 5,
+        "stone": 0
+      }
+    },
+    {
+      "number": 10,
+      "age": "Transition to Castle",
+      "text": "Around 50% to Castle, send 2 berry villagers around the side of the map toward the enemy base",
+      "icon": "Villager"
+    },
+    {
+      "number": 11,
+      "age": "Castle Age",
+      "text": "Reach Castle Age around 12:23 and immediately build 2 forward Siege Workshops; small-wall the builders against Scouts",
+      "icon": "Castle Age"
+    },
+    {
+      "number": 12,
+      "age": "Castle Age",
+      "text": "Spam Scorpions from both Workshops and buy wood at the Market whenever production would stop; moving out with the first 3 can clear light units",
+      "icon": "Scorpion"
+    },
+    {
+      "number": 13,
+      "age": "Castle Age",
+      "text": "After 6–7 Scorpions, add a Ram and push production buildings before the Town Center. Use the forward villagers to repair it",
+      "icon": "Scorpion"
+    }
+  ]
+}

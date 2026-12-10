@@ -1,0 +1,269 @@
+{
+  "id": "23-khmer-fast-castle-knights-and-scorpions",
+  "name": "Khmer Fast Castle: Knights \u0026 Scorpions",
+  "sourceUrl": "https://aoebuddy.com/build-orders/23-khmer-fast-castle-knights-and-scorpions",
+  "extractedAt": "2026-12-10T09:10:58.195172Z",
+  "author": "Sitaux",
+  "signature": true,
+  "guideUrl": "https://www.youtube.com/watch?v=70i4WkkXwyQ",
+  "summary": "Follow the Khmer Fast Castle: Knights \u0026 Scorpions AoE2 build order across 21 executable steps, with population and resource splits.",
+  "target": {
+    "population": 23,
+    "villagers": 22,
+    "feudalTime": "10:05"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send the 6 starting villagers to sheep and queue villagers immediately",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send villagers 7 through 9 to a woodline near the gold and build the lumber camp",
+      "icon": "Lumber Camp",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send the next 6 villagers to berries and build a mill",
+      "icon": "Mill on berries",
+      "villagers": 15,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Bring in both boars, then push deer once the sheep and boars are secured",
+      "icon": "Deer",
+      "villagers": 15,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Seed 2 farms as soon as the wood is available",
+      "icon": "Farm",
+      "villagers": 15,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 12,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send villagers 16 through 18 to food under the Town Center",
+      "icon": "Boar",
+      "villagers": 18,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "Send villagers 19 through 22 to gold and build the mining camp",
+      "icon": "Mining Camp",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 15,
+        "gold": 4,
+        "stone": 0
+      }
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Click Feudal Age at 23 population",
+      "icon": "Feudal Age",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 15,
+        "gold": 4,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "During the Feudal transition, collect exactly 50 stone with 5 food villagers, then return them to food",
+      "icon": "Stone",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 10,
+        "gold": 4,
+        "stone": 5
+      }
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Wall the woodline and gold with roomy palisades; include a house in each enclosure for garrisoning",
+      "icon": "Palisade Wall",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 15,
+        "gold": 4,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "On reaching Feudal Age, click Castle Age immediately without constructing Feudal buildings",
+      "icon": "Feudal Age",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 3,
+        "food": 15,
+        "gold": 4,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Pull the berries villagers back to safe straggler trees and rebalance to 10 on wood and 6 on gold",
+      "icon": "Wood",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 6,
+        "gold": 6,
+        "stone": 0
+      }
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Build one defensive tower on the woodline and one on the gold, both inside the walls",
+      "icon": "Watch Tower",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 6,
+        "gold": 6,
+        "stone": 0
+      }
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Research Double-Bit Axe and build a Stable during the Castle transition",
+      "icon": "Double-Bit Axe",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 6,
+        "gold": 6,
+        "stone": 0
+      }
+    },
+    {
+      "number": 15,
+      "age": "Feudal Age",
+      "text": "Send one villager forward to the side of the enemy base for a hidden Siege Workshop; build it at home if the villager is denied",
+      "icon": "Siege Workshop",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 6,
+        "gold": 6,
+        "stone": 0
+      }
+    },
+    {
+      "number": 16,
+      "age": "Castle Age",
+      "text": "Reach Castle Age around 13:15, complete the forward Siege Workshop and start Knights immediately",
+      "icon": "Castle Age",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 6,
+        "gold": 6,
+        "stone": 0
+      }
+    },
+    {
+      "number": 17,
+      "age": "Castle Age",
+      "text": "Produce Scorpions continuously and add Knights whenever resources allow",
+      "icon": "Knight",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 6,
+        "gold": 6,
+        "stone": 0
+      }
+    },
+    {
+      "number": 18,
+      "age": "Castle Age",
+      "text": "Rally new villagers to straggler trees, then use the extra wood to add farms; move the Town Center rally to gold when gold runs low",
+      "icon": "Town Center",
+      "villagers": 22,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 6,
+        "gold": 6,
+        "stone": 0
+      }
+    },
+    {
+      "number": 19,
+      "age": "Castle Age",
+      "text": "Bring one repair villager with the push and keep Knights and Scorpions in separate control groups",
+      "icon": "Knight"
+    },
+    {
+      "number": 20,
+      "age": "Castle Age",
+      "text": "Attack exposed villagers and idle the enemy economy; do not waste the timing trying to destroy the Town Center",
+      "icon": "Knight"
+    },
+    {
+      "number": 21,
+      "age": "Castle Age",
+      "text": "Add a Monastery to heal Knights, a Blacksmith and Bloodlines as the rush stabilizes; add a Ram if walls or buildings stop the push",
+      "icon": "Bloodlines"
+    }
+  ]
+}

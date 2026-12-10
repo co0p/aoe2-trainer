@@ -2,7 +2,7 @@
   "id": "40-scout-rush-fast-castle",
   "name": "3 Scouts → Fast Castle",
   "sourceUrl": "https://aoebuddy.com/build-orders/40-scout-rush-fast-castle",
-  "extractedAt": "2026-12-08T10:15:20.634416Z",
+  "extractedAt": "2026-12-10T09:11:03.772635Z",
   "author": "Sitaux",
   "guideUrl": "https://www.youtube.com/watch?v=jS5gr92wg7Y",
   "summary": "Follow the 3 Scouts → Fast Castle AoE2 build order across 22 executable steps, with population and resource splits.",
@@ -23,13 +23,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 6,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 2,
@@ -42,13 +36,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 3,
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 3,
@@ -61,13 +49,7 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 1,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 4,
@@ -80,13 +62,7 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 2,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 5,
@@ -106,13 +82,7 @@
         "food": 13,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 4,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 7,
@@ -131,17 +101,7 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 3,
-          "to": "wood"
-        },
-        {
-          "amount": 1,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 9,
@@ -167,14 +127,7 @@
         "food": 12,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 2,
-          "from": "food",
-          "to": "wood"
-        }
-      ]
+      }
     },
     {
       "number": 11,
@@ -218,13 +171,7 @@
         "food": 16,
         "gold": 0,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 4,
-          "to": "food"
-        }
-      ]
+      }
     },
     {
       "number": 16,
@@ -243,13 +190,7 @@
         "food": 16,
         "gold": 5,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 5,
-          "to": "gold"
-        }
-      ]
+      }
     },
     {
       "number": 18,
@@ -275,19 +216,7 @@
         "food": 13,
         "gold": 6,
         "stone": 0
-      },
-      "moves": [
-        {
-          "amount": 2,
-          "from": "food",
-          "to": "wood"
-        },
-        {
-          "amount": 1,
-          "from": "food",
-          "to": "gold"
-        }
-      ]
+      }
     },
     {
       "number": 20,

@@ -3,7 +3,6 @@ package hint
 
 import (
 	"bytes"
-	_ "embed"
 	"fmt"
 	"image"
 	"image/color"
@@ -13,6 +12,7 @@ import (
 	"strings"
 
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
+	"github.com/co0p/aoe2-trainer/resources"
 	xdraw "golang.org/x/image/draw"
 	"golang.org/x/image/font"
 	"golang.org/x/image/font/gofont/gobold"
@@ -21,14 +21,11 @@ import (
 	"golang.org/x/image/math/fixed"
 )
 
-//go:embed king-east-asian.png
-var kingAsset []byte
-
 var kingImage image.Image
 
-// The overlay is measured in the reference capture. The distribution panel
-// matches the blue rectangle below the resource bar in testdata/chatmessage.png.
-// The action panel sits at the far right, at the red square.
+// The overlay is measured against the game's HUD at the reference size. The
+// distribution panel sits below the resource bar, and the action panel sits at
+// the far right of the strip.
 const (
 	Width  = 2992
 	Height = 98
@@ -39,35 +36,35 @@ const (
 	distributionHeight = 60
 
 	actionWidth  = 900
-	actionHeight = 60
+	actionHeight = 88
 	actionX      = Width - actionWidth
-	actionY      = 24
+	actionY      = 5
 
 	stepIconSize = 48
 	stepIconX    = actionX + 10
-	moveStart    = stepIconX + stepIconSize + 10
-
-	moveChipWidth  = 220
-	moveChipHeight = 48
-	moveChipGap    = 8
-	moveChipY      = actionY + (actionHeight-moveChipHeight)/2
+	textStart    = stepIconX + stepIconSize + 10
 
 	kingBadgeSize = 48
 	kingBadgeX    = Width - kingBadgeSize - 10
 	kingBadgeY    = actionY + (actionHeight-kingBadgeSize)/2
-	movesEnd      = kingBadgeX - 10
+	textEnd       = kingBadgeX - 10
+
+	bannerHeight   = 48
+	bannerY        = actionY + (actionHeight-bannerHeight)/2
+	textLineHeight = 22
+	textAscent     = 17
+	maxTextLines   = 4
 )
 
 var (
-	background    = color.RGBA{0, 0, 0, 200}
-	border        = color.RGBA{40, 80, 200, 255}
-	moveChipColor = color.RGBA{35, 35, 35, 255}
-	textColor     = color.RGBA{240, 240, 240, 255}
-	positive      = color.RGBA{80, 220, 120, 255}
-	negative      = color.RGBA{230, 90, 90, 255}
-	kingGreen     = color.RGBA{90, 210, 130, 255}
-	kingGold      = color.RGBA{255, 200, 80, 255}
-	kingInk       = color.RGBA{20, 20, 20, 255}
+	background = color.RGBA{0, 0, 0, 200}
+	border     = color.RGBA{40, 80, 200, 255}
+	textColor  = color.RGBA{240, 240, 240, 255}
+	positive   = color.RGBA{80, 220, 120, 255}
+	negative   = color.RGBA{230, 90, 90, 255}
+	kingGreen  = color.RGBA{90, 210, 130, 255}
+	kingGold   = color.RGBA{255, 200, 80, 255}
+	kingInk    = color.RGBA{20, 20, 20, 255}
 
 	completeGreen = color.RGBA{64, 190, 110, 255}
 	completeDark  = color.RGBA{28, 92, 52, 255}
@@ -137,6 +134,7 @@ var (
 	faceLarge font.Face
 	faceSmall font.Face
 	faceBold  font.Face
+	faceText  font.Face
 )
 
 func init() {
@@ -176,7 +174,20 @@ func init() {
 		panic("hint: create bold face: " + err.Error())
 	}
 
-	kingImage, err = png.Decode(bytes.NewReader(kingAsset))
+	faceText, err = opentype.NewFace(parsed, &opentype.FaceOptions{
+		Size:    18,
+		DPI:     72,
+		Hinting: font.HintingFull,
+	})
+	if err != nil {
+		panic("hint: create text face: " + err.Error())
+	}
+
+	kingData, err := resources.Files.ReadFile(resources.KingPortrait)
+	if err != nil {
+		panic("hint: read king icon: " + err.Error())
+	}
+	kingImage, err = png.Decode(bytes.NewReader(kingData))
 	if err != nil {
 		panic("hint: decode king icon: " + err.Error())
 	}
@@ -201,18 +212,8 @@ func Render(step buildorder.Step, previous *buildorder.Step, status Status) *ima
 	icon, hasIcon := stepIconImage(step.Icon)
 	hasIcon = hasIcon && status != StatusComplete
 
-	panelStart := movesEnd
-	if status == StatusComplete {
-		panelStart = actionX
-	} else if hasIcon {
-		panelStart = actionX
-	} else if len(step.Moves) > 0 {
-		layout := layoutMoves(step.Moves, moveStart, movesEnd)
-		if layout.show > 0 || layout.overflow > 0 {
-			panelStart = layout.x - 10
-		}
-	}
-	if panelStart < actionX {
+	panelStart := textEnd
+	if status == StatusComplete || hasIcon || step.Text != "" {
 		panelStart = actionX
 	}
 
@@ -221,9 +222,9 @@ func Render(step buildorder.Step, previous *buildorder.Step, status Status) *ima
 		drawStepIcon(dst, icon, stepIconX, actionY+(actionHeight-stepIconSize)/2, stepIconSize)
 	}
 	if status == StatusComplete {
-		drawCompleteBanner(dst, moveStart, movesEnd)
-	} else if len(step.Moves) > 0 {
-		drawMoves(dst, step.Moves, moveStart, movesEnd)
+		drawCompleteBanner(dst, textStart, textEnd)
+	} else if step.Text != "" {
+		drawStepText(dst, step.Text, textStart, textEnd)
 	}
 	drawKingBadge(dst, kingBadgeX, kingBadgeY, kingBadgeSize, status)
 
@@ -349,13 +350,60 @@ func distanceToSegment(px, py float64, a, b image.Point) float64 {
 }
 
 func drawCompleteBanner(dst *image.RGBA, start, end int) {
-	r := image.Rect(start, moveChipY, end, moveChipY+moveChipHeight)
+	r := image.Rect(start, bannerY, end, bannerY+bannerHeight)
 	fillRect(dst, r, completeDark)
 	strokeRect(dst, r, completeLine, 2)
 
 	text := "Build order complete"
 	x := start + (end-start-textWidth(faceBold, text))/2
-	drawText(dst, x, moveChipY+moveChipHeight/2+7, faceBold, completeText, text)
+	drawText(dst, x, bannerY+bannerHeight/2+7, faceBold, completeText, text)
+}
+
+// drawStepText wraps text to the space between start and end and draws it
+// vertically centred in the action strip.
+func drawStepText(dst *image.RGBA, text string, start, end int) {
+	lines := wrapText(faceText, text, end-start, maxTextLines)
+	top := actionY + (actionHeight-len(lines)*textLineHeight)/2
+	for i, line := range lines {
+		drawText(dst, start, top+textAscent+i*textLineHeight, faceText, textColor, line)
+	}
+}
+
+// wrapText splits text into at most maxLines lines no wider than width. When
+// the text does not fit, the last line ends with an ellipsis.
+func wrapText(face font.Face, text string, width, maxLines int) []string {
+	words := strings.Fields(text)
+	var lines []string
+	line := ""
+	for _, word := range words {
+		candidate := word
+		if line != "" {
+			candidate = line + " " + word
+		}
+		if textWidth(face, candidate) <= width {
+			line = candidate
+			continue
+		}
+
+		lines = append(lines, line)
+		if len(lines) == maxLines {
+			lines[maxLines-1] = ellipsize(face, lines[maxLines-1], width)
+			return lines
+		}
+		line = word
+	}
+	if line != "" {
+		lines = append(lines, line)
+	}
+	return lines
+}
+
+func ellipsize(face font.Face, text string, width int) string {
+	runes := []rune(text)
+	for len(runes) > 0 && textWidth(face, string(runes)+"…") > width {
+		runes = runes[:len(runes)-1]
+	}
+	return strings.TrimRight(string(runes), " ") + "…"
 }
 
 func strokeRect(dst *image.RGBA, r image.Rectangle, c color.Color, width int) {
@@ -403,89 +451,6 @@ func drawDistribution(dst *image.RGBA, split buildorder.VillagerSplit, previous 
 		}
 		drawText(dst, countX+textWidth(faceLarge, countText)+4, 40, faceSmall, deltaColor, fmt.Sprintf("%+d", delta))
 	}
-}
-
-type moveLayout struct {
-	x        int
-	show     int
-	overflow int
-}
-
-func layoutMoves(moves []buildorder.Move, start, end int) moveLayout {
-	available := end - start
-	fits := (available + moveChipGap) / (moveChipWidth + moveChipGap)
-	if fits < 1 {
-		return moveLayout{}
-	}
-
-	show := len(moves)
-	overflow := 0
-	if show > fits {
-		show = fits - 1
-		overflow = len(moves) - show
-	}
-
-	count := show
-	if overflow > 0 {
-		count++
-	}
-	x := end - count*moveChipWidth - (count-1)*moveChipGap
-	return moveLayout{x: x, show: show, overflow: overflow}
-}
-
-func drawMoves(dst *image.RGBA, moves []buildorder.Move, start, end int) {
-	layout := layoutMoves(moves, start, end)
-	x := layout.x
-	for i := 0; i < layout.show; i++ {
-		drawMoveChip(dst, x, moveChipY, moves[i])
-		x += moveChipWidth + moveChipGap
-	}
-	if layout.overflow > 0 {
-		drawOverflowChip(dst, x, moveChipY, layout.overflow)
-	}
-}
-
-func drawMoveChip(dst *image.RGBA, x, y int, move buildorder.Move) {
-	fillRect(dst, image.Rect(x, y, x+moveChipWidth, y+moveChipHeight), moveChipColor)
-
-	baseline := y + moveChipHeight/2 + 10
-	cursor := x + 10
-
-	amount := fmt.Sprintf("%d", move.Amount)
-	if move.From == "" {
-		amount = fmt.Sprintf("+%d", move.Amount)
-	}
-	drawText(dst, cursor, baseline, faceLarge, textColor, amount)
-	cursor += textWidth(faceLarge, amount) + 6
-
-	if move.From != "" {
-		letter, label := resourceLabel(move.From)
-		drawText(dst, cursor, baseline, faceLarge, label, letter)
-		cursor += textWidth(faceLarge, letter) + 6
-	}
-
-	drawText(dst, cursor, baseline, faceLarge, textColor, "->")
-	cursor += textWidth(faceLarge, "->") + 6
-
-	letter, label := resourceLabel(move.To)
-	drawText(dst, cursor, baseline, faceLarge, label, letter)
-}
-
-func drawOverflowChip(dst *image.RGBA, x, y, overflow int) {
-	fillRect(dst, image.Rect(x, y, x+moveChipWidth, y+moveChipHeight), moveChipColor)
-	drawText(dst, x+10, y+moveChipHeight/2+10, faceLarge, textColor, fmt.Sprintf("+%d more", overflow))
-}
-
-func resourceLabel(name string) (string, color.RGBA) {
-	for _, cell := range resourceCells {
-		if strings.EqualFold(name, cell.name) {
-			return cell.letter, cell.label
-		}
-	}
-	if name == "" {
-		return "?", textColor
-	}
-	return strings.ToUpper(name[:1]), textColor
 }
 
 func fillRect(dst *image.RGBA, r image.Rectangle, c color.Color) {

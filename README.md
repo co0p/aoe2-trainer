@@ -1,26 +1,79 @@
 # AoE2 Trainer
 
-A training tool for **Age of Empires II: Definitive Edition** that helps you learn and execute build orders under real game pressure, with an overlay that shows the next step while you play.
+Build order practice for **Age of Empires II: Definitive Edition**. The trainer reads your villagers and resources from an in-game XS telemetry script and shows the next step of a build order in an overlay on top of the game.
 
-## Goal
+Single-player skirmish only.
 
-Build orders are the foundation of every AoE2 game, but learning them from a webpage or video means memorizing a wall of text and hoping you reproduce it in-game. AoE2 Trainer turns a build order into a guided practice session: it tells you what to do now, tracks how well you follow it, and shows you where your execution breaks down.
+## Requirements
 
-The aim is execution, not information. You already know the build order exists — the trainer helps you hit it consistently, at speed, without thinking.
+- macOS
+- Go 1.26 or later
+- Age of Empires II: Definitive Edition
+- Screen Recording permission for your terminal (the overlay places itself on the game window)
 
-## How it works
+## Setup
 
-1. **Pick a build order.** Choose one from the bundled library or load your own.
-2. **Start a run.** The trainer starts a clock, adjusted for game speed, and the overlay appears on top of the game.
-3. **Follow the overlay.** It shows the current step, the next step, and a timer against the target. 
-4. **Play the game normally.** The overlay only shows hints. It does not interact with the game in any way.
-5. **Review the run.** After the game, see which steps were on time, where you stalled, and which parts of the build order need another pass.
-6. **Instant feedback.** The overlay turns green if you're ahead of schedule, yellow if you're slightly behind, or red if you're missing the step. 
+1. Build the apps:
 
-## Key features
+   ```sh
+   make build
+   ```
 
-- **Live overlay** that floats above the game, showing the next action(s).
-- **In-game clock** synchronized to AoE2's in-game time.
-- **Build order editor** to tweak, extend, import, and export build orders.
-- **Timing analysis** for every step in a run against the build order target.
-- **Working multiplayer games.** Works offline on a second monitor, ready within a few seconds.
+2. Install the telemetry script and the practice map:
+
+   ```sh
+   ./bin/install
+   ```
+
+   The installer finds the game and your Steam profile, copies the script into your profile's XS folder, and creates the `Trainer Telemetry` local mod from your installed Arabia map.
+
+3. In the game, open **Mods → My Mods**, enable **Trainer Telemetry**, and restart the game.
+
+## Run
+
+1. Start a **Single Player → Skirmish** game with **Game: Random Map**, **Map Style: Custom**, and **Location: Arabia (Trainer)**.
+2. Check the in-game chat. You should see `xsdata: script loaded`, then `xsdata: writing snapshots`.
+3. In a terminal, start the trainer with the snapshot file:
+
+   ```sh
+   ./bin/aoe2-trainer "$HOME/Library/Application Support/Feral Interactive/Age Of Empires II/VFS/User/Games/Age of Empires 2 DE/<steam id>/profile/Arabia (Trainer).xsdat"
+   ```
+
+4. Pick a build order. The overlay appears once the game has written data.
+5. Press **Ctrl+C** in the terminal to stop.
+
+The build orders are embedded in the binary. Each entry shows its author, and a ★ marks a signature strategy. To add a build order from aoebuddy, run `./bin/build-order-extract <url>` and rebuild.
+
+## Limits
+
+- Single-player skirmish only. The telemetry script does not run in multiplayer.
+- A villager that is walking, building, or carrying resources may not count toward its resource's split.
+
+## Telemetry Verification
+
+The XS telemetry system is verified to work in live game matches. The script writes version 2 snapshots containing:
+- Villager counts by resource
+- Tech research state (11 tracked technologies)
+- Building counts (17 tracked building types)
+- Resources and game time
+
+Example output at 99 seconds into a skirmish:
+```
+$ ./bin/xsdata-dump "/path/to/Arabia (Trainer).xsdat"
+sequence: 98
+game time: 99s
+age: Dark Age
+villagers: total=5 (food=5)
+researched: [22]  # Loom
+building 70: 2    # Houses
+```
+
+## Development
+
+```sh
+go test ./...
+go vet ./...
+make lint-xs       # Validate XS scripts
+```
+
+Architecture, coding rules, and decision records are in `docs/`.

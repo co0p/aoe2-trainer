@@ -3,10 +3,12 @@ package hint
 import (
 	"bytes"
 	"image/png"
+	"strings"
 	"testing"
 
 	"github.com/co0p/aoe2-trainer/internal/adapters/jsonfile"
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
+	"github.com/co0p/aoe2-trainer/resources"
 )
 
 func TestRenderSize(t *testing.T) {
@@ -29,45 +31,43 @@ func TestRenderDistribution(t *testing.T) {
 	}
 }
 
-func TestRenderMovesWithoutDistribution(t *testing.T) {
-	step := buildorder.Step{
-		Moves: []buildorder.Move{{Amount: 2, From: "food", To: "wood"}},
-	}
+func TestRenderShowsStepText(t *testing.T) {
+	step := buildorder.Step{Text: "Send 2 vills to build a mill"}
 	img := Render(step, nil, StatusIdle)
 
-	if got := img.RGBAAt(movesEnd-moveChipWidth+2, moveChipY+2); got != moveChipColor {
-		t.Fatalf("move chip pixel = %v, want %v", got, moveChipColor)
+	drawn := 0
+	for y := actionY; y < actionY+actionHeight; y++ {
+		for x := textStart; x < textEnd; x++ {
+			if c := img.RGBAAt(x, y); c.R > 200 && c.G > 200 && c.B > 200 {
+				drawn++
+			}
+		}
+	}
+	if drawn == 0 {
+		t.Fatal("step text area is empty, want the step text drawn")
 	}
 }
 
-func TestRenderMovesWithDistribution(t *testing.T) {
-	step := buildorder.Step{
-		VillagerSplit: &buildorder.VillagerSplit{Wood: 3, Food: 6},
-		Moves:         []buildorder.Move{{Amount: 2, From: "food", To: "wood"}},
-	}
-	img := Render(step, nil, StatusIdle)
-
-	if got := img.RGBAAt(movesEnd-moveChipWidth+2, moveChipY+2); got != moveChipColor {
-		t.Fatalf("move chip pixel = %v, want %v", got, moveChipColor)
+func TestWrapTextKeepsShortTextOnOneLine(t *testing.T) {
+	lines := wrapText(faceText, "Send 2 vills", 500, 2)
+	if len(lines) != 1 || lines[0] != "Send 2 vills" {
+		t.Fatalf("lines = %q, want one line", lines)
 	}
 }
 
-func TestRenderMoveOverflow(t *testing.T) {
-	moves := make([]buildorder.Move, 8)
-	for i := range moves {
-		moves[i] = buildorder.Move{Amount: 1, From: "food", To: "wood"}
+func TestWrapTextFitsWidthAndTruncates(t *testing.T) {
+	text := "Send 9 vills to berries then build a house, then send the next four to wood and make a second lumber camp before the castle"
+	lines := wrapText(faceText, text, 400, 2)
+	if len(lines) != 2 {
+		t.Fatalf("lines = %d, want 2", len(lines))
 	}
-	img := Render(buildorder.Step{Moves: moves}, nil, StatusIdle)
-
-	available := movesEnd - moveStart
-	fits := (available + moveChipGap) / (moveChipWidth + moveChipGap)
-	if fits < 2 {
-		t.Fatalf("moves area fits %d chips, want at least 2", fits)
+	for _, line := range lines {
+		if w := textWidth(faceText, line); w > 400 {
+			t.Errorf("line %q is %d px wide, want at most 400", line, w)
+		}
 	}
-	overflowX := movesEnd - moveChipWidth
-
-	if got := img.RGBAAt(overflowX+2, moveChipY+2); got != moveChipColor {
-		t.Fatalf("overflow chip pixel = %v, want %v", got, moveChipColor)
+	if !strings.HasSuffix(lines[1], "…") {
+		t.Errorf("last line = %q, want it to end with an ellipsis", lines[1])
 	}
 }
 
@@ -86,18 +86,6 @@ func TestRenderKingAlert(t *testing.T) {
 	}
 }
 
-func TestRenderActionKeepsMoves(t *testing.T) {
-	step := buildorder.Step{
-		VillagerSplit: &buildorder.VillagerSplit{Wood: 3},
-		Moves:         []buildorder.Move{{Amount: 2, From: "food", To: "wood"}},
-	}
-	img := Render(step, nil, StatusAction)
-
-	if got := img.RGBAAt(movesEnd-moveChipWidth+2, moveChipY+2); got != moveChipColor {
-		t.Fatalf("move chip pixel = %v, want %v", got, moveChipColor)
-	}
-}
-
 func TestRenderKingInTime(t *testing.T) {
 	split := &buildorder.VillagerSplit{Wood: 3}
 	img := Render(buildorder.Step{VillagerSplit: split}, nil, StatusIdle)
@@ -110,7 +98,6 @@ func TestRenderKingInTime(t *testing.T) {
 func TestRenderComplete(t *testing.T) {
 	step := buildorder.Step{
 		VillagerSplit: &buildorder.VillagerSplit{Wood: 8, Food: 12, Gold: 4},
-		Moves:         []buildorder.Move{{Amount: 2, From: "food", To: "wood"}},
 	}
 	img := Render(step, nil, StatusComplete)
 
@@ -120,7 +107,7 @@ func TestRenderComplete(t *testing.T) {
 	if got := img.RGBAAt(kingBadgeX+kingBadgeSize/2, kingBadgeY); got != completeGreen {
 		t.Fatalf("check ring pixel = %v, want %v", got, completeGreen)
 	}
-	if got := img.RGBAAt(moveStart+2, moveChipY+2); got != completeDark {
+	if got := img.RGBAAt(textStart+2, bannerY+2); got != completeDark {
 		t.Fatalf("banner pixel = %v, want %v", got, completeDark)
 	}
 }
@@ -134,7 +121,7 @@ func TestRenderCompleteWithoutDistribution(t *testing.T) {
 	if got := img.RGBAAt(kingBadgeX+kingBadgeSize/2, kingBadgeY); got != completeGreen {
 		t.Fatalf("king ring pixel = %v, want %v", got, completeGreen)
 	}
-	if got := img.RGBAAt(moveStart+2, moveChipY+2); got != completeDark {
+	if got := img.RGBAAt(textStart+2, bannerY+2); got != completeDark {
 		t.Fatalf("banner pixel = %v, want %v", got, completeDark)
 	}
 }
@@ -172,12 +159,12 @@ func TestRenderDrawsStepIcon(t *testing.T) {
 }
 
 func TestStepIconsCoverBuildOrders(t *testing.T) {
-	orders, err := jsonfile.LoadDir("../../../resources")
+	orders, err := jsonfile.LoadFS(resources.Files, ".")
 	if err != nil {
 		t.Fatal(err)
 	}
 
-	resourceIcons := map[string]bool{"Wood": true, "Gold": true}
+	resourceIcons := map[string]bool{"Wood": true, "Food": true, "Gold": true, "Stone": true}
 	for _, order := range orders {
 		for _, step := range order.Steps {
 			if step.Icon == "" || resourceIcons[step.Icon] {

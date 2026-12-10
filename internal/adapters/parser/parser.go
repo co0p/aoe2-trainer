@@ -55,6 +55,7 @@ func parse(doc *html.Node, source *url.URL) (*buildorder.BuildOrder, error) {
 		order.Summary = attr(meta, "content")
 	}
 	parseByline(doc, order)
+	parseKind(doc, order)
 	parseTarget(doc, order)
 
 	var age string
@@ -92,6 +93,16 @@ func parseByline(doc *html.Node, order *buildorder.BuildOrder) {
 	}
 	if link := find(byline, isTag("a")); link != nil {
 		order.GuideURL = attr(link, "href")
+	}
+}
+
+// parseKind reads whether the page is a signature strategy or a standard one.
+func parseKind(doc *html.Node, order *buildorder.BuildOrder) {
+	tag := find(doc, func(n *html.Node) bool {
+		return n.Type == html.ElementNode && attr(n, "data-kind") != ""
+	})
+	if tag != nil {
+		order.Signature = attr(tag, "data-kind") == "specialized"
 	}
 }
 
@@ -173,52 +184,7 @@ func parseStep(li *html.Node, age string) buildorder.Step {
 		step.VillagerSplit = &split
 	}
 
-	walk(li, func(n *html.Node) bool {
-		if isTagWithClass("span", "_move")(n) {
-			if move, ok := parseMove(attr(n, "aria-label")); ok {
-				step.Moves = append(step.Moves, move)
-			}
-			return false
-		}
-		return true
-	})
-
 	return step
-}
-
-func parseMove(label string) (buildorder.Move, bool) {
-	parts := strings.Split(label, "→")
-	if len(parts) != 2 {
-		return buildorder.Move{}, false
-	}
-
-	left := strings.TrimSpace(parts[0])
-	to := strings.ToLower(strings.TrimSpace(parts[1]))
-	if to == "" {
-		return buildorder.Move{}, false
-	}
-
-	if strings.HasPrefix(left, "+") {
-		amount, err := strconv.Atoi(strings.TrimSpace(strings.TrimPrefix(left, "+")))
-		if err != nil {
-			return buildorder.Move{}, false
-		}
-		return buildorder.Move{Amount: amount, To: to}, true
-	}
-
-	fields := strings.Fields(left)
-	if len(fields) < 2 {
-		return buildorder.Move{}, false
-	}
-	amount, err := strconv.Atoi(fields[0])
-	if err != nil {
-		return buildorder.Move{}, false
-	}
-	return buildorder.Move{
-		Amount: amount,
-		From:   strings.ToLower(strings.Join(fields[1:], " ")),
-		To:     to,
-	}, true
 }
 
 func numberValue(n *html.Node) (int, bool) {

@@ -39,17 +39,16 @@ The metaphor sets the boundary between the domain and the game:
 
 - Domain: `internal/domain/buildorder`, `internal/domain/progression`,
   `internal/domain/gamestate`.
-- Application: `internal/application/extractor`, `internal/application/chat`,
-  `internal/application/session`, and `cmd/aoe2-trainer`.
+- Application: `internal/application/extractor`, `internal/application/session`,
+  `internal/application/install`, and `cmd/aoe2-trainer`, `cmd/install`.
 - Adapters: `internal/adapters/pagefetch`, `internal/adapters/parser`,
-  `internal/adapters/jsonfile`, `internal/adapters/ocr`,
-  `internal/adapters/screencapture`, `internal/adapters/hud`,
-  `internal/adapters/hint`, `internal/adapters/overlay`, and
-  `internal/adapters/xsdata`.
+  `internal/adapters/jsonfile`, `internal/adapters/screencapture`,
+  `internal/adapters/hint`, `internal/adapters/overlay`,
+  `internal/adapters/xsdata`, and `internal/adapters/gamepath`.
 - `BuildOrder` is the aggregate root. `Step`, `VillagerSplit`, `Move`, and
   `Target` are value objects.
 - `gamestate.State` is a read model of the live game, not a second playbook.
-- Keep adapter types out of the domain: no HTML nodes, PNG bytes, OCR text, or
+- Keep adapter types out of the domain: no HTML nodes, PNG bytes, XS records, or
   AppKit windows in `buildorder`, `progression`, or `gamestate`.
 - `jsonfile` is the repository for Build orders. `parser` is the
   anti-corruption layer between aoebuddy HTML and the domain. `extractor` is the
@@ -67,9 +66,6 @@ The metaphor sets the boundary between the domain and the game:
 
 ## Keep one path per domain operation
 
-- When the same pipeline appears twice, extract it. The game state reader had
-  two copies of crop, threshold, OCR, and digit cleanup. A single `readDigits`
-  now serves both the stockpile amounts and the population prefix.
 - Put a shared domain policy in one helper. `needsAction` and
   `buildOrderComplete` each compared villager splits. `splitMatches` is now the
   single definition.
@@ -87,8 +83,8 @@ The metaphor sets the boundary between the domain and the game:
   `xdraw.NearestNeighbor` replaces a hand-written nearest-neighbour scaler.
 - Do not shadow names from the predeclared identifiers. Calling a capacity
   `max` hides the `max` builtin; name it for what it means, such as `fits`.
-- Hand-roll only the parts a dependency cannot express. The HUD and icon
-  rasterisation is fine because no library draws those shapes for us.
+- Hand-roll only the parts a dependency cannot express. The hint strip's panels
+  and the wrapped step text are drawn by hand because no library draws those shapes for us.
 
 ## Let the domain data shape the code
 

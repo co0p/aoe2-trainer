@@ -1,9 +1,8 @@
-// Command aoe2-trainer runs a build order training session.
+// Command aoe2-trainer runs a build order training session from XS telemetry.
 package main
 
 import (
 	"context"
-	"errors"
 	"fmt"
 	"io"
 	"os"
@@ -11,12 +10,12 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/co0p/aoe2-trainer/internal/adapters/hud"
-	"github.com/co0p/aoe2-trainer/internal/adapters/ocr"
-	"github.com/co0p/aoe2-trainer/internal/adapters/screencapture"
-	"github.com/co0p/aoe2-trainer/internal/application/chat"
+	"github.com/co0p/aoe2-trainer/internal/adapters/jsonfile"
+	"github.com/co0p/aoe2-trainer/internal/adapters/xsdata"
 	"github.com/co0p/aoe2-trainer/internal/application/session"
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
+	"github.com/co0p/aoe2-trainer/internal/domain/gamestate"
+	"github.com/co0p/aoe2-trainer/resources"
 )
 
 const logo = `
@@ -36,104 +35,74 @@ const logo = `
 
 `
 
-type chatSource func() (string, error)
-
 func main() {
 	runtime.LockOSThread()
 	defer runtime.UnlockOSThread()
 
+	if len(os.Args) != 2 {
+		fmt.Fprintln(os.Stderr, "usage: aoe2-trainer <snapshot.xsdat>")
+		os.Exit(2)
+	}
+	path := os.Args[1]
+
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt)
 	defer stop()
 
-	ctx, cancel := context.WithCancel(ctx)
-	defer cancel()
-
-	order, started, err := run(ctx, os.Stdin, os.Stdout, "resources", readChat)
+	orders, err := jsonfile.LoadFS(resources.Files, ".")
 	if err != nil {
 		fmt.Fprintln(os.Stderr, "aoe2-trainer:", err)
 		os.Exit(1)
 	}
-	if !started {
+
+	order, err := run(os.Stdin, os.Stdout, orders)
+	if err != nil {
+		fmt.Fprintln(os.Stderr, "aoe2-trainer:", err)
+		os.Exit(1)
+	}
+
+	if !waitForTelemetry(ctx, os.Stdout, path, time.Second) {
+		fmt.Fprintln(os.Stdout, "\nbuild order stopped")
 		return
 	}
+	fmt.Fprintf(os.Stdout, "build order started: %s\n", order.Name)
 
-	go func() {
-		if waitForStop(ctx, readChat, 2*time.Second) {
-			fmt.Fprintln(os.Stdout, "\nbuild order stopped")
-		}
-		cancel()
-	}()
-
+	reader := xsdata.NewReader(path)
 	source := session.Source{
-		Capture: screencapture.CaptureGame,
-		Read:    hud.NewReader(ocr.RecognizeImage).Read,
-		Label:   "game screen",
+		Read: func() (gamestate.State, error) {
+			snapshot, err := reader.Read()
+			if err != nil {
+				return gamestate.State{}, err
+			}
+			return snapshot.State, nil
+		},
+		Label: "telemetry data",
 	}
-	if err := session.Run(ctx, order, source, os.Stdout, os.Stderr, 3*time.Second); err != nil {
+	if err := session.Run(ctx, order, source, os.Stdout, os.Stderr, time.Second); err != nil {
 		fmt.Fprintln(os.Stderr, "aoe2-trainer:", err)
 		os.Exit(1)
 	}
+	fmt.Fprintln(os.Stdout, "\nbuild order stopped")
 }
 
-func readChat() (string, error) {
-	frame, err := screencapture.CaptureGame()
-	if err != nil {
-		return "", err
-	}
-	return ocr.RecognizeImage(frame)
-}
-
-func run(ctx context.Context, in io.Reader, out io.Writer, dir string, source chatSource) (*buildorder.BuildOrder, bool, error) {
+func run(in io.Reader, out io.Writer, orders []*buildorder.BuildOrder) (*buildorder.BuildOrder, error) {
 	fmt.Fprint(out, logo)
-	order, err := session.SelectOrder(in, out, dir)
+	order, err := session.SelectOrder(in, out, orders)
 	if err != nil {
-		return nil, false, err
+		return nil, err
 	}
 
 	fmt.Fprintf(out, "\nSelected: %s\n\n", order.Name)
-	fmt.Fprintln(out, "Start Age of Empires II, then type this in the in-game chat:")
-	fmt.Fprintln(out)
-	fmt.Fprintf(out, "  %s\n\n", chat.StartCommand)
-	fmt.Fprintln(out, "waiting for aoe2 game to start")
-
-	started := waitForStart(ctx, out, order.Name, source)
-	if !started {
-		return nil, false, nil
-	}
-	return order, true, nil
+	return order, nil
 }
 
-func waitForStart(ctx context.Context, out io.Writer, name string, source chatSource) bool {
-	const interval = 2 * time.Second
-
-	state := "waiting for aoe2 game to start"
+// waitForTelemetry reports whether path holds a readable snapshot before ctx
+// is canceled. It checks every interval.
+func waitForTelemetry(ctx context.Context, out io.Writer, path string, interval time.Duration) bool {
+	reader := xsdata.NewReader(path)
+	fmt.Fprintf(out, "waiting for telemetry data at %s\n", path)
 	return poll(ctx, interval, func() bool {
-		text, err := source()
-		next := "waiting for 'aoe2-trainer start' in the in-game chat"
-		switch {
-		case errors.Is(err, screencapture.ErrGameNotRunning):
-			next = "waiting for aoe2 game to start"
-		case errors.Is(err, screencapture.ErrGameNotVisible):
-			next = "waiting for the aoe2 game to be in focus"
-		case err != nil:
-			next = fmt.Sprintf("could not read the game screen: %v", err)
-		case chat.IsStart(text):
-			fmt.Fprintf(out, "\nbuild order started: %s\n", name)
-			return true
-		}
-
-		if next != state {
-			fmt.Fprintln(out, next)
-			state = next
-		}
-		return false
-	})
-}
-
-func waitForStop(ctx context.Context, source chatSource, interval time.Duration) bool {
-	return poll(ctx, interval, func() bool {
-		text, err := source()
-		return err == nil && chat.IsStop(text)
+		_, err := reader.Read()
+		return err == nil
 	})
 }
 

@@ -1,0 +1,175 @@
+{
+  "id": "03-anti-lame-fast-up-dark-age-advanced",
+  "name": "Anti-Lame Fast Up Dark Age (Advanced)",
+  "sourceUrl": "https://aoebuddy.com/build-orders/03-anti-lame-fast-up-dark-age-advanced",
+  "extractedAt": "2026-12-10T09:10:52.270485Z",
+  "author": "Hera",
+  "signature": true,
+  "summary": "Follow the Anti-Lame Fast Up Dark Age (Advanced) AoE2 build order across 14 executable steps, with population and resource splits.",
+  "target": {
+    "feudalTime": "8:25"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "age": "Dark Age",
+      "text": "Send 6 villagers to sheep",
+      "icon": "Sheep",
+      "villagers": 6,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 6,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 2,
+      "age": "Dark Age",
+      "text": "Send 1 villager to boar",
+      "icon": "Boar",
+      "villagers": 7,
+      "villagerSplit": {
+        "wood": 0,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 3,
+      "age": "Dark Age",
+      "text": "Send 2 villagers to wood",
+      "icon": "Wood",
+      "villagers": 9,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 4,
+      "age": "Dark Age",
+      "text": "Send 1 more vil to boar under TC",
+      "icon": "Boar",
+      "villagers": 10,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 8,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 5,
+      "age": "Dark Age",
+      "text": "Send 1 more vil to grab the second boar",
+      "icon": "Boar",
+      "villagers": 11,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 6,
+      "age": "Dark Age",
+      "text": "Send 1 vil to build a house and then mill berries",
+      "icon": "Mill on berries",
+      "villagers": 12,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 10,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 7,
+      "age": "Dark Age",
+      "text": "[Mandatory] Lure at least 2 deer",
+      "icon": "Deer"
+    },
+    {
+      "number": 8,
+      "age": "Dark Age",
+      "text": "Send 5 more vils to food under TC",
+      "icon": "Boar",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 9,
+      "age": "Dark Age",
+      "text": "Add 1 villager to wood or get Loom",
+      "icon": "Loom"
+    },
+    {
+      "number": 10,
+      "age": "Dark Age",
+      "text": "Research Feudal Age (perfect landing time: 8:25)",
+      "icon": "Feudal Age",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 2,
+        "food": 15,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 11,
+      "age": "Feudal Age",
+      "text": "Send vils from hunt to wood until you have 8 on 1 lumber camp",
+      "icon": "Wood",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 8,
+        "food": 9,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 12,
+      "age": "Feudal Age",
+      "text": "Only make 2 lumber camps if your woodline is terrible",
+      "icon": "Lumber Camp"
+    },
+    {
+      "number": 13,
+      "age": "Feudal Age",
+      "text": "Send 2 vils from hunt to straggler trees",
+      "icon": "Wood",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 7,
+        "gold": 0,
+        "stone": 0
+      }
+    },
+    {
+      "number": 14,
+      "age": "Feudal Age",
+      "text": "Send 2 vils from hunt to make a barracks and a house",
+      "icon": "Barracks",
+      "villagers": 17,
+      "villagerSplit": {
+        "wood": 10,
+        "food": 5,
+        "gold": 0,
+        "stone": 0
+      }
+    }
+  ]
+}

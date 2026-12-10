@@ -1,4 +1,4 @@
-# 0002 — Use Go as the main language
+# 0001 — Use Go as the main language
 
 - Date: 2026-12-08
 
