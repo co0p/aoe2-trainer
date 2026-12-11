@@ -36,6 +36,15 @@ Guidance for AI agents working in this repository.
 - [docs/adr/README.md](docs/adr/README.md) — architecture decision records
 - [docs/glossary.md](docs/glossary.md) - domain terms used throughout the project
 
+## Git
+
+- Do not commit and push on your own. Only commit and push when explicitly asked by the user.
+
+## Releases
+
+- When adding a new version to CHANGELOG.md: scan recent git commits, add a headline for the version, and create a short bullet-point list summarizing changes.
+- See docs/adr/0017-changelog-management.md for the changelog format and approach.
+
 ## Links
 
 - `AGENTS.md` is the root document and the only place that links to other documents.
