@@ -27,7 +27,7 @@ Guidance for AI agents working in this repository.
 ## Docs
 
 - [README.md](README.md) — project goal and user workflow
-- [docs/testing.md](docs/testing.md) — testing approach
+- [docs/testing.md](docs/testing.md) — testing approach and philosophy
 - [docs/coding.md](docs/coding.md) — system metaphor, domain language, and review checklist
 - [docs/architecture.md](docs/architecture.md) — project structure
 - [docs/build.md](docs/build.md) — build commands and output

@@ -71,30 +71,6 @@ func TestWrapTextFitsWidthAndTruncates(t *testing.T) {
 	}
 }
 
-func TestRenderKingAlert(t *testing.T) {
-	split := &buildorder.VillagerSplit{Wood: 3}
-	img := Render(buildorder.Step{VillagerSplit: split}, nil, StatusAction)
-
-	if got := img.RGBAAt(kingBadgeX, kingBadgeY+kingBadgeSize/2); got != kingGold {
-		t.Fatalf("king ring pixel = %v, want %v", got, kingGold)
-	}
-	if got := img.RGBAAt(kingBadgeX+kingBadgeSize-2+5, kingBadgeY+2); got != kingGold {
-		t.Fatalf("king alert dot pixel = %v, want %v", got, kingGold)
-	}
-	if got := img.RGBAAt(kingBadgeX+kingBadgeSize+5, kingBadgeY+kingBadgeSize/2); got != background {
-		t.Fatalf("area right of king = %v, want background %v", got, background)
-	}
-}
-
-func TestRenderKingInTime(t *testing.T) {
-	split := &buildorder.VillagerSplit{Wood: 3}
-	img := Render(buildorder.Step{VillagerSplit: split}, nil, StatusIdle)
-
-	if got := img.RGBAAt(kingBadgeX, kingBadgeY+kingBadgeSize/2); got != kingGreen {
-		t.Fatalf("king ring pixel = %v, want %v", got, kingGreen)
-	}
-}
-
 func TestRenderComplete(t *testing.T) {
 	step := buildorder.Step{
 		VillagerSplit: &buildorder.VillagerSplit{Wood: 8, Food: 12, Gold: 4},
@@ -103,9 +79,6 @@ func TestRenderComplete(t *testing.T) {
 
 	if got := img.RGBAAt(0, 0); got != completeGreen {
 		t.Fatalf("border pixel = %v, want %v", got, completeGreen)
-	}
-	if got := img.RGBAAt(kingBadgeX+kingBadgeSize/2, kingBadgeY); got != completeGreen {
-		t.Fatalf("check ring pixel = %v, want %v", got, completeGreen)
 	}
 	if got := img.RGBAAt(textStart+2, bannerY+2); got != completeDark {
 		t.Fatalf("banner pixel = %v, want %v", got, completeDark)
@@ -117,9 +90,6 @@ func TestRenderCompleteWithoutDistribution(t *testing.T) {
 
 	if got := img.RGBAAt(actionX, actionY); got != completeGreen {
 		t.Fatalf("action border pixel = %v, want %v", got, completeGreen)
-	}
-	if got := img.RGBAAt(kingBadgeX+kingBadgeSize/2, kingBadgeY); got != completeGreen {
-		t.Fatalf("king ring pixel = %v, want %v", got, completeGreen)
 	}
 	if got := img.RGBAAt(textStart+2, bannerY+2); got != completeDark {
 		t.Fatalf("banner pixel = %v, want %v", got, completeDark)

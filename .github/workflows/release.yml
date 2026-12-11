@@ -1,0 +1,109 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v0.*"
+
+jobs:
+  build:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        include:
+          - os: ubuntu-latest
+            goos: linux
+            goarch: amd64
+            artifact_suffix: ""
+
+          - os: macos-latest
+            goos: darwin
+            goarch: amd64
+            artifact_suffix: ""
+
+          - os: macos-latest
+            goos: darwin
+            goarch: arm64
+            artifact_suffix: ""
+
+          - os: windows-latest
+            goos: windows
+            goarch: amd64
+            artifact_suffix: ".exe"
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v4
+        with:
+          go-version: "1.26"
+
+      - name: Run tests
+        run: go test ./...
+
+      - name: Run linter
+        run: go vet ./...
+
+      - name: Build and validate XS
+        run: make lint-xs
+
+      - name: Create dist directory
+        run: mkdir -p dist
+
+      - name: Build aoe2-trainer
+        env:
+          GOOS: ${{ matrix.goos }}
+          GOARCH: ${{ matrix.goarch }}
+        run: go build -o dist/aoe2-trainer${{ matrix.artifact_suffix }} ./cmd/aoe2-trainer
+
+      - name: Build xs-lint
+        env:
+          GOOS: ${{ matrix.goos }}
+          GOARCH: ${{ matrix.goarch }}
+        run: go build -o dist/xs-lint${{ matrix.artifact_suffix }} ./cmd/xs-lint
+
+      - name: Copy README to dist
+        run: cp README.md dist/
+
+      - name: Create archive (Linux/macOS)
+        if: matrix.goos != 'windows'
+        run: |
+          cd dist
+          tar -czf aoe2-trainer-${{ github.ref_name }}-${{ matrix.goos }}-${{ matrix.goarch }}.tar.gz aoe2-trainer xs-lint README.md
+          rm aoe2-trainer xs-lint README.md
+
+      - name: Create archive (Windows)
+        if: matrix.goos == 'windows'
+        shell: powershell
+        run: |
+          cd dist
+          Compress-Archive -Path aoe2-trainer.exe, xs-lint.exe, README.md -DestinationPath aoe2-trainer-${{ github.ref_name }}-windows-amd64.zip
+          Remove-Item aoe2-trainer.exe, xs-lint.exe, README.md
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v3
+        with:
+          name: release-artifacts
+          path: dist/*
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download all artifacts
+        uses: actions/download-artifact@v3
+        with:
+          name: release-artifacts
+          path: dist
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v1
+        with:
+          files: dist/*
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

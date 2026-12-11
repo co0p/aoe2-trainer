@@ -3,6 +3,7 @@ package progression
 import (
 	"reflect"
 	"testing"
+	"time"
 
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
 	"github.com/co0p/aoe2-trainer/internal/domain/gamestate"
@@ -136,6 +137,45 @@ func TestNeedsAction(t *testing.T) {
 	withoutSplit := &Tracker{steps: []buildorder.Step{{}}}
 	if withoutSplit.NeedsAction(gamestate.Villagers{Wood: 1}) {
 		t.Error("NeedsAction = true without a split")
+	}
+}
+
+func TestTrackerAdvancesOnTimeout(t *testing.T) {
+	steps := []buildorder.Step{
+		{Number: 1, Villagers: villagers(6)},
+		{Number: 2},          // No villager signal
+		{Number: 3, Villagers: villagers(10)},
+	}
+
+	tracker := New(steps)
+	tracker.Update(6) // Advance to step 2 (no target, skipped by old logic, but reached)
+
+	// Since step 2 has no villager count, selectStep skips it and goes to 3.
+	// But we want to test the timeout feature. So manually set to step 2.
+	tracker.index = 1
+	tracker.stepStartTime = time.Now()
+
+	if got := tracker.Current().Number; got != 2 {
+		t.Fatalf("manually set to step %d, want 2", got)
+	}
+
+	// Not enough time has passed
+	if tracker.Update(6) {
+		t.Fatal("Update(6) advanced before timeout")
+	}
+	if got := tracker.Current().Number; got != 2 {
+		t.Fatalf("still on step %d, want 2", got)
+	}
+
+	// Simulate timeout
+	tracker.stepStartTime = time.Now().Add(-31 * time.Second)
+
+	// Should advance to step 3
+	if !tracker.Update(6) {
+		t.Fatal("Update(6) did not advance after timeout")
+	}
+	if got := tracker.Current().Number; got != 3 {
+		t.Fatalf("after timeout = step %d, want 3", got)
 	}
 }
 

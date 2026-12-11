@@ -12,7 +12,6 @@ import (
 	"strings"
 
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
-	"github.com/co0p/aoe2-trainer/resources"
 	xdraw "golang.org/x/image/draw"
 	"golang.org/x/image/font"
 	"golang.org/x/image/font/gofont/gobold"
@@ -20,8 +19,6 @@ import (
 	"golang.org/x/image/font/opentype"
 	"golang.org/x/image/math/fixed"
 )
-
-var kingImage image.Image
 
 // The overlay is measured against the game's HUD at the reference size. The
 // distribution panel sits below the resource bar, and the action panel sits at
@@ -43,11 +40,7 @@ const (
 	stepIconSize = 48
 	stepIconX    = actionX + 10
 	textStart    = stepIconX + stepIconSize + 10
-
-	kingBadgeSize = 48
-	kingBadgeX    = Width - kingBadgeSize - 10
-	kingBadgeY    = actionY + (actionHeight-kingBadgeSize)/2
-	textEnd       = kingBadgeX - 10
+	textEnd      = Width - 10
 
 	bannerHeight   = 48
 	bannerY        = actionY + (actionHeight-bannerHeight)/2
@@ -62,9 +55,6 @@ var (
 	textColor  = color.RGBA{240, 240, 240, 255}
 	positive   = color.RGBA{80, 220, 120, 255}
 	negative   = color.RGBA{230, 90, 90, 255}
-	kingGreen  = color.RGBA{90, 210, 130, 255}
-	kingGold   = color.RGBA{255, 200, 80, 255}
-	kingInk    = color.RGBA{20, 20, 20, 255}
 
 	completeGreen = color.RGBA{64, 190, 110, 255}
 	completeDark  = color.RGBA{28, 92, 52, 255}
@@ -76,11 +66,11 @@ var (
 type Status int
 
 const (
-	// StatusIdle shows the step with the king in its in-time style.
+	// StatusIdle shows the step in its normal style.
 	StatusIdle Status = iota
-	// StatusAction shows the king in its action-needed style.
+	// StatusAction shows the step in its action-needed style.
 	StatusAction
-	// StatusComplete shows the completion banner and the king in its done style.
+	// StatusComplete shows the completion banner.
 	StatusComplete
 )
 
@@ -182,15 +172,6 @@ func init() {
 	if err != nil {
 		panic("hint: create text face: " + err.Error())
 	}
-
-	kingData, err := resources.Files.ReadFile(resources.KingPortrait)
-	if err != nil {
-		panic("hint: read king icon: " + err.Error())
-	}
-	kingImage, err = png.Decode(bytes.NewReader(kingData))
-	if err != nil {
-		panic("hint: decode king icon: " + err.Error())
-	}
 }
 
 // Render draws the hint overlay for step. previous is used to show how the
@@ -226,7 +207,6 @@ func Render(step buildorder.Step, previous *buildorder.Step, status Status) *ima
 	} else if step.Text != "" {
 		drawStepText(dst, step.Text, textStart, textEnd)
 	}
-	drawKingBadge(dst, kingBadgeX, kingBadgeY, kingBadgeSize, status)
 
 	return dst
 }
@@ -248,60 +228,6 @@ func drawPanel(dst *image.RGBA, x, y, width, height int, c color.Color) {
 	r := image.Rect(x, y, x+width, y+height)
 	fillRect(dst, r, background)
 	strokeRect(dst, r, c, 1)
-}
-
-// kingCrop is the head-and-shoulders region of the source portrait.
-var kingCrop = image.Rect(48, 8, 212, 172)
-
-func drawKingBadge(dst *image.RGBA, x, y, size int, status Status) {
-	radius := float64(size) / 2
-	center := radius
-
-	// Scaled portrait inside a circular mask.
-	badge := image.NewRGBA(image.Rect(0, 0, size, size))
-	xdraw.BiLinear.Scale(badge, badge.Bounds(), kingImage, kingCrop, xdraw.Src, nil)
-
-	mask := image.NewAlpha(image.Rect(0, 0, size, size))
-	for py := 0; py < size; py++ {
-		for px := 0; px < size; px++ {
-			dx := float64(px) + 0.5 - center
-			dy := float64(py) + 0.5 - center
-			if math.Hypot(dx, dy) <= radius {
-				mask.SetAlpha(px, py, color.Alpha{A: 255})
-			}
-		}
-	}
-	draw.DrawMask(dst, image.Rect(x, y, x+size, y+size), badge, image.Point{}, mask, image.Point{}, draw.Over)
-
-	ring := kingGreen
-	switch status {
-	case StatusAction:
-		ring = kingGold
-	case StatusComplete:
-		ring = completeGreen
-	}
-
-	for py := 0; py < size; py++ {
-		for px := 0; px < size; px++ {
-			dx := float64(px) + 0.5 - center
-			dy := float64(py) + 0.5 - center
-			d := math.Hypot(dx, dy)
-			if d >= radius-3 && d <= radius {
-				dst.SetRGBA(x+px, y+py, ring)
-			}
-		}
-	}
-
-	badgeX := x + size - 2
-	badgeY := y + 2
-	switch status {
-	case StatusAction:
-		drawDisc(dst, badgeX, badgeY, 7, kingGold)
-		drawCenteredText(dst, badgeX, badgeY+5, faceSmall, kingInk, "!")
-	case StatusComplete:
-		drawDisc(dst, badgeX, badgeY, 7, completeGreen)
-		drawCheckmark(dst, badgeX-6, badgeY-6, 12, completeText)
-	}
 }
 
 func drawDisc(dst *image.RGBA, cx, cy, radius int, c color.Color) {

@@ -23,9 +23,11 @@ Domain terms used when describing build orders and the trainer.
 | Idle time | Time a Town Center, production building, or villager spends without a task. |
 | Loom | A Dark Age Town Center technology that increases villager hit points and armour. |
 | Lure | Pulling a boar to the Town Center so villagers can kill it safely. |
+| Mod | A localized game modification package installed in the player's profile. The trainer uses a mod to load the telemetry script. |
 | Man-at-Arms | A Feudal Age infantry unit upgraded from Militia. |
 | Population | The number of units currently used against the population cap. |
 | Resource | One of the four resources: food, wood, gold, and stone. |
+| Use case | An application service that orchestrates domain logic and adapters to handle a user request. |
 | Scout | Light cavalry used for map control and early harassment. |
 | Sheep | A food source usually gathered under the Town Center at the start of a game. |
 | Step | A single instruction in a build order. |

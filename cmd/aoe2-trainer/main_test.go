@@ -9,6 +9,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/co0p/aoe2-trainer/internal/adapters/telemetry"
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
 )
 
@@ -48,8 +49,8 @@ func TestWaitForTelemetryReturnsWhenFileIsReady(t *testing.T) {
 	defer cancel()
 
 	var out bytes.Buffer
-	if !waitForTelemetry(ctx, &out, path, time.Millisecond) {
-		t.Fatal("waitForTelemetry = false, want true once the file is ready")
+	if !telemetry.WaitForFile(ctx, &out, path, time.Millisecond) {
+		t.Fatal("WaitForFile = false, want true once the file is ready")
 	}
 	if !strings.Contains(out.String(), "waiting for telemetry") {
 		t.Errorf("output missing wait message:\n%s", out.String())
@@ -64,8 +65,8 @@ func TestWaitForTelemetryIgnoresCorruptFile(t *testing.T) {
 	defer cancel()
 
 	var out bytes.Buffer
-	if waitForTelemetry(ctx, &out, path, time.Millisecond) {
-		t.Fatal("waitForTelemetry = true for a corrupt file, want false")
+	if telemetry.WaitForFile(ctx, &out, path, time.Millisecond) {
+		t.Fatal("WaitForFile = true for a corrupt file, want false")
 	}
 }
 
@@ -74,8 +75,8 @@ func TestWaitForTelemetryReturnsOnCancel(t *testing.T) {
 	cancel()
 
 	var out bytes.Buffer
-	if waitForTelemetry(ctx, &out, filepath.Join(t.TempDir(), "missing.xsdat"), time.Millisecond) {
-		t.Fatal("waitForTelemetry = true, want false")
+	if telemetry.WaitForFile(ctx, &out, filepath.Join(t.TempDir(), "missing.xsdat"), time.Millisecond) {
+		t.Fatal("WaitForFile = true, want false")
 	}
 }
 

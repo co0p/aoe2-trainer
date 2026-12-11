@@ -2,19 +2,28 @@
 package progression
 
 import (
+	"time"
+
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
 	"github.com/co0p/aoe2-trainer/internal/domain/gamestate"
 )
 
 // Tracker follows a build order as the villager count grows.
 type Tracker struct {
-	steps []buildorder.Step
-	index int
+	steps          []buildorder.Step
+	index          int
+	stepStartTime  time.Time
+	stepTimeoutSec int
 }
 
-// New returns a tracker positioned at the first step.
+// New returns a tracker positioned at the first step. Steps without villager
+// signals advance automatically after 30 seconds.
 func New(steps []buildorder.Step) *Tracker {
-	return &Tracker{steps: steps}
+	return &Tracker{
+		steps:          steps,
+		stepStartTime:  time.Now(),
+		stepTimeoutSec: 30,
+	}
 }
 
 // Current returns the current step. It returns the zero step when there are no
@@ -40,14 +49,27 @@ func (t *Tracker) Previous() (buildorder.Step, bool) {
 }
 
 // Update advances to the first step whose target villager count is above the
-// observed total. It never moves backwards, so a bad count cannot rewind the
-// build order.
+// observed total, or to the next step if the current step lacks a villager
+// signal and the timeout has elapsed. It never moves backwards.
 func (t *Tracker) Update(totalVillagers int) bool {
+	// If current step has no villager target, it stays until timeout.
+	current := t.Current()
+	if current.Villagers == nil {
+		if t.index < len(t.steps)-1 && time.Since(t.stepStartTime) > time.Duration(t.stepTimeoutSec)*time.Second {
+			t.index++
+			t.stepStartTime = time.Now()
+			return true
+		}
+		// Don't advance further while on a no-target step (even if villagers increase).
+		return false
+	}
+
 	next := selectStep(t.steps, totalVillagers)
 	if next <= t.index {
 		return false
 	}
 	t.index = next
+	t.stepStartTime = time.Now()
 	return true
 }
 

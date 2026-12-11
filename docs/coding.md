@@ -95,6 +95,16 @@ The metaphor sets the boundary between the domain and the game:
 - Prefer a named struct or table when a loop needs a name and a destination.
   Do not build anonymous flag combinations just to avoid one field.
 
+## Define long text as constants
+
+- Extract all text longer than one line to a constant at the top of the package or file.
+- Extract any text that appears more than once, even if short.
+- Use backticks for multi-line strings to preserve formatting.
+- Name constants after what they are for, not what they say. `usageText` instead of `helpMessage`.
+- Group related constants together with a comment. Keep help text, errors, and status messages in separate blocks.
+- **Benefit**: Code logic stands out, messages are centralized, diffs are cleaner, and localization is easier.
+- **Example**: See `cmd/aoe2-trainer/main.go` for the pattern. See ADR 0016 for the rationale.
+
 ## Review checklist
 
 - Is the name in docs/glossary.md? If not, should it be?

@@ -35,7 +35,21 @@ make clean
 
 ## Apps
 
-- `build-order-extract` — fetches a build order page and writes the JSON to `resources/`.
-- `aoe2-trainer` — asks for a build order, waits for the `.xsdat` telemetry file, and runs the overlay. Run it as `./bin/aoe2-trainer <snapshot.xsdat>`. Stop it with Ctrl+C.
-- `install` — finds the Age of Empires II install and profile, copies the telemetry script, and creates the Trainer Telemetry local mod. Run it as `./bin/install`.
-- `xsdata-dump` — prints the latest snapshot from an `.xsdat` file.
+The build produces two main binaries:
+
+### aoe2-trainer
+
+The main application with built-in commands:
+
+- `aoe2-trainer train <file.xsdat>` — asks for a build order, waits for telemetry, and runs the overlay. Stop with Ctrl+C.
+- `aoe2-trainer train <file.xsdat>` — also works without the `train` keyword for backward compatibility.
+- `aoe2-trainer install` — finds the Age of Empires II install and profile, copies the telemetry script, and creates the Trainer Telemetry local mod.
+- `aoe2-trainer dump <file.xsdat>` — prints the latest snapshot from an `.xsdat` file (useful for debugging telemetry).
+
+### xs-lint
+
+Validates XS scripts for syntax errors. Used by `make lint-xs` to check `resources/xs/xsdata.xs`.
+
+### Legacy utilities (not built by default)
+
+- `build-order-extract` — fetches a build order page and writes the JSON to `resources/`. Developers run this directly: `go run ./cmd/build-order-extract <url>`.
