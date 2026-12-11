@@ -28,7 +28,9 @@ const (
 
 // HintFrame maps the hint rectangle from the reference capture onto the game
 // window based on its actual dimensions.
-func HintFrame(window GameWindow) Frame {
+// On macOS, screenHeight is the main screen height in points (required for
+// coordinate system conversion). On other platforms, pass 0.
+func HintFrame(window GameWindow, screenHeight float64) Frame {
 	sx := window.Width / referenceWidth
 	sy := window.Height / referenceHeight
 
@@ -37,11 +39,15 @@ func HintFrame(window GameWindow) Frame {
 	width := (hintRight - hintLeft) * sx
 	height := (hintBottom - hintTop) * sy
 
-	// On macOS, overlay uses bottom-left origin; on other platforms
-	// this is window-relative positioning
+	// On macOS, Cocoa uses bottom-left origin, so convert from top-left
+	y := top
+	if screenHeight > 0 {
+		y = screenHeight - top - height
+	}
+
 	return Frame{
 		X:      x,
-		Y:      top,
+		Y:      y,
 		Width:  width,
 		Height: height,
 	}

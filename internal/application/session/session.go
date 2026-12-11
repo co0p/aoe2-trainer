@@ -45,7 +45,7 @@ func Run(ctx context.Context, order *buildorder.BuildOrder, source Source, out, 
 	frame := overlay.HintFrame(overlay.GameWindow{
 		Width:  float64(geom.Width),
 		Height: float64(geom.Height),
-	})
+	}, overlay.MainScreenHeight())
 
 	tracker := progression.New(order.Steps)
 	initial, err := hint.PNG(tracker.Current(), nil, hint.StatusIdle)
