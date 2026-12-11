@@ -20,7 +20,7 @@ The architecture follows domain-driven design with three layers:
 - **Game State** — Read model of the live game (resources, villagers, age, techs, buildings)
 
 ### Adapter Layer
-- **Screen Capture** — Finds the game window on macOS using ScreenCaptureKit
+- **Window Geometry** — Detects the game window dimensions using platform-specific APIs (ScreenCaptureKit on macOS, X11 on Linux, Windows API on Windows)
 - **XS Telemetry Reader** — Reads and parses XS telemetry snapshots from `.xsdat` files
 - **Hint Renderer** — Draws the current step and next moves as a PNG image
 - **Install Helper** — Sets up mod structure and embeds the telemetry script
@@ -50,7 +50,7 @@ CLI routes to train use case
 Use case:
   1. Loads build orders from embedded JSON
   2. Waits for telemetry file to appear
-  3. Finds game window via screen capture
+  3. Detects game window dimensions
   4. Opens overlay window
   ↓
 Main loop (runs until cancelled or build order complete):
@@ -189,7 +189,7 @@ graph TB
 2. **Immutable playbook** — Build order doesn't change during the session
 3. **Read-only observation** — Trainer observes the game but never controls it
 4. **Embedded self-contained** — No external build order files or resources needed after installation
-5. **Platform-specific adapters** — Screen capture and overlay are macOS (via ScreenCaptureKit); could be extended to other platforms
+5. **Platform-specific adapters** — Window geometry detection (ScreenCaptureKit on macOS, X11 on Linux, Windows API on Windows) and overlay rendering (macOS only)
 
 ## References
 

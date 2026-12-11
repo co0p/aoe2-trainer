@@ -10,7 +10,7 @@ The trainer uses three components:
 
 1. **In-game telemetry script (XS)** — A small script that runs inside the game and writes your villager count, resources, and research progress to a file once per second.
 
-2. **Overlay** — The trainer reads that file and displays a visual guide on top of your game window using screen recording. The overlay shows:
+2. **Overlay** — The trainer reads that file and displays a visual guide on top of your game window. The overlay shows:
    - The current build order step
    - Villager distribution (how many on each resource)
    - Your resources and game time
