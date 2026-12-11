@@ -1,11 +1,14 @@
-// Package install copies the telemetry script into the game and creates the
-// local mod that loads it on the practice map.
+// Package install is the use case for installing the telemetry mod into the game.
+// It copies the telemetry script into the profile and creates the local mod
+// that loads it on a practice map (e.g., Arabia, Black Forest, etc.).
 package install
 
 import (
 	"fmt"
 	"os"
 	"path/filepath"
+
+	"github.com/co0p/aoe2-trainer/resources"
 )
 
 const (
@@ -16,6 +19,16 @@ const (
 
 	modInfo = `{"Author":"aoe2-trainer","CacheStatus":0,"Description":"Standard maps with XS telemetry for the local build-order trainer.","Title":"Trainer Telemetry"}` + "\n"
 )
+
+// InstallMod is the use case that installs the telemetry mod.
+// It reads the telemetry script from embedded resources and sets up the mod.
+func InstallMod(gameDataPath, userDataPath, mapName string) error {
+	script, err := resources.Files.ReadFile(resources.TelemetryScript)
+	if err != nil {
+		return fmt.Errorf("read embedded telemetry script: %w", err)
+	}
+	return Install(gameDataPath, userDataPath, script)
+}
 
 // Install copies script into the profile's XS folder, which the game loads
 // scripts from, then creates the Trainer Telemetry local mod under userData.
