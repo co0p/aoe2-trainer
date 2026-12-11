@@ -1,16 +1,14 @@
 package overlay
 
-// GameWindow is the game window in screen points, using the top-left screen
-// origin used by ScreenCaptureKit.
+// GameWindow is the game window dimensions.
 type GameWindow struct {
-	X      float64
-	Y      float64
 	Width  float64
 	Height float64
 }
 
-// Frame is a rectangle in Cocoa screen points, where the origin is the
-// bottom-left corner.
+// Frame is a rectangle positioned relative to the game window.
+// On macOS, coordinates use the bottom-left origin (Cocoa convention).
+// On other platforms, coordinates are window-relative.
 type Frame struct {
 	X      float64
 	Y      float64
@@ -29,19 +27,21 @@ const (
 )
 
 // HintFrame maps the hint rectangle from the reference capture onto the game
-// window. screenHeight is the height of the main screen in points.
-func HintFrame(window GameWindow, screenHeight float64) Frame {
+// window based on its actual dimensions.
+func HintFrame(window GameWindow) Frame {
 	sx := window.Width / referenceWidth
 	sy := window.Height / referenceHeight
 
-	x := window.X + hintLeft*sx
-	top := window.Y + hintTop*sy
+	x := hintLeft * sx
+	top := hintTop * sy
 	width := (hintRight - hintLeft) * sx
 	height := (hintBottom - hintTop) * sy
 
+	// On macOS, overlay uses bottom-left origin; on other platforms
+	// this is window-relative positioning
 	return Frame{
 		X:      x,
-		Y:      screenHeight - top - height,
+		Y:      top,
 		Width:  width,
 		Height: height,
 	}

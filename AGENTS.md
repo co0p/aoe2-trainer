@@ -26,7 +26,7 @@ Guidance for AI agents working in this repository.
 
 ## Docs
 
-- [README.md](README.md) — project goal and user workflow
+- [README.md](README.md) — project goal and user workflow. Keep it focused on what users need to know to get started: installation, usage, troubleshooting. Do not include technical implementation details, platform requirements that are not blockers (like "X11 required" for Linux), or what does not work yet. Those belong in ADRs or docs/.
 - [docs/testing.md](docs/testing.md) — testing approach and philosophy
 - [docs/coding.md](docs/coding.md) — system metaphor, domain language, and review checklist
 - [docs/architecture.md](docs/architecture.md) — project structure
@@ -35,6 +35,11 @@ Guidance for AI agents working in this repository.
 - [docs/milestones.md](docs/milestones.md) — planned milestones
 - [docs/adr/README.md](docs/adr/README.md) — architecture decision records
 - [docs/glossary.md](docs/glossary.md) - domain terms used throughout the project
+
+**Documentation principles:**
+- Document facts that exist, not facts that are absent. Example: "Linux: requires X11" is implementation detail; "macOS: fully tested and working" is a fact.
+- README is for users who want to use the tool. Keep it simple, action-oriented, and focused on the happy path.
+- Technical details, platform-specific requirements (unless they block users), and future work belong in ADRs or docs/, not README.
 
 ## Git
 

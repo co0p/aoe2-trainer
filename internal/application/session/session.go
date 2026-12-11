@@ -9,7 +9,7 @@ import (
 
 	"github.com/co0p/aoe2-trainer/internal/adapters/hint"
 	"github.com/co0p/aoe2-trainer/internal/adapters/overlay"
-	"github.com/co0p/aoe2-trainer/internal/adapters/screencapture"
+	"github.com/co0p/aoe2-trainer/internal/adapters/window"
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
 	"github.com/co0p/aoe2-trainer/internal/domain/gamestate"
 	"github.com/co0p/aoe2-trainer/internal/domain/progression"
@@ -35,19 +35,17 @@ type HintWriter interface {
 
 // Run opens the hint overlay and keeps it in sync with the game state.
 func Run(ctx context.Context, order *buildorder.BuildOrder, source Source, out, errOut io.Writer, interval time.Duration) error {
-	fmt.Fprintln(out, "finding the game window")
-	window, err := screencapture.FindGame()
+	fmt.Fprintln(out, "detecting the game window")
+	geom, err := window.GetGameWindowGeometry()
 	if err != nil {
-		return fmt.Errorf("find game window: %w", err)
+		return fmt.Errorf("detect game window: %w", err)
 	}
-	fmt.Fprintln(out, "found the game window")
+	fmt.Fprintln(out, "game window detected")
 
 	frame := overlay.HintFrame(overlay.GameWindow{
-		X:      window.X,
-		Y:      window.Y,
-		Width:  window.Width,
-		Height: window.Height,
-	}, overlay.MainScreenHeight())
+		Width:  float64(geom.Width),
+		Height: float64(geom.Height),
+	})
 
 	tracker := progression.New(order.Steps)
 	initial, err := hint.PNG(tracker.Current(), nil, hint.StatusIdle)

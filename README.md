@@ -26,7 +26,6 @@ The trainer never modifies the game — it only reads the telemetry file and dis
 
 - Age of Empires II: Definitive Edition
 - macOS, Linux, or Windows
-- Screen recording permission for your terminal
 
 ### Installation (2 steps)
 
@@ -126,9 +125,7 @@ The trainer never modifies the game — it only reads the telemetry file and dis
    ```
    This should print the current game state. If it fails, the mod isn't installed correctly.
 
-2. Grant screen recording permission to your terminal app.
-
-3. Check that the mod is enabled in **Mods → My Mods** and the game was restarted.
+2. Check that the mod is enabled in **Mods → My Mods** and the game was restarted.
 
 ### Auto-install failed?
 
@@ -143,6 +140,12 @@ See [platforms.md](https://github.com/co0p/aoe2-trainer/blob/main/docs/platforms
 ### Stuck on a step?
 
 Build order steps without villager targets (like "Lure deer with scout") advance automatically after 30 seconds. If a step seems stuck, check the in-game chat for any loom/research messages.
+
+## Status
+
+**Tested and actively used on macOS.**
+
+Linux and Windows builds are available but have not been tested in live gameplay.
 
 ## Limits
 
