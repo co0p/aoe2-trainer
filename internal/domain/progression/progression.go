@@ -52,8 +52,9 @@ func (t *Tracker) Previous() (buildorder.Step, bool) {
 // observed total, or to the next step if the current step lacks a villager
 // signal and the timeout has elapsed. It never moves backwards.
 func (t *Tracker) Update(totalVillagers int) bool {
-	// If current step has no villager target, it stays until timeout.
 	current := t.Current()
+
+	// If current step has no villager target, it stays until timeout.
 	if current.Villagers == nil {
 		if t.index < len(t.steps)-1 && time.Since(t.stepStartTime) > time.Duration(t.stepTimeoutSec)*time.Second {
 			t.index++
@@ -65,12 +66,21 @@ func (t *Tracker) Update(totalVillagers int) bool {
 	}
 
 	next := selectStep(t.steps, totalVillagers)
-	if next <= t.index {
-		return false
+	if next > t.index {
+		t.index = next
+		t.stepStartTime = time.Now()
+		return true
 	}
-	t.index = next
-	t.stepStartTime = time.Now()
-	return true
+
+	// If no advancement based on villagers AND step has the same target as before,
+	// timeout after 30 seconds (handles steps with duplicate villager targets).
+	if next == t.index && t.index < len(t.steps)-1 && time.Since(t.stepStartTime) > time.Duration(t.stepTimeoutSec)*time.Second {
+		t.index++
+		t.stepStartTime = time.Now()
+		return true
+	}
+
+	return false
 }
 
 func selectStep(steps []buildorder.Step, totalVillagers int) int {
