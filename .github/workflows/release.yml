@@ -82,9 +82,9 @@ jobs:
           Remove-Item aoe2-trainer.exe, xs-lint.exe, README.md
 
       - name: Upload artifacts
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
-          name: release-artifacts
+          name: release-artifacts-${{ matrix.goos }}-${{ matrix.goarch }}
           path: dist/*
 
   publish:
@@ -94,9 +94,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download all artifacts
-        uses: actions/download-artifact@v3
+        uses: actions/download-artifact@v4
         with:
-          name: release-artifacts
           path: dist
 
       - name: Create Release
