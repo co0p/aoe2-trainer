@@ -14,6 +14,17 @@ External data sources and assets used in this project.
 **Data:** 23 step icons (11 technologies, 12 buildings)  
 **Use:** Rendered in overlay
 
+## Sounds
+
+**Source:** [Kenney](https://kenney.nl/) — [Interface Sounds](https://kenney.nl/assets/interface-sounds) and [Music Jingles](https://kenney.nl/assets/music-jingles)  
+**License:** [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) (public domain)  
+**Data:**
+- `resources/sounds/step-complete.wav` — `Audio/confirmation_001.ogg` from Interface Sounds
+- `resources/sounds/build-order-complete.wav` — `Audio/Pizzicato jingles/jingles_PIZZI10.ogg` from Music Jingles
+
+The OGG files were converted to 16-bit WAV with `ffmpeg -c:a pcm_s16le`, because macOS `afplay` does not play OGG.  
+**Use:** Played when a step is accomplished and when the build order is complete
+
 ## Game Assets
 
 **Source:** Age of Empires II: Definitive Edition  

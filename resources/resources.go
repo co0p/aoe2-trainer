@@ -67,5 +67,5 @@ var StepIcons = map[string]string{
 // Files holds the embedded assets. Paths are slash-separated, such as
 // "icons/king-east-asian.png" or "xs/xsdata.xs".
 //
-//go:embed icons xs *.json
+//go:embed icons xs sounds *.json
 var Files embed.FS
