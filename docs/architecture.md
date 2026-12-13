@@ -17,14 +17,16 @@ The architecture follows domain-driven design with three layers:
 ### Domain Layer
 - **Build Order** — Immutable playbook defining steps, triggers, and progression
 - **Progression** — Scorer that tracks which step is current based on game state
-- **Game State** — Read model of the live game (resources, villagers, age, techs, buildings)
+- **Game State** — Read model of the live game (resources, villagers, age, techs, buildings, military units)
+- **Signal Catalog** — The technologies, buildings and units the telemetry reports, and the signals a step can wait for
 
 ### Adapter Layer
 - **Window Geometry** — Detects the game window dimensions using platform-specific APIs (ScreenCaptureKit on macOS, X11 on Linux, Windows API on Windows)
 - **XS Telemetry Reader** — Reads and parses XS telemetry snapshots from `.xsdat` files
 - **Hint Renderer** — Draws the current step and next moves as a PNG image
 - **Install Helper** — Sets up mod structure and embeds the telemetry script
-- **Parser** — Loads and validates build order definitions from JSON
+- **Parser** — Loads and validates build order definitions from JSON, and extracts each step's signals from its text
+- **Sound Player** — Plays the step and build order completion sounds with `afplay`
 - **Overlay API** — macOS overlay window management
 
 ### External Systems

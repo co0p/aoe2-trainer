@@ -50,6 +50,6 @@ The main application with built-in commands:
 
 Validates XS scripts for syntax errors. Used by `make lint-xs` to check `resources/xs/xsdata.xs`.
 
-### Legacy utilities (not built by default)
+### build-order-extract
 
-- `build-order-extract` — fetches a build order page and writes the JSON to `resources/`. Developers run this directly: `go run ./cmd/build-order-extract <url>`.
+Fetches a build order page and writes its JSON to `resources/`. Run one page with `./bin/build-order-extract <url>`, or re-extract every saved build order from its source URL with `make extract-build-orders`.
