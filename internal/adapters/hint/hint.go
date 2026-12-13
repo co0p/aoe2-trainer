@@ -179,10 +179,9 @@ func init() {
 	}
 }
 
-// Render draws the hint overlay for step. previous is used to show how the
-// distribution changed and may be nil. live is the current villager split and
-// may be nil. status selects the action or completion styling.
-func Render(step buildorder.Step, previous *buildorder.Step, live *gamestate.Villagers, status Status) *image.RGBA {
+// Render draws the hint overlay for step. live is the current villager split
+// and may be nil. status selects the action or completion styling.
+func Render(step buildorder.Step, live *gamestate.Villagers, status Status) *image.RGBA {
 	dst := image.NewRGBA(image.Rect(0, 0, Width, Height))
 
 	borderColor := border
@@ -192,7 +191,7 @@ func Render(step buildorder.Step, previous *buildorder.Step, live *gamestate.Vil
 
 	if step.VillagerSplit != nil {
 		drawPanel(dst, 0, 0, distributionWidth, distributionHeight, borderColor)
-		drawDistribution(dst, *step.VillagerSplit, previous, live)
+		drawDistribution(dst, *step.VillagerSplit, live)
 	}
 
 	icon, hasIcon := stepIconImage(step.Icon)
@@ -221,9 +220,9 @@ func Render(step buildorder.Step, previous *buildorder.Step, live *gamestate.Vil
 }
 
 // PNG renders step and encodes it as a PNG.
-func PNG(step buildorder.Step, previous *buildorder.Step, live *gamestate.Villagers, status Status) ([]byte, error) {
+func PNG(step buildorder.Step, live *gamestate.Villagers, status Status) ([]byte, error) {
 	var buf bytes.Buffer
-	if err := png.Encode(&buf, Render(step, previous, live, status)); err != nil {
+	if err := png.Encode(&buf, Render(step, live, status)); err != nil {
 		return nil, fmt.Errorf("encode hint: %w", err)
 	}
 	return buf.Bytes(), nil
@@ -388,23 +387,12 @@ func missingVillagers(split buildorder.VillagerSplit, live gamestate.Villagers) 
 	return missing
 }
 
-func drawDistribution(dst *image.RGBA, split buildorder.VillagerSplit, previous *buildorder.Step, live *gamestate.Villagers) {
+func drawDistribution(dst *image.RGBA, split buildorder.VillagerSplit, live *gamestate.Villagers) {
 	counts := [4]int{split.Wood, split.Food, split.Gold, split.Stone}
 
 	var missing [4]int
 	if live != nil {
 		missing = missingVillagers(split, *live)
-	}
-
-	var previousCounts [4]int
-	hasPrevious := previous != nil && previous.VillagerSplit != nil
-	if hasPrevious {
-		previousCounts = [4]int{
-			previous.VillagerSplit.Wood,
-			previous.VillagerSplit.Food,
-			previous.VillagerSplit.Gold,
-			previous.VillagerSplit.Stone,
-		}
 	}
 
 	const iconSize = 24
@@ -417,26 +405,11 @@ func drawDistribution(dst *image.RGBA, split buildorder.VillagerSplit, previous 
 		countText := fmt.Sprintf("%d", counts[i])
 		countX := cell.center + 18
 		drawText(dst, countX, 40, faceLarge, textColor, countText)
-		endX := countX + textWidth(faceLarge, countText) + 4
 
 		if missing[i] > 0 {
-			missingText := fmt.Sprintf("+%d", missing[i])
-			drawText(dst, endX, 40, faceSmall, positive, missingText)
-			endX += textWidth(faceSmall, missingText) + 4
+			endX := countX + textWidth(faceLarge, countText) + 4
+			drawText(dst, endX, 40, faceSmall, positive, fmt.Sprintf("+%d", missing[i]))
 		}
-
-		if !hasPrevious {
-			continue
-		}
-		delta := counts[i] - previousCounts[i]
-		if delta == 0 {
-			continue
-		}
-		deltaColor := positive
-		if delta < 0 {
-			deltaColor = negative
-		}
-		drawText(dst, endX, 40, faceSmall, deltaColor, fmt.Sprintf("%+d", delta))
 	}
 }
 

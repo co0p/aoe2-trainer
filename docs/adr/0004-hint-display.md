@@ -1,6 +1,6 @@
 # 0004 — Display hints in a strip below the resource bar
 
-- Amended by: 0010, 0021
+- Amended by: 0010, 0021, 0022
 - Date: 2026-12-08
 
 ## Context

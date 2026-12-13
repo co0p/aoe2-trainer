@@ -5,7 +5,7 @@ Plain paths, in order. Records marked superseded are kept as history.
 - `0001-go-as-main-language.md` — Use Go as the main language.
 - `0002-package-structure.md` — Go package structure. Superseded by 0006.
 - `0003-ocr-strategy.md` — Field-level OCR for the game state. Superseded by 0007.
-- `0004-hint-display.md` — Hint display layout. Amended by 0010.
+- `0004-hint-display.md` — Hint display layout. Amended by 0010, 0021, 0022.
 - `0005-coding-structure.md` — Coding structure.
 - `0006-package-structure.md` — Package structure.
 - `0007-xs-telemetry.md` — XS telemetry for the game state. Amended by 0011.
@@ -21,3 +21,4 @@ Plain paths, in order. Records marked superseded are kept as history.
 - `0019-xs-military-unit-telemetry.md` — XS telemetry for military units. Amends 0011.
 - `0020-signal-driven-progression.md` — Step progression on telemetry signals. Amends 0007, 0011.
 - `0021-step-signal-icons.md` — Step signal icons in the action strip. Amends 0004, 0010.
+- `0022-missing-villagers-over-change.md` — Missing villagers over change from the previous step. Amends 0004.

@@ -15,7 +15,7 @@ import (
 )
 
 func TestRenderSize(t *testing.T) {
-	img := Render(buildorder.Step{}, nil, nil, StatusIdle)
+	img := Render(buildorder.Step{}, nil, StatusIdle)
 	if got := img.Bounds().Dx(); got != Width {
 		t.Fatalf("width = %d, want %d", got, Width)
 	}
@@ -26,7 +26,7 @@ func TestRenderSize(t *testing.T) {
 
 func TestRenderDistribution(t *testing.T) {
 	split := &buildorder.VillagerSplit{Wood: 3, Food: 6, Gold: 0, Stone: 0}
-	img := Render(buildorder.Step{VillagerSplit: split}, nil, nil, StatusIdle)
+	img := Render(buildorder.Step{VillagerSplit: split}, nil, StatusIdle)
 
 	cell := resourceCells[0]
 	if got := img.RGBAAt(cell.center-10, 16); got != cell.icon {
@@ -58,7 +58,7 @@ func hasGreenText(img *image.RGBA, x0, x1, y0, y1 int) bool {
 
 func TestRenderShowsMissingVillagers(t *testing.T) {
 	step := buildorder.Step{VillagerSplit: &buildorder.VillagerSplit{Wood: 5}}
-	img := Render(step, nil, &gamestate.Villagers{Wood: 2}, StatusIdle)
+	img := Render(step, &gamestate.Villagers{Wood: 2}, StatusIdle)
 
 	cell := resourceCells[0]
 	if !hasGreenText(img, cell.center+18, cell.center+150, 16, 44) {
@@ -68,7 +68,7 @@ func TestRenderShowsMissingVillagers(t *testing.T) {
 
 func TestRenderHidesMissingVillagersWhenFilled(t *testing.T) {
 	step := buildorder.Step{VillagerSplit: &buildorder.VillagerSplit{Wood: 5}}
-	img := Render(step, nil, &gamestate.Villagers{Wood: 5}, StatusIdle)
+	img := Render(step, &gamestate.Villagers{Wood: 5}, StatusIdle)
 
 	cell := resourceCells[0]
 	if hasGreenText(img, cell.center+18, cell.center+150, 16, 44) {
@@ -78,7 +78,7 @@ func TestRenderHidesMissingVillagersWhenFilled(t *testing.T) {
 
 func TestRenderShowsStepText(t *testing.T) {
 	step := buildorder.Step{Text: "Send 2 vills to build a mill"}
-	img := Render(step, nil, nil, StatusIdle)
+	img := Render(step, nil, StatusIdle)
 
 	drawn := 0
 	for y := actionY; y < actionY+actionHeight; y++ {
@@ -120,7 +120,7 @@ func TestRenderComplete(t *testing.T) {
 	step := buildorder.Step{
 		VillagerSplit: &buildorder.VillagerSplit{Wood: 8, Food: 12, Gold: 4},
 	}
-	img := Render(step, nil, nil, StatusComplete)
+	img := Render(step, nil, StatusComplete)
 
 	if got := img.RGBAAt(0, 0); got != completeGreen {
 		t.Fatalf("border pixel = %v, want %v", got, completeGreen)
@@ -131,7 +131,7 @@ func TestRenderComplete(t *testing.T) {
 }
 
 func TestRenderCompleteWithoutDistribution(t *testing.T) {
-	img := Render(buildorder.Step{}, nil, nil, StatusComplete)
+	img := Render(buildorder.Step{}, nil, StatusComplete)
 
 	if got := img.RGBAAt(actionX, actionY); got != completeGreen {
 		t.Fatalf("action border pixel = %v, want %v", got, completeGreen)
@@ -142,7 +142,7 @@ func TestRenderCompleteWithoutDistribution(t *testing.T) {
 }
 
 func TestRenderGapIsTransparent(t *testing.T) {
-	img := Render(buildorder.Step{VillagerSplit: &buildorder.VillagerSplit{Wood: 3}}, nil, nil, StatusIdle)
+	img := Render(buildorder.Step{VillagerSplit: &buildorder.VillagerSplit{Wood: 3}}, nil, StatusIdle)
 
 	if got := img.RGBAAt(distributionWidth+10, actionY+10); got.A != 0 {
 		t.Fatalf("gap pixel = %v, want transparent", got)
@@ -150,7 +150,7 @@ func TestRenderGapIsTransparent(t *testing.T) {
 }
 
 func TestRenderHidesDistributionWithoutSplit(t *testing.T) {
-	img := Render(buildorder.Step{}, nil, nil, StatusIdle)
+	img := Render(buildorder.Step{}, nil, StatusIdle)
 
 	if got := img.RGBAAt(0, 0); got.A != 0 {
 		t.Fatalf("distribution pixel = %v, want transparent", got)
@@ -158,7 +158,7 @@ func TestRenderHidesDistributionWithoutSplit(t *testing.T) {
 }
 
 func TestRenderDrawsStepIcon(t *testing.T) {
-	img := Render(buildorder.Step{Icon: "Boar"}, nil, nil, StatusIdle)
+	img := Render(buildorder.Step{Icon: "Boar"}, nil, StatusIdle)
 
 	drawn := 0
 	for y := actionY; y < actionY+actionHeight; y++ {
@@ -200,7 +200,7 @@ func TestStepIconsCoverBuildOrders(t *testing.T) {
 }
 
 func TestPNG(t *testing.T) {
-	data, err := PNG(buildorder.Step{VillagerSplit: &buildorder.VillagerSplit{Wood: 1}}, nil, nil, StatusIdle)
+	data, err := PNG(buildorder.Step{VillagerSplit: &buildorder.VillagerSplit{Wood: 1}}, nil, StatusIdle)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -225,7 +225,7 @@ func TestRenderDrawsSignalIcons(t *testing.T) {
 			{Kind: signal.Building, ID: 71, Name: "Town Center", Count: 1},
 		},
 	}
-	img := Render(step, nil, nil, StatusIdle)
+	img := Render(step, nil, StatusIdle)
 
 	for i := range 2 {
 		x := textStart + i*(signalIconSize+signalIconGap)
@@ -240,7 +240,7 @@ func TestRenderSkipsSignalIconMatchingStepIcon(t *testing.T) {
 		Icon:    "Castle Age",
 		Signals: []signal.Signal{{Kind: signal.Technology, ID: 102, Name: "Castle Age", Count: 1}},
 	}
-	img := Render(step, nil, nil, StatusIdle)
+	img := Render(step, nil, StatusIdle)
 
 	x := textStart + signalIconSize + signalIconGap
 	if hasIconPixels(img, x, x+signalIconSize) {

@@ -58,7 +58,7 @@ func Run(ctx context.Context, order *buildorder.BuildOrder, source Source, sound
 	}, overlay.MainScreenHeight())
 
 	tracker := progression.New(order.Steps)
-	initial, err := hint.PNG(tracker.Current(), nil, nil, hint.StatusIdle)
+	initial, err := hint.PNG(tracker.Current(), nil, hint.StatusIdle)
 	if err != nil {
 		return err
 	}
@@ -152,13 +152,7 @@ func guide(ctx context.Context, tracker *progression.Tracker, source Source, wri
 		lastStatus = status
 		lastVillagers = villagers
 
-		previous, ok := tracker.Previous()
-		var previousStep *buildorder.Step
-		if ok {
-			previousStep = &previous
-		}
-
-		image, err := hint.PNG(current, previousStep, &villagers, status)
+		image, err := hint.PNG(current, &villagers, status)
 		if err != nil {
 			return err
 		}
