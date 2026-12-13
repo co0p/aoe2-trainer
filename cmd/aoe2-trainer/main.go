@@ -13,6 +13,7 @@ import (
 	"time"
 
 	"github.com/co0p/aoe2-trainer/internal/adapters/gamepath"
+	"github.com/co0p/aoe2-trainer/internal/adapters/sound"
 	"github.com/co0p/aoe2-trainer/internal/adapters/jsonfile"
 	"github.com/co0p/aoe2-trainer/internal/adapters/telemetry"
 	"github.com/co0p/aoe2-trainer/internal/adapters/xsdata"
@@ -183,7 +184,14 @@ func trainCmd(path string) {
 		},
 		Label: "telemetry data",
 	}
-	if err := session.Run(ctx, order, source, os.Stdout, os.Stderr, time.Second); err != nil {
+	sounds, err := sound.NewPlayer(resources.Files)
+	if err != nil {
+		fmt.Fprintln(os.Stderr, errTrain, err)
+		os.Exit(1)
+	}
+	defer sounds.Close()
+
+	if err := session.Run(ctx, order, source, sounds, os.Stdout, os.Stderr, time.Second); err != nil {
 		fmt.Fprintln(os.Stderr, errTrain, err)
 		os.Exit(1)
 	}

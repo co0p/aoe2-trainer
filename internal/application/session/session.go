@@ -9,6 +9,7 @@ import (
 
 	"github.com/co0p/aoe2-trainer/internal/adapters/hint"
 	"github.com/co0p/aoe2-trainer/internal/adapters/overlay"
+	"github.com/co0p/aoe2-trainer/internal/adapters/sound"
 	"github.com/co0p/aoe2-trainer/internal/adapters/window"
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
 	"github.com/co0p/aoe2-trainer/internal/domain/gamestate"
@@ -33,12 +34,17 @@ type HintWriter interface {
 	SetImage([]byte) error
 }
 
+// Sounder plays the cue for step progress.
+type Sounder interface {
+	Play(sound.Name) error
+}
+
 // completeExitDelay is how long the trainer stays open after the build order
 // is complete before it closes.
 const completeExitDelay = 30 * time.Second
 
 // Run opens the hint overlay and keeps it in sync with the game state.
-func Run(ctx context.Context, order *buildorder.BuildOrder, source Source, out, errOut io.Writer, interval time.Duration) error {
+func Run(ctx context.Context, order *buildorder.BuildOrder, source Source, sounds Sounder, out, errOut io.Writer, interval time.Duration) error {
 	fmt.Fprintln(out, "detecting the game window")
 	geom, err := window.GetGameWindowGeometry()
 	if err != nil {
@@ -72,7 +78,7 @@ func Run(ctx context.Context, order *buildorder.BuildOrder, source Source, out, 
 	defer cancel()
 
 	go func() {
-		if err := guide(guideCtx, tracker, source, hintWindow, out, errOut, interval, completeExitDelay); err != nil {
+		if err := guide(guideCtx, tracker, source, hintWindow, sounds, out, errOut, interval, completeExitDelay); err != nil {
 			fmt.Fprintln(errOut, "aoe2-trainer:", err)
 		}
 		cancel()
@@ -81,7 +87,7 @@ func Run(ctx context.Context, order *buildorder.BuildOrder, source Source, out, 
 	return hintWindow.Run(guideCtx)
 }
 
-func guide(ctx context.Context, tracker *progression.Tracker, source Source, writer HintWriter, out, errOut io.Writer, interval, exitAfter time.Duration) error {
+func guide(ctx context.Context, tracker *progression.Tracker, source Source, writer HintWriter, sounds Sounder, out, errOut io.Writer, interval, exitAfter time.Duration) error {
 	ticker := time.NewTicker(interval)
 	defer ticker.Stop()
 
@@ -114,12 +120,20 @@ func guide(ctx context.Context, tracker *progression.Tracker, source Source, wri
 			fmt.Fprintf(out, "step %d: %s\n", current.Number, current.Text)
 		}
 
+		finished := false
 		if !complete {
 			complete = tracker.Complete(state)
 			if complete {
+				finished = true
 				completedAt = time.Now()
 				fmt.Fprintln(out, "build order complete")
 			}
+		}
+		switch {
+		case finished:
+			play(sounds, sound.BuildOrder, errOut)
+		case advanced:
+			play(sounds, sound.Step, errOut)
 		}
 
 		status := hint.StatusIdle
@@ -151,6 +165,12 @@ func guide(ctx context.Context, tracker *progression.Tracker, source Source, wri
 		if err := writer.SetImage(image); err != nil {
 			return err
 		}
+	}
+}
+
+func play(sounds Sounder, name sound.Name, errOut io.Writer) {
+	if err := sounds.Play(name); err != nil {
+		fmt.Fprintln(errOut, "aoe2-trainer:", err)
 	}
 }
 

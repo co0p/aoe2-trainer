@@ -12,6 +12,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/co0p/aoe2-trainer/internal/adapters/sound"
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
 	"github.com/co0p/aoe2-trainer/internal/domain/gamestate"
 	"github.com/co0p/aoe2-trainer/internal/domain/progression"
@@ -51,7 +52,7 @@ func TestGuideAdvancesHintOnGameState(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond, time.Hour)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, silentSounder{}, io.Discard, io.Discard, time.Millisecond, time.Hour)
 	}()
 
 	for i := 0; i < 2; i++ {
@@ -96,7 +97,7 @@ func TestGuideAlertsOnSplitMismatch(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond, time.Hour)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, silentSounder{}, io.Discard, io.Discard, time.Millisecond, time.Hour)
 	}()
 
 	for i := 0; i < 2; i++ {
@@ -142,7 +143,7 @@ func TestGuideCompletesBuildOrder(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond, time.Hour)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, silentSounder{}, io.Discard, io.Discard, time.Millisecond, time.Hour)
 	}()
 
 	want := color.RGBA{64, 190, 110, 255}
@@ -189,7 +190,7 @@ func TestGuideReturnsAfterCompletionDelay(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, recordingHintWriter{images: make(chan []byte, 100)}, io.Discard, io.Discard, time.Millisecond, 50*time.Millisecond)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, recordingHintWriter{images: make(chan []byte, 100)}, silentSounder{}, io.Discard, io.Discard, time.Millisecond, 50*time.Millisecond)
 	}()
 
 	select {
@@ -220,7 +221,7 @@ func TestGuideReportsCurrentStep(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, &out, io.Discard, time.Millisecond, time.Hour)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, silentSounder{}, &out, io.Discard, time.Millisecond, time.Hour)
 	}()
 
 	select {
@@ -252,7 +253,7 @@ func TestGuideLogsReadErrorOnce(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, &errOut, time.Millisecond, time.Hour)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, silentSounder{}, io.Discard, &errOut, time.Millisecond, time.Hour)
 	}()
 
 	time.Sleep(20 * time.Millisecond)
@@ -276,4 +277,53 @@ type recordingHintWriter struct {
 func (w recordingHintWriter) SetImage(image []byte) error {
 	w.images <- image
 	return nil
+}
+
+type recordingSounder struct {
+	played chan sound.Name
+}
+
+func (r recordingSounder) Play(name sound.Name) error {
+	r.played <- name
+	return nil
+}
+
+type silentSounder struct{}
+
+func (silentSounder) Play(sound.Name) error { return nil }
+
+func TestGuidePlaysStepThenBuildOrderSounds(t *testing.T) {
+	six, ten := 6, 10
+	steps := []buildorder.Step{
+		{Number: 1, Villagers: &six},
+		{Number: 2, Villagers: &ten},
+	}
+	tracker := progression.New(steps)
+
+	calls := 0
+	readState := func() (gamestate.State, error) {
+		calls++
+		if calls == 1 {
+			return gamestate.State{Villagers: gamestate.Villagers{Total: 6}}, nil
+		}
+		return gamestate.State{Villagers: gamestate.Villagers{Total: 10}}, nil
+	}
+
+	played := make(chan sound.Name, 10)
+	ctx, cancel := context.WithCancel(context.Background())
+	defer cancel()
+	go func() {
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, recordingHintWriter{images: make(chan []byte, 100)}, recordingSounder{played: played}, io.Discard, io.Discard, time.Millisecond, time.Hour)
+	}()
+
+	for _, want := range []sound.Name{sound.Step, sound.BuildOrder} {
+		select {
+		case got := <-played:
+			if got != want {
+				t.Fatalf("played %q, want %q", got, want)
+			}
+		case <-time.After(time.Second):
+			t.Fatalf("timed out waiting for %q", want)
+		}
+	}
 }
