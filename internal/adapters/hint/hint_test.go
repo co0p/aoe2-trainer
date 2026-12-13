@@ -2,17 +2,19 @@ package hint
 
 import (
 	"bytes"
+	"image"
 	"image/png"
 	"strings"
 	"testing"
 
 	"github.com/co0p/aoe2-trainer/internal/adapters/jsonfile"
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
+	"github.com/co0p/aoe2-trainer/internal/domain/gamestate"
 	"github.com/co0p/aoe2-trainer/resources"
 )
 
 func TestRenderSize(t *testing.T) {
-	img := Render(buildorder.Step{}, nil, StatusIdle)
+	img := Render(buildorder.Step{}, nil, nil, StatusIdle)
 	if got := img.Bounds().Dx(); got != Width {
 		t.Fatalf("width = %d, want %d", got, Width)
 	}
@@ -23,7 +25,7 @@ func TestRenderSize(t *testing.T) {
 
 func TestRenderDistribution(t *testing.T) {
 	split := &buildorder.VillagerSplit{Wood: 3, Food: 6, Gold: 0, Stone: 0}
-	img := Render(buildorder.Step{VillagerSplit: split}, nil, StatusIdle)
+	img := Render(buildorder.Step{VillagerSplit: split}, nil, nil, StatusIdle)
 
 	cell := resourceCells[0]
 	if got := img.RGBAAt(cell.center-10, 16); got != cell.icon {
@@ -31,9 +33,51 @@ func TestRenderDistribution(t *testing.T) {
 	}
 }
 
+func TestMissingVillagers(t *testing.T) {
+	split := buildorder.VillagerSplit{Wood: 5, Food: 6, Gold: 2, Stone: 0}
+	live := gamestate.Villagers{Wood: 2, Food: 7, Gold: 2, Stone: 1}
+
+	got := missingVillagers(split, live)
+	want := [4]int{3, 0, 0, 0}
+	if got != want {
+		t.Fatalf("missing = %v, want %v", got, want)
+	}
+}
+
+func hasGreenText(img *image.RGBA, x0, x1, y0, y1 int) bool {
+	for y := y0; y < y1; y++ {
+		for x := x0; x < x1; x++ {
+			if c := img.RGBAAt(x, y); c.G > 180 && c.R < 150 && c.B < 170 {
+				return true
+			}
+		}
+	}
+	return false
+}
+
+func TestRenderShowsMissingVillagers(t *testing.T) {
+	step := buildorder.Step{VillagerSplit: &buildorder.VillagerSplit{Wood: 5}}
+	img := Render(step, nil, &gamestate.Villagers{Wood: 2}, StatusIdle)
+
+	cell := resourceCells[0]
+	if !hasGreenText(img, cell.center+18, cell.center+150, 16, 44) {
+		t.Fatal("missing wood villagers not drawn in green, want +3 beside the count")
+	}
+}
+
+func TestRenderHidesMissingVillagersWhenFilled(t *testing.T) {
+	step := buildorder.Step{VillagerSplit: &buildorder.VillagerSplit{Wood: 5}}
+	img := Render(step, nil, &gamestate.Villagers{Wood: 5}, StatusIdle)
+
+	cell := resourceCells[0]
+	if hasGreenText(img, cell.center+18, cell.center+150, 16, 44) {
+		t.Fatal("green marker drawn although wood is filled, want none")
+	}
+}
+
 func TestRenderShowsStepText(t *testing.T) {
 	step := buildorder.Step{Text: "Send 2 vills to build a mill"}
-	img := Render(step, nil, StatusIdle)
+	img := Render(step, nil, nil, StatusIdle)
 
 	drawn := 0
 	for y := actionY; y < actionY+actionHeight; y++ {
@@ -75,7 +119,7 @@ func TestRenderComplete(t *testing.T) {
 	step := buildorder.Step{
 		VillagerSplit: &buildorder.VillagerSplit{Wood: 8, Food: 12, Gold: 4},
 	}
-	img := Render(step, nil, StatusComplete)
+	img := Render(step, nil, nil, StatusComplete)
 
 	if got := img.RGBAAt(0, 0); got != completeGreen {
 		t.Fatalf("border pixel = %v, want %v", got, completeGreen)
@@ -86,7 +130,7 @@ func TestRenderComplete(t *testing.T) {
 }
 
 func TestRenderCompleteWithoutDistribution(t *testing.T) {
-	img := Render(buildorder.Step{}, nil, StatusComplete)
+	img := Render(buildorder.Step{}, nil, nil, StatusComplete)
 
 	if got := img.RGBAAt(actionX, actionY); got != completeGreen {
 		t.Fatalf("action border pixel = %v, want %v", got, completeGreen)
@@ -97,7 +141,7 @@ func TestRenderCompleteWithoutDistribution(t *testing.T) {
 }
 
 func TestRenderGapIsTransparent(t *testing.T) {
-	img := Render(buildorder.Step{VillagerSplit: &buildorder.VillagerSplit{Wood: 3}}, nil, StatusIdle)
+	img := Render(buildorder.Step{VillagerSplit: &buildorder.VillagerSplit{Wood: 3}}, nil, nil, StatusIdle)
 
 	if got := img.RGBAAt(distributionWidth+10, actionY+10); got.A != 0 {
 		t.Fatalf("gap pixel = %v, want transparent", got)
@@ -105,7 +149,7 @@ func TestRenderGapIsTransparent(t *testing.T) {
 }
 
 func TestRenderHidesDistributionWithoutSplit(t *testing.T) {
-	img := Render(buildorder.Step{}, nil, StatusIdle)
+	img := Render(buildorder.Step{}, nil, nil, StatusIdle)
 
 	if got := img.RGBAAt(0, 0); got.A != 0 {
 		t.Fatalf("distribution pixel = %v, want transparent", got)
@@ -113,7 +157,7 @@ func TestRenderHidesDistributionWithoutSplit(t *testing.T) {
 }
 
 func TestRenderDrawsStepIcon(t *testing.T) {
-	img := Render(buildorder.Step{Icon: "Boar"}, nil, StatusIdle)
+	img := Render(buildorder.Step{Icon: "Boar"}, nil, nil, StatusIdle)
 
 	drawn := 0
 	for y := actionY; y < actionY+actionHeight; y++ {
@@ -155,7 +199,7 @@ func TestStepIconsCoverBuildOrders(t *testing.T) {
 }
 
 func TestPNG(t *testing.T) {
-	data, err := PNG(buildorder.Step{VillagerSplit: &buildorder.VillagerSplit{Wood: 1}}, nil, StatusIdle)
+	data, err := PNG(buildorder.Step{VillagerSplit: &buildorder.VillagerSplit{Wood: 1}}, nil, nil, StatusIdle)
 	if err != nil {
 		t.Fatal(err)
 	}

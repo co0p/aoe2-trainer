@@ -33,6 +33,10 @@ type HintWriter interface {
 	SetImage([]byte) error
 }
 
+// completeExitDelay is how long the trainer stays open after the build order
+// is complete before it closes.
+const completeExitDelay = 30 * time.Second
+
 // Run opens the hint overlay and keeps it in sync with the game state.
 func Run(ctx context.Context, order *buildorder.BuildOrder, source Source, out, errOut io.Writer, interval time.Duration) error {
 	fmt.Fprintln(out, "detecting the game window")
@@ -48,7 +52,7 @@ func Run(ctx context.Context, order *buildorder.BuildOrder, source Source, out, 
 	}, overlay.MainScreenHeight())
 
 	tracker := progression.New(order.Steps)
-	initial, err := hint.PNG(tracker.Current(), nil, hint.StatusIdle)
+	initial, err := hint.PNG(tracker.Current(), nil, nil, hint.StatusIdle)
 	if err != nil {
 		return err
 	}
@@ -68,27 +72,33 @@ func Run(ctx context.Context, order *buildorder.BuildOrder, source Source, out, 
 	defer cancel()
 
 	go func() {
-		if err := guide(guideCtx, tracker, source, hintWindow, out, errOut, interval); err != nil {
+		if err := guide(guideCtx, tracker, source, hintWindow, out, errOut, interval, completeExitDelay); err != nil {
 			fmt.Fprintln(errOut, "aoe2-trainer:", err)
-			cancel()
 		}
+		cancel()
 	}()
 
 	return hintWindow.Run(guideCtx)
 }
 
-func guide(ctx context.Context, tracker *progression.Tracker, source Source, writer HintWriter, out, errOut io.Writer, interval time.Duration) error {
+func guide(ctx context.Context, tracker *progression.Tracker, source Source, writer HintWriter, out, errOut io.Writer, interval, exitAfter time.Duration) error {
 	ticker := time.NewTicker(interval)
 	defer ticker.Stop()
 
 	errors := errorLogger{out: errOut}
 	lastStatus := hint.StatusIdle
+	var lastVillagers gamestate.Villagers
 	complete := false
+	var completedAt time.Time
 	for {
 		select {
 		case <-ctx.Done():
 			return nil
 		case <-ticker.C:
+		}
+
+		if complete && time.Since(completedAt) >= exitAfter {
+			return nil
 		}
 
 		state, err := source.Read()
@@ -107,6 +117,7 @@ func guide(ctx context.Context, tracker *progression.Tracker, source Source, wri
 		if !complete {
 			complete = tracker.Complete(state.Villagers)
 			if complete {
+				completedAt = time.Now()
 				fmt.Fprintln(out, "build order complete")
 			}
 		}
@@ -119,10 +130,13 @@ func guide(ctx context.Context, tracker *progression.Tracker, source Source, wri
 			status = hint.StatusAction
 		}
 
-		if !advanced && status == lastStatus {
+		villagers := state.Villagers
+		changed := villagers != lastVillagers
+		if !advanced && status == lastStatus && !changed {
 			continue
 		}
 		lastStatus = status
+		lastVillagers = villagers
 
 		previous, ok := tracker.Previous()
 		var previousStep *buildorder.Step
@@ -130,7 +144,7 @@ func guide(ctx context.Context, tracker *progression.Tracker, source Source, wri
 			previousStep = &previous
 		}
 
-		image, err := hint.PNG(current, previousStep, status)
+		image, err := hint.PNG(current, previousStep, &villagers, status)
 		if err != nil {
 			return err
 		}

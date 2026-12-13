@@ -12,6 +12,7 @@ import (
 	"strings"
 
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
+	"github.com/co0p/aoe2-trainer/internal/domain/gamestate"
 	xdraw "golang.org/x/image/draw"
 	"golang.org/x/image/font"
 	"golang.org/x/image/font/gofont/gobold"
@@ -175,9 +176,9 @@ func init() {
 }
 
 // Render draws the hint overlay for step. previous is used to show how the
-// distribution changed and may be nil. status selects the action or completion
-// styling.
-func Render(step buildorder.Step, previous *buildorder.Step, status Status) *image.RGBA {
+// distribution changed and may be nil. live is the current villager split and
+// may be nil. status selects the action or completion styling.
+func Render(step buildorder.Step, previous *buildorder.Step, live *gamestate.Villagers, status Status) *image.RGBA {
 	dst := image.NewRGBA(image.Rect(0, 0, Width, Height))
 
 	borderColor := border
@@ -187,7 +188,7 @@ func Render(step buildorder.Step, previous *buildorder.Step, status Status) *ima
 
 	if step.VillagerSplit != nil {
 		drawPanel(dst, 0, 0, distributionWidth, distributionHeight, borderColor)
-		drawDistribution(dst, *step.VillagerSplit, previous)
+		drawDistribution(dst, *step.VillagerSplit, previous, live)
 	}
 
 	icon, hasIcon := stepIconImage(step.Icon)
@@ -212,9 +213,9 @@ func Render(step buildorder.Step, previous *buildorder.Step, status Status) *ima
 }
 
 // PNG renders step and encodes it as a PNG.
-func PNG(step buildorder.Step, previous *buildorder.Step, status Status) ([]byte, error) {
+func PNG(step buildorder.Step, previous *buildorder.Step, live *gamestate.Villagers, status Status) ([]byte, error) {
 	var buf bytes.Buffer
-	if err := png.Encode(&buf, Render(step, previous, status)); err != nil {
+	if err := png.Encode(&buf, Render(step, previous, live, status)); err != nil {
 		return nil, fmt.Errorf("encode hint: %w", err)
 	}
 	return buf.Bytes(), nil
@@ -339,8 +340,27 @@ func strokeRect(dst *image.RGBA, r image.Rectangle, c color.Color, width int) {
 	fillRect(dst, image.Rect(r.Max.X-width, r.Min.Y+width, r.Max.X, r.Max.Y-width), c)
 }
 
-func drawDistribution(dst *image.RGBA, split buildorder.VillagerSplit, previous *buildorder.Step) {
+// missingVillagers returns how many more villagers each resource needs to reach
+// the split, in wood, food, gold, stone order. Surplus villagers count as zero.
+func missingVillagers(split buildorder.VillagerSplit, live gamestate.Villagers) [4]int {
+	wanted := [4]int{split.Wood, split.Food, split.Gold, split.Stone}
+	have := [4]int{live.Wood, live.Food, live.Gold, live.Stone}
+	var missing [4]int
+	for i := range wanted {
+		if delta := wanted[i] - have[i]; delta > 0 {
+			missing[i] = delta
+		}
+	}
+	return missing
+}
+
+func drawDistribution(dst *image.RGBA, split buildorder.VillagerSplit, previous *buildorder.Step, live *gamestate.Villagers) {
 	counts := [4]int{split.Wood, split.Food, split.Gold, split.Stone}
+
+	var missing [4]int
+	if live != nil {
+		missing = missingVillagers(split, *live)
+	}
 
 	var previousCounts [4]int
 	hasPrevious := previous != nil && previous.VillagerSplit != nil
@@ -363,6 +383,13 @@ func drawDistribution(dst *image.RGBA, split buildorder.VillagerSplit, previous 
 		countText := fmt.Sprintf("%d", counts[i])
 		countX := cell.center + 18
 		drawText(dst, countX, 40, faceLarge, textColor, countText)
+		endX := countX + textWidth(faceLarge, countText) + 4
+
+		if missing[i] > 0 {
+			missingText := fmt.Sprintf("+%d", missing[i])
+			drawText(dst, endX, 40, faceSmall, positive, missingText)
+			endX += textWidth(faceSmall, missingText) + 4
+		}
 
 		if !hasPrevious {
 			continue
@@ -375,7 +402,7 @@ func drawDistribution(dst *image.RGBA, split buildorder.VillagerSplit, previous 
 		if delta < 0 {
 			deltaColor = negative
 		}
-		drawText(dst, countX+textWidth(faceLarge, countText)+4, 40, faceSmall, deltaColor, fmt.Sprintf("%+d", delta))
+		drawText(dst, endX, 40, faceSmall, deltaColor, fmt.Sprintf("%+d", delta))
 	}
 }
 

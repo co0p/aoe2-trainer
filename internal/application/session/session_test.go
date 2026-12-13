@@ -51,7 +51,7 @@ func TestGuideAdvancesHintOnGameState(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond, time.Hour)
 	}()
 
 	for i := 0; i < 2; i++ {
@@ -96,7 +96,7 @@ func TestGuideAlertsOnSplitMismatch(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond, time.Hour)
 	}()
 
 	for i := 0; i < 2; i++ {
@@ -142,17 +142,26 @@ func TestGuideCompletesBuildOrder(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, io.Discard, time.Millisecond, time.Hour)
 	}()
 
-	var last []byte
-	for i := 0; i < 2; i++ {
+	want := color.RGBA{64, 190, 110, 255}
+	var got color.RGBA
+	timeout := time.After(time.Second)
+	for got != want {
 		select {
-		case last = <-images:
-		case <-time.After(time.Second):
+		case last := <-images:
+			img, err := png.Decode(bytes.NewReader(last))
+			if err != nil {
+				cancel()
+				<-done
+				t.Fatal(err)
+			}
+			got = color.RGBAModel.Convert(img.At(img.Bounds().Dx()-1, 24)).(color.RGBA)
+		case <-timeout:
 			cancel()
 			<-done
-			t.Fatal("timed out waiting for hint update")
+			t.Fatalf("timed out waiting for completion; last border = %v, want %v", got, want)
 		}
 	}
 
@@ -162,15 +171,31 @@ func TestGuideCompletesBuildOrder(t *testing.T) {
 	if !tracker.AtLast() {
 		t.Fatal("tracker is not on the final step")
 	}
+}
 
-	img, err := png.Decode(bytes.NewReader(last))
-	if err != nil {
-		t.Fatal(err)
+func TestGuideReturnsAfterCompletionDelay(t *testing.T) {
+	ten := 10
+	steps := []buildorder.Step{
+		{Number: 1, Villagers: &ten},
 	}
-	got := color.RGBAModel.Convert(img.At(img.Bounds().Dx()-1, 24)).(color.RGBA)
-	want := color.RGBA{64, 190, 110, 255}
-	if got != want {
-		t.Fatalf("border = %v, want completion green %v", got, want)
+	tracker := progression.New(steps)
+
+	readState := func() (gamestate.State, error) {
+		return gamestate.State{Villagers: gamestate.Villagers{Total: 10}}, nil
+	}
+
+	ctx, cancel := context.WithCancel(context.Background())
+	defer cancel()
+	done := make(chan struct{})
+	go func() {
+		defer close(done)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, recordingHintWriter{images: make(chan []byte, 100)}, io.Discard, io.Discard, time.Millisecond, 50*time.Millisecond)
+	}()
+
+	select {
+	case <-done:
+	case <-time.After(2 * time.Second):
+		t.Fatal("guide did not return after the completion delay")
 	}
 }
 
@@ -195,7 +220,7 @@ func TestGuideReportsCurrentStep(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, &out, io.Discard, time.Millisecond)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, &out, io.Discard, time.Millisecond, time.Hour)
 	}()
 
 	select {
@@ -227,7 +252,7 @@ func TestGuideLogsReadErrorOnce(t *testing.T) {
 	done := make(chan struct{})
 	go func() {
 		defer close(done)
-		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, &errOut, time.Millisecond)
+		_ = guide(ctx, tracker, Source{Read: readState, Label: "game screen"}, writer, io.Discard, &errOut, time.Millisecond, time.Hour)
 	}()
 
 	time.Sleep(20 * time.Millisecond)
