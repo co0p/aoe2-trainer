@@ -1,13 +1,16 @@
-APPS := aoe2-trainer xs-lint
+APPS := aoe2-trainer xs-lint build-order-extract
 BIN := bin
 
-.PHONY: build clean lint-xs release
+.PHONY: build clean extract-build-orders lint-xs release
 
 build:
 	@mkdir -p $(BIN)
 	@for app in $(APPS); do \
 		go build -o "$(BIN)/$$app" "./cmd/$$app" || exit 1; \
 	done
+
+extract-build-orders: build
+	@./scripts/extract-build-orders.sh
 
 lint-xs: build
 	@echo "Validating XS scripts..."

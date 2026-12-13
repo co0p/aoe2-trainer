@@ -16,6 +16,7 @@ Guidance for AI agents working in this repository.
 
 - Do only what was asked. Do not add unrequested sections, documents, diagrams, tables, examples, files, or refactors.
 - If something seems missing or useful, ask before adding it.
+- Clean up only what your change touched. Don't clean the forest, clean the campground.
 
 ## Testing
 
