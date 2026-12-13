@@ -2,7 +2,7 @@
   "id": "35-turk-fast-imperial",
   "name": "Turk Fast Imperial",
   "sourceUrl": "https://aoebuddy.com/build-orders/35-turk-fast-imperial",
-  "extractedAt": "2026-12-13T11:25:09.068188Z",
+  "extractedAt": "2026-12-13T12:18:35.766198Z",
   "author": "Morley Games",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=7TVgpsKBxWk",
@@ -67,12 +67,6 @@
           "kind": "building",
           "id": 70,
           "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 68,
-          "name": "Mill",
           "count": 1
         }
       ]
@@ -377,15 +371,7 @@
         "food": 11,
         "gold": 13,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 584,
-          "name": "Mining Camp",
-          "count": 2
-        }
-      ]
+      }
     },
     {
       "number": 27,
@@ -393,12 +379,6 @@
       "text": "Use the market to get enough wood to make a barracks and 2 ranges",
       "icon": "Archery Range",
       "signals": [
-        {
-          "kind": "building",
-          "id": 84,
-          "name": "Market",
-          "count": 1
-        },
         {
           "kind": "building",
           "id": 12,

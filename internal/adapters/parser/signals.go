@@ -12,6 +12,8 @@ var (
 	catalog      = signal.Default()
 	trackedMatch = regexp.MustCompile(trackedPattern())
 	secondBefore = regexp.MustCompile(`(?i)\bsecond\s*$`)
+	clauseEnd    = regexp.MustCompile(`(?i)[,;.]|\bthen\b`)
+	buildVerb    = regexp.MustCompile(`(?i)\b(build|research|make|click|add|seed|produce|queue|train)\b`)
 )
 
 // trackedPattern matches each text-matched catalog name as a whole word, with an
@@ -28,7 +30,9 @@ func trackedPattern() string {
 
 // signalsFor returns the signals a step text asks for, in the order they appear
 // in the text, followed by the step icon when it is a catalog name not already
-// listed. A name preceded by "second" needs two.
+// listed. A name counts only when a build verb comes before it in the same
+// clause, so "under the Town Center" is not a requirement. A name preceded by
+// "second" needs two.
 func signalsFor(text, icon string) []signal.Signal {
 	var signals []signal.Signal
 	seen := make(map[string]int)
@@ -55,6 +59,9 @@ func signalsFor(text, icon string) []signal.Signal {
 		if !ok {
 			continue
 		}
+		if !buildVerb.MatchString(clauseBefore(text[:loc[0]])) {
+			continue
+		}
 		count := 1
 		if secondBefore.MatchString(text[:loc[0]]) {
 			count = 2
@@ -67,4 +74,13 @@ func signalsFor(text, icon string) []signal.Signal {
 	}
 
 	return signals
+}
+
+// clauseBefore returns the part of before that follows its last clause end.
+func clauseBefore(before string) string {
+	ends := clauseEnd.FindAllStringIndex(before, -1)
+	if len(ends) == 0 {
+		return before
+	}
+	return before[ends[len(ends)-1][1]:]
 }

@@ -12,7 +12,7 @@ import (
 
 func TestPlayRunsAfplayOnTheSoundFile(t *testing.T) {
 	files := fstest.MapFS{
-		"sounds/step-complete.wav": {Data: []byte("RIFF-step")},
+		"sounds/step-complete.wav":        {Data: []byte("RIFF-step")},
 		"sounds/build-order-complete.wav": {Data: []byte("RIFF-done")},
 	}
 	player, err := NewPlayer(files)

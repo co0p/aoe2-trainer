@@ -2,7 +2,7 @@
   "id": "42-lithuanian-four-lakes-fast-castle",
   "name": "Lithuanian Four Lakes Fast Castle",
   "sourceUrl": "https://aoebuddy.com/build-orders/42-lithuanian-four-lakes-fast-castle",
-  "extractedAt": "2026-12-13T11:25:11.58426Z",
+  "extractedAt": "2026-12-13T12:18:38.926158Z",
   "author": "Survivalist",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=ek7-ojHwBI4",
@@ -112,15 +112,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 6,
@@ -133,15 +125,7 @@
         "food": 10,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 70,
-          "name": "House",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 7,
@@ -160,6 +144,12 @@
           "kind": "building",
           "id": 562,
           "name": "Lumber Camp",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 82,
+          "name": "Castle",
           "count": 1
         }
       ]
@@ -257,15 +247,7 @@
         "food": 9,
         "gold": 3,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "technology",
-          "id": 101,
-          "name": "Feudal Age",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 13,
@@ -362,12 +344,6 @@
       },
       "signals": [
         {
-          "kind": "building",
-          "id": 86,
-          "name": "Stable",
-          "count": 1
-        },
-        {
           "kind": "technology",
           "id": 435,
           "name": "Bloodlines",
@@ -377,18 +353,6 @@
           "kind": "technology",
           "id": 102,
           "name": "Castle Age",
-          "count": 1
-        },
-        {
-          "kind": "unit",
-          "id": 38,
-          "name": "Knight",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 30,
-          "name": "Monastery",
           "count": 1
         }
       ]
@@ -422,18 +386,6 @@
           "kind": "building",
           "id": 562,
           "name": "Lumber Camp",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 45,
-          "name": "Dock",
-          "count": 1
-        },
-        {
-          "kind": "unit",
-          "id": 38,
-          "name": "Knight",
           "count": 1
         }
       ]

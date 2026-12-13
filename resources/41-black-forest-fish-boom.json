@@ -2,7 +2,7 @@
   "id": "41-black-forest-fish-boom",
   "name": "Black Forest Fish Boom",
   "sourceUrl": "https://aoebuddy.com/build-orders/41-black-forest-fish-boom",
-  "extractedAt": "2026-12-13T11:25:11.179612Z",
+  "extractedAt": "2026-12-13T12:18:38.600984Z",
   "author": "Ganji",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=KgQtLQzutwA",
@@ -23,15 +23,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 2,
@@ -44,15 +36,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 562,
-          "name": "Lumber Camp",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 3,
@@ -65,15 +49,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 45,
-          "name": "Dock",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 4,
@@ -113,15 +89,7 @@
         "food": 10,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 7,
@@ -160,15 +128,7 @@
         "food": 15,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 562,
-          "name": "Lumber Camp",
-          "count": 2
-        }
-      ]
+      }
     },
     {
       "number": 10,
@@ -203,12 +163,6 @@
       "text": "During the Feudal transition, finish securing the gap without idling the Dock or delaying the age-up",
       "icon": "Palisade Wall",
       "signals": [
-        {
-          "kind": "building",
-          "id": 45,
-          "name": "Dock",
-          "count": 1
-        },
         {
           "kind": "building",
           "id": 72,
@@ -297,18 +251,6 @@
           "id": 562,
           "name": "Lumber Camp",
           "count": 1
-        },
-        {
-          "kind": "technology",
-          "id": 102,
-          "name": "Castle Age",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 45,
-          "name": "Dock",
-          "count": 1
         }
       ]
     },
@@ -333,12 +275,6 @@
       "icon": "Castle Age",
       "signals": [
         {
-          "kind": "technology",
-          "id": 102,
-          "name": "Castle Age",
-          "count": 1
-        },
-        {
           "kind": "building",
           "id": 71,
           "name": "Town Center",
@@ -348,6 +284,12 @@
           "kind": "technology",
           "id": 203,
           "name": "Bow Saw",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
           "count": 1
         },
         {
@@ -362,15 +304,7 @@
       "number": 18,
       "age": "Castle Age",
       "text": "Rally all three Town Centers to wood at first and maintain uninterrupted Villager production",
-      "icon": "Wood",
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      "icon": "Wood"
     },
     {
       "number": 19,
@@ -390,15 +324,7 @@
       "number": 20,
       "age": "Castle Age",
       "text": "Pair every queued Fishing Ship with 100 wood for its trap; stop ship production before either Town Centers or existing ships become idle",
-      "icon": "Fishing",
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      "icon": "Fishing"
     },
     {
       "number": 21,
@@ -422,30 +348,6 @@
           "kind": "building",
           "id": 71,
           "name": "Town Center",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 86,
-          "name": "Stable",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        },
-        {
-          "kind": "technology",
-          "id": 102,
-          "name": "Castle Age",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 68,
-          "name": "Mill",
           "count": 1
         }
       ]

@@ -2,7 +2,7 @@
   "id": "19-generic-modern-man-at-arms-rush",
   "name": "Man-at-Arms Rush",
   "sourceUrl": "https://aoebuddy.com/build-orders/19-generic-modern-man-at-arms-rush",
-  "extractedAt": "2026-12-13T11:25:03.469725Z",
+  "extractedAt": "2026-12-13T12:18:30.08911Z",
   "author": "Sitaux",
   "guideUrl": "https://www.youtube.com/watch?v=ifOTdD6nscw",
   "summary": "Follow the Man-at-Arms Rush AoE2 build order across 19 executable steps, with population and resource splits.",
@@ -105,15 +105,7 @@
       "number": 6,
       "age": "Dark Age",
       "text": "Lure the second boar in time to keep food under the Town Center",
-      "icon": "Boar",
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      "icon": "Boar"
     },
     {
       "number": 7,
@@ -126,15 +118,7 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 8,
@@ -149,12 +133,6 @@
         "stone": 0
       },
       "signals": [
-        {
-          "kind": "building",
-          "id": 12,
-          "name": "Barracks",
-          "count": 1
-        },
         {
           "kind": "technology",
           "id": 101,
@@ -216,12 +194,6 @@
       },
       "signals": [
         {
-          "kind": "technology",
-          "id": 101,
-          "name": "Feudal Age",
-          "count": 1
-        },
-        {
           "kind": "building",
           "id": 10,
           "name": "Archery Range",
@@ -238,6 +210,12 @@
           "id": 4,
           "name": "Archer",
           "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
         }
       ]
     },
@@ -247,12 +225,6 @@
       "text": "Attack with the Men-at-Arms as one group; preserve them so the first Archers can join the pressure",
       "icon": "Man-at-Arms",
       "signals": [
-        {
-          "kind": "unit",
-          "id": 4,
-          "name": "Archer",
-          "count": 1
-        },
         {
           "kind": "unit",
           "id": 75,
@@ -298,12 +270,6 @@
           "id": 199,
           "name": "Fletching",
           "count": 1
-        },
-        {
-          "kind": "unit",
-          "id": 4,
-          "name": "Archer",
-          "count": 1
         }
       ]
     },
@@ -318,12 +284,6 @@
           "id": 4,
           "name": "Archer",
           "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
         }
       ]
     },
@@ -333,12 +293,6 @@
       "text": "At roughly 400 banked food, stop adding farms and rally to gold for the Castle Age click",
       "icon": "Castle Age",
       "signals": [
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        },
         {
           "kind": "technology",
           "id": 102,
@@ -367,18 +321,6 @@
       "text": "During the Castle transition, refresh farms and Lumber Camps, research Horse Collar and prepare Crossbowman or a Knight switch according to the opponent",
       "icon": "Horse Collar",
       "signals": [
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 562,
-          "name": "Lumber Camp",
-          "count": 1
-        },
         {
           "kind": "technology",
           "id": 14,

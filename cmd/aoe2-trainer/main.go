@@ -13,8 +13,8 @@ import (
 	"time"
 
 	"github.com/co0p/aoe2-trainer/internal/adapters/gamepath"
-	"github.com/co0p/aoe2-trainer/internal/adapters/sound"
 	"github.com/co0p/aoe2-trainer/internal/adapters/jsonfile"
+	"github.com/co0p/aoe2-trainer/internal/adapters/sound"
 	"github.com/co0p/aoe2-trainer/internal/adapters/telemetry"
 	"github.com/co0p/aoe2-trainer/internal/adapters/xsdata"
 	"github.com/co0p/aoe2-trainer/internal/application/install"
@@ -88,23 +88,23 @@ examples:
 	errDump                   = "aoe2-trainer dump:"
 
 	// Status messages
-	msgBuildOrderStarted    = "build order started: %s\n"
-	msgTelemetryVersion     = "telemetry version: %d\n"
-	msgBuildOrderStopped    = "\nbuild order stopped"
-	msgGameInstall          = "game install: %s\n"
-	msgProfile              = "profile:      %s\n"
-	msgInstalledMod         = "installed Trainer Telemetry"
-	msgNextSteps            = "next: in the game, open Mods → My Mods, enable Trainer Telemetry, and restart the game"
-	msgSelected             = "\nSelected: %s\n\n"
+	msgBuildOrderStarted = "build order started: %s\n"
+	msgTelemetryVersion  = "telemetry version: %d\n"
+	msgBuildOrderStopped = "\nbuild order stopped"
+	msgGameInstall       = "game install: %s\n"
+	msgProfile           = "profile:      %s\n"
+	msgInstalledMod      = "installed Trainer Telemetry"
+	msgNextSteps         = "next: in the game, open Mods → My Mods, enable Trainer Telemetry, and restart the game"
+	msgSelected          = "\nSelected: %s\n\n"
 
 	// Dump output format strings
-	dumpSequence      = "sequence: %d\n"
-	dumpGameTime      = "game time: %ds\n"
-	dumpAge           = "age: %s\n"
-	dumpResources     = "resources: wood=%d food=%d gold=%d stone=%d\n"
-	dumpVillagers     = "villagers: wood=%d food=%d gold=%d stone=%d total=%d idle=%d\n"
-	dumpResearched    = "researched: %v\n"
-	dumpBuilding      = "building %d: %d\n"
+	dumpSequence   = "sequence: %d\n"
+	dumpGameTime   = "game time: %ds\n"
+	dumpAge        = "age: %s\n"
+	dumpResources  = "resources: wood=%d food=%d gold=%d stone=%d\n"
+	dumpVillagers  = "villagers: wood=%d food=%d gold=%d stone=%d total=%d idle=%d\n"
+	dumpResearched = "researched: %v\n"
+	dumpBuilding   = "building %d: %d\n"
 )
 
 func main() {

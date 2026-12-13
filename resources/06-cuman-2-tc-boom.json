@@ -2,7 +2,7 @@
   "id": "06-cuman-2-tc-boom",
   "name": "Cuman 22-pop Feudal 2-TC Boom",
   "sourceUrl": "https://aoebuddy.com/build-orders/06-cuman-2-tc-boom",
-  "extractedAt": "2026-12-13T11:24:59.959656Z",
+  "extractedAt": "2026-12-13T12:18:26.782364Z",
   "author": "St4rk",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=2eSZvky3hEw",
@@ -106,15 +106,7 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 6,
@@ -155,12 +147,6 @@
           "count": 1
         },
         {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        },
-        {
           "kind": "technology",
           "id": 22,
           "name": "Loom",
@@ -179,15 +165,7 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 2
-        }
-      ]
+      }
     },
     {
       "number": 9,
@@ -202,12 +180,6 @@
         "stone": 0
       },
       "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 2
-        },
         {
           "kind": "technology",
           "id": 202,
@@ -237,12 +209,6 @@
       "signals": [
         {
           "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        },
-        {
-          "kind": "building",
           "id": 50,
           "name": "Farm",
           "count": 1
@@ -264,14 +230,14 @@
       "signals": [
         {
           "kind": "building",
-          "id": 50,
-          "name": "Farm",
+          "id": 70,
+          "name": "House",
           "count": 1
         },
         {
           "kind": "building",
-          "id": 70,
-          "name": "House",
+          "id": 50,
+          "name": "Farm",
           "count": 1
         }
       ]
@@ -320,12 +286,6 @@
           "kind": "technology",
           "id": 102,
           "name": "Castle Age",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
           "count": 1
         }
       ]

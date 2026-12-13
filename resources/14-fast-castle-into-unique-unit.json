@@ -2,7 +2,7 @@
   "id": "14-fast-castle-into-unique-unit",
   "name": "Fast Castle into Food \u0026 Gold Unique Unit",
   "sourceUrl": "https://aoebuddy.com/build-orders/14-fast-castle-into-unique-unit",
-  "extractedAt": "2026-12-13T11:25:02.145969Z",
+  "extractedAt": "2026-12-13T12:18:28.82976Z",
   "author": "Morley Games",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=XHtzL4r_PGY",
@@ -79,21 +79,7 @@
         "food": 12,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 70,
-          "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 68,
-          "name": "Mill",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 5,
@@ -108,12 +94,6 @@
         "stone": 0
       },
       "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        },
         {
           "kind": "building",
           "id": 50,
@@ -194,12 +174,6 @@
           "kind": "technology",
           "id": 22,
           "name": "Loom",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
           "count": 1
         }
       ]

@@ -2,7 +2,7 @@
   "id": "13-fast-castle-light-cav-relic-control",
   "name": "Arena 27+2 Light Cav \u0026 Relic Boom",
   "sourceUrl": "https://aoebuddy.com/build-orders/13-fast-castle-light-cav-relic-control",
-  "extractedAt": "2026-12-13T11:25:01.766441Z",
+  "extractedAt": "2026-12-13T12:18:28.49001Z",
   "author": "Survivalist",
   "guideUrl": "https://www.youtube.com/watch?v=bJKtl1bg50c",
   "summary": "Follow the Arena 27+2 Light Cav \u0026 Relic Boom AoE2 build order across 14 executable steps, with population and resource splits.",
@@ -36,35 +36,13 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 3,
       "age": "Dark Age",
       "text": "Bring both boars under the Town Center and prioritize efficient hunt; start farms whenever hunters cannot fit cleanly",
-      "icon": "Boar",
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        }
-      ]
+      "icon": "Boar"
     },
     {
       "number": 4,
@@ -77,15 +55,7 @@
         "food": 16,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 5,
@@ -157,12 +127,6 @@
       "signals": [
         {
           "kind": "building",
-          "id": 84,
-          "name": "Market",
-          "count": 1
-        },
-        {
-          "kind": "building",
           "id": 86,
           "name": "Stable",
           "count": 1
@@ -209,12 +173,6 @@
           "count": 1
         },
         {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        },
-        {
           "kind": "unit",
           "id": 448,
           "name": "Scout Cavalry",
@@ -247,15 +205,7 @@
         "food": 16,
         "gold": 2,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 30,
-          "name": "Monastery",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 13,
@@ -267,18 +217,6 @@
           "kind": "building",
           "id": 71,
           "name": "Town Center",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 70,
-          "name": "House",
           "count": 1
         }
       ]
@@ -296,12 +234,6 @@
         "stone": 0
       },
       "signals": [
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        },
         {
           "kind": "technology",
           "id": 102,

@@ -2,7 +2,7 @@
   "id": "03-anti-lame-fast-up-dark-age-advanced",
   "name": "Anti-Lame Fast Up Dark Age (Advanced)",
   "sourceUrl": "https://aoebuddy.com/build-orders/03-anti-lame-fast-up-dark-age-advanced",
-  "extractedAt": "2026-12-13T11:24:58.950246Z",
+  "extractedAt": "2026-12-13T12:18:25.690499Z",
   "author": "Hera",
   "signature": true,
   "summary": "Follow the Anti-Lame Fast Up Dark Age (Advanced) AoE2 build order across 14 executable steps, with population and resource splits.",
@@ -93,12 +93,6 @@
           "id": 70,
           "name": "House",
           "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 68,
-          "name": "Mill",
-          "count": 1
         }
       ]
     },
@@ -167,15 +161,7 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 562,
-          "name": "Lumber Camp",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 12,

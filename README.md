@@ -13,6 +13,8 @@ The trainer uses three components:
 2. **Overlay** — The trainer reads that file and displays a visual guide on top of your game window. The overlay shows:
    - The current build order step
    - Villager distribution (how many on each resource)
+   - A green +x beside a resource that needs more villagers
+   - The icons of the technologies, buildings and units the step needs
    - Your resources and game time
    - What to do next
 
@@ -97,20 +99,25 @@ The trainer never modifies the game — it only reads the telemetry file and dis
    ![Example build step showing distribution and resources](docs/readme-resources.png)
 
    It shows:
-   - **Distribution panel** (left): villager allocation across resources
+   - **Distribution panel** (left): villager allocation across resources, with a green +x for each resource that needs more villagers
    - **Step icon**: visual cue for the current action
+   - **Signal icons**: the technologies, buildings and units the step needs, such as a Knight or a Town Center
    - **Step text**: what to do next
    - **Resources and time**: current game state
+
+   A sound plays when a step is done. A different sound plays when the build order is complete.
 
 6. **Stop the trainer**
    - Press **Ctrl+C** in the terminal
 
-   The overlay disappears and the game continues normally.
+   The overlay disappears and the game continues normally. When the build order is complete, the trainer closes by itself 30 seconds later. The game keeps running.
 
 ## Features
 
 - **39 embedded build orders** from professional players and community strategies
 - **Live villager tracking** via XS telemetry script
+- **Step signals**: steps advance when the game reports the buildings, technologies and units they name
+- **Sound cues** for each finished step and for the completed build order
 - **Multi-platform**: works on macOS, Linux, and Windows
 - **No game modifications**: the trainer reads game state without changing it
 - **Single binary**: no dependencies or external files after installation
@@ -139,7 +146,9 @@ See [platforms.md](https://github.com/co0p/aoe2-trainer/blob/main/docs/platforms
 
 ### Stuck on a step?
 
-Build order steps without villager targets (like "Lure deer with scout") advance automatically after 30 seconds. If a step seems stuck, check the in-game chat for any loom/research messages.
+- A step that names a building, technology or unit (such as "Build a Stable" or "make the first Knights") advances once the game reports it.
+- A step with only a villager target advances when you reach that number of villagers.
+- A step with neither advances after 30 seconds.
 
 ## Status
 
@@ -179,11 +188,12 @@ make build
 ### Commands
 
 ```sh
-make build              # Compile aoe2-trainer and xs-lint to bin/
+make build              # Compile every app to bin/
+make extract-build-orders  # Re-extract all build orders from their source pages
 go test ./...           # Run all unit tests
 go vet ./...            # Check for suspicious constructs
 make lint-xs            # Validate XS telemetry scripts
-make release VERSION=0.1.0  # Create a release tag and push (CI builds binaries)
+make release VERSION=0.2.0  # Create a release tag and push (CI builds binaries)
 ```
 
 ### Project Structure

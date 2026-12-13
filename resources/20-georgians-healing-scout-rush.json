@@ -2,7 +2,7 @@
   "id": "20-georgians-healing-scout-rush",
   "name": "Georgians 17-pop Fast Scout Rush",
   "sourceUrl": "https://aoebuddy.com/build-orders/20-georgians-healing-scout-rush",
-  "extractedAt": "2026-12-13T11:25:03.855363Z",
+  "extractedAt": "2026-12-13T12:18:30.441397Z",
   "author": "Survivalist",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=3l2rqXQdt-4",
@@ -28,12 +28,6 @@
       "signals": [
         {
           "kind": "building",
-          "id": 70,
-          "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
           "id": 68,
           "name": "Mill",
           "count": 1
@@ -44,15 +38,7 @@
       "number": 2,
       "age": "Dark Age",
       "text": "Use the Town Center to kill the first boar quickly. Letting a sheep decay is acceptable because the entire timing is limited by immediate food",
-      "icon": "Boar",
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      "icon": "Boar"
     },
     {
       "number": 3,
@@ -86,15 +72,7 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 5,
@@ -113,18 +91,6 @@
           "kind": "building",
           "id": 12,
           "name": "Barracks",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 86,
-          "name": "Stable",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 70,
-          "name": "House",
           "count": 1
         },
         {
@@ -216,21 +182,15 @@
       "icon": "Horse Collar",
       "signals": [
         {
-          "kind": "unit",
-          "id": 74,
-          "name": "Militia",
+          "kind": "building",
+          "id": 10,
+          "name": "Archery Range",
           "count": 1
         },
         {
           "kind": "unit",
           "id": 4,
           "name": "Archer",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 10,
-          "name": "Archery Range",
           "count": 1
         },
         {

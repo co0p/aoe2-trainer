@@ -2,7 +2,7 @@
   "id": "39-ethiopian-20-pop-archer-rush",
   "name": "Ethiopian 20-Pop Archer Rush",
   "sourceUrl": "https://aoebuddy.com/build-orders/39-ethiopian-20-pop-archer-rush",
-  "extractedAt": "2026-12-13T11:25:10.525885Z",
+  "extractedAt": "2026-12-13T12:18:37.226102Z",
   "author": "Morley Games",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=T1x0oh8NOKM",
@@ -170,12 +170,6 @@
       "signals": [
         {
           "kind": "building",
-          "id": 70,
-          "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
           "id": 12,
           "name": "Barracks",
           "count": 1
@@ -209,21 +203,9 @@
       },
       "signals": [
         {
-          "kind": "technology",
-          "id": 101,
-          "name": "Feudal Age",
-          "count": 1
-        },
-        {
           "kind": "building",
           "id": 68,
           "name": "Mill",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 12,
-          "name": "Barracks",
           "count": 1
         }
       ]
@@ -242,18 +224,6 @@
       },
       "signals": [
         {
-          "kind": "technology",
-          "id": 101,
-          "name": "Feudal Age",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 12,
-          "name": "Barracks",
-          "count": 1
-        },
-        {
           "kind": "building",
           "id": 10,
           "name": "Archery Range",
@@ -263,6 +233,12 @@
           "kind": "technology",
           "id": 202,
           "name": "Double-Bit Axe",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
           "count": 1
         }
       ]
@@ -286,18 +262,6 @@
       "text": "The other range builder makes houses, small walls and a Blacksmith; begin continuous Archer and Villager production as each range completes",
       "icon": "Archer",
       "signals": [
-        {
-          "kind": "building",
-          "id": 70,
-          "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 18,
-          "name": "Blacksmith",
-          "count": 1
-        },
         {
           "kind": "unit",
           "id": 4,
@@ -333,12 +297,6 @@
       "text": "Move out with the first Archer mass even if Fletching is not finished; preserve the Archers and keep both ranges producing behind the attack",
       "icon": "Fletching",
       "signals": [
-        {
-          "kind": "unit",
-          "id": 4,
-          "name": "Archer",
-          "count": 1
-        },
         {
           "kind": "technology",
           "id": 199,
@@ -386,33 +344,15 @@
       "icon": "Castle Age",
       "signals": [
         {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 70,
-          "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "technology",
-          "id": 213,
-          "name": "Wheelbarrow",
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
           "count": 1
         },
         {
           "kind": "technology",
           "id": 102,
           "name": "Castle Age",
-          "count": 1
-        },
-        {
-          "kind": "unit",
-          "id": 4,
-          "name": "Archer",
           "count": 1
         }
       ]
@@ -427,18 +367,6 @@
           "kind": "technology",
           "id": 102,
           "name": "Castle Age",
-          "count": 1
-        },
-        {
-          "kind": "unit",
-          "id": 24,
-          "name": "Crossbowman",
-          "count": 1
-        },
-        {
-          "kind": "technology",
-          "id": 200,
-          "name": "Bodkin Arrow",
           "count": 1
         }
       ]

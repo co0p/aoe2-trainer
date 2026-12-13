@@ -2,7 +2,7 @@
   "id": "02-1-stable-scouts",
   "name": "Scout Rush",
   "sourceUrl": "https://aoebuddy.com/build-orders/02-1-stable-scouts",
-  "extractedAt": "2026-12-13T11:24:58.607407Z",
+  "extractedAt": "2026-12-13T12:18:25.383311Z",
   "author": "Sitaux",
   "guideUrl": "https://www.youtube.com/watch?v=jS5gr92wg7Y",
   "summary": "A starting point for learning pressure on open maps such as Arabia. Advance with 20 villagers and the starting Scout, then use one Stable. Find exposed resources before moving out.",
@@ -29,12 +29,6 @@
           "kind": "building",
           "id": 70,
           "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
           "count": 1
         }
       ]
@@ -84,15 +78,7 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 5,
@@ -134,15 +120,7 @@
       "number": 7,
       "age": "Dark Age",
       "text": "Lure the second boar before the first one runs out so food remains under the Town Center",
-      "icon": "Boar",
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      "icon": "Boar"
     },
     {
       "number": 8,
@@ -239,12 +217,6 @@
       },
       "signals": [
         {
-          "kind": "technology",
-          "id": 101,
-          "name": "Feudal Age",
-          "count": 1
-        },
-        {
           "kind": "building",
           "id": 86,
           "name": "Stable",
@@ -260,6 +232,12 @@
           "kind": "technology",
           "id": 14,
           "name": "Horse Collar",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
           "count": 1
         }
       ]
@@ -310,15 +288,7 @@
       "number": 16,
       "age": "Feudal Age",
       "text": "At roughly 400 banked food, stop adding farms and rally new villagers to gold",
-      "icon": "Gold",
-      "signals": [
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        }
-      ]
+      "icon": "Gold"
     },
     {
       "number": 17,
@@ -354,12 +324,6 @@
       "signals": [
         {
           "kind": "building",
-          "id": 562,
-          "name": "Lumber Camp",
-          "count": 1
-        },
-        {
-          "kind": "building",
           "id": 86,
           "name": "Stable",
           "count": 2
@@ -379,12 +343,6 @@
       "icon": "Castle Age",
       "signals": [
         {
-          "kind": "technology",
-          "id": 102,
-          "name": "Castle Age",
-          "count": 1
-        },
-        {
           "kind": "unit",
           "id": 38,
           "name": "Knight",
@@ -394,6 +352,12 @@
           "kind": "building",
           "id": 71,
           "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
           "count": 1
         }
       ]

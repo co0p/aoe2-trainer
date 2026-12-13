@@ -2,7 +2,7 @@
   "id": "28-man-at-arms-into-skirms",
   "name": "22-pop MAA into Archers / Skirmishers",
   "sourceUrl": "https://aoebuddy.com/build-orders/28-man-at-arms-into-skirms",
-  "extractedAt": "2026-12-13T11:25:06.327406Z",
+  "extractedAt": "2026-12-13T12:18:32.874119Z",
   "author": "St4rk",
   "guideUrl": "https://www.youtube.com/watch?v=ONYiSjug-a4",
   "summary": "Follow the 22-pop MAA into Archers / Skirmishers AoE2 build order across 14 executable steps, with population and resource splits.",
@@ -77,15 +77,7 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 5,
@@ -207,12 +199,6 @@
           "id": 202,
           "name": "Double-Bit Axe",
           "count": 1
-        },
-        {
-          "kind": "unit",
-          "id": 4,
-          "name": "Archer",
-          "count": 1
         }
       ]
     },
@@ -284,20 +270,8 @@
       "signals": [
         {
           "kind": "unit",
-          "id": 4,
-          "name": "Archer",
-          "count": 1
-        },
-        {
-          "kind": "unit",
           "id": 7,
           "name": "Skirmisher",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
           "count": 1
         }
       ]
@@ -315,12 +289,6 @@
         "stone": 0
       },
       "signals": [
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        },
         {
           "kind": "unit",
           "id": 4,
@@ -341,24 +309,6 @@
       "text": "During the Castle transition, move 6–8 farmers to wood for a Crossbow and Town Center continuation; keep the farms if switching to Knights instead",
       "icon": "Crossbowman",
       "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        },
-        {
-          "kind": "unit",
-          "id": 38,
-          "name": "Knight",
-          "count": 1
-        },
         {
           "kind": "unit",
           "id": 24,

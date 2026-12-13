@@ -2,7 +2,7 @@
   "id": "23-khmer-fast-castle-knights-and-scorpions",
   "name": "Khmer Fast Castle: Knights \u0026 Scorpions",
   "sourceUrl": "https://aoebuddy.com/build-orders/23-khmer-fast-castle-knights-and-scorpions",
-  "extractedAt": "2026-12-13T11:25:04.856085Z",
+  "extractedAt": "2026-12-13T12:18:31.488314Z",
   "author": "Sitaux",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=70i4WkkXwyQ",
@@ -113,15 +113,7 @@
         "food": 15,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 7,
@@ -193,12 +185,6 @@
       "signals": [
         {
           "kind": "building",
-          "id": 70,
-          "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
           "id": 72,
           "name": "Palisade Wall",
           "count": 1
@@ -220,14 +206,14 @@
       "signals": [
         {
           "kind": "technology",
-          "id": 101,
-          "name": "Feudal Age",
+          "id": 102,
+          "name": "Castle Age",
           "count": 1
         },
         {
           "kind": "technology",
-          "id": 102,
-          "name": "Castle Age",
+          "id": 101,
+          "name": "Feudal Age",
           "count": 1
         }
       ]
@@ -332,18 +318,6 @@
           "id": 102,
           "name": "Castle Age",
           "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 49,
-          "name": "Siege Workshop",
-          "count": 1
-        },
-        {
-          "kind": "unit",
-          "id": 38,
-          "name": "Knight",
-          "count": 1
         }
       ]
     },
@@ -412,12 +386,6 @@
           "id": 38,
           "name": "Knight",
           "count": 1
-        },
-        {
-          "kind": "unit",
-          "id": 279,
-          "name": "Scorpion",
-          "count": 1
         }
       ]
     },
@@ -427,12 +395,6 @@
       "text": "Attack exposed villagers and idle the enemy economy; do not waste the timing trying to destroy the Town Center",
       "icon": "Knight",
       "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        },
         {
           "kind": "unit",
           "id": 38,
@@ -457,12 +419,6 @@
           "kind": "unit",
           "id": 38,
           "name": "Knight",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 18,
-          "name": "Blacksmith",
           "count": 1
         },
         {

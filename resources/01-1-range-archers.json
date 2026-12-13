@@ -2,7 +2,7 @@
   "id": "01-1-range-archers",
   "name": "1-Range Archers",
   "sourceUrl": "https://aoebuddy.com/build-orders/01-1-range-archers",
-  "extractedAt": "2026-12-13T11:24:58.287833Z",
+  "extractedAt": "2026-12-13T12:18:25.051522Z",
   "author": "Survivalist",
   "guideUrl": "https://www.youtube.com/watch?v=9dYOn2oiTgU",
   "summary": "Follow the 1-Range Archers AoE2 build order across 21 executable steps, with population and resource splits.",
@@ -68,12 +68,6 @@
           "kind": "building",
           "id": 70,
           "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 68,
-          "name": "Mill",
           "count": 1
         }
       ]
@@ -238,12 +232,6 @@
           "id": 202,
           "name": "Double-Bit Axe",
           "count": 1
-        },
-        {
-          "kind": "technology",
-          "id": 14,
-          "name": "Horse Collar",
-          "count": 1
         }
       ]
     },
@@ -341,12 +329,6 @@
       "text": "Start walling with 2-3 vils using a mix of houses and palisades",
       "icon": "Palisade Wall",
       "signals": [
-        {
-          "kind": "building",
-          "id": 70,
-          "name": "House",
-          "count": 1
-        },
         {
           "kind": "building",
           "id": 72,

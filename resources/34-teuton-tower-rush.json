@@ -2,7 +2,7 @@
   "id": "34-teuton-tower-rush",
   "name": "Teuton Tower Rush",
   "sourceUrl": "https://aoebuddy.com/build-orders/34-teuton-tower-rush",
-  "extractedAt": "2026-12-13T11:25:08.700298Z",
+  "extractedAt": "2026-12-13T12:18:35.46002Z",
   "author": "Dragonstar",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=efm0Cp8vRy8",
@@ -80,12 +80,6 @@
           "kind": "building",
           "id": 70,
           "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 68,
-          "name": "Mill",
           "count": 1
         }
       ]

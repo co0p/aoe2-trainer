@@ -2,7 +2,7 @@
   "id": "08-double-stable-scouts",
   "name": "Double Stable Scouts",
   "sourceUrl": "https://aoebuddy.com/build-orders/08-double-stable-scouts",
-  "extractedAt": "2026-12-13T11:25:00.276538Z",
+  "extractedAt": "2026-12-13T12:18:27.151737Z",
   "author": "Dragonstar",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=9mxLeB-nvHg",
@@ -67,12 +67,6 @@
           "kind": "building",
           "id": 70,
           "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 68,
-          "name": "Mill",
           "count": 1
         }
       ]
@@ -312,12 +306,6 @@
       "signals": [
         {
           "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        },
-        {
-          "kind": "building",
           "id": 86,
           "name": "Stable",
           "count": 2
@@ -409,12 +397,6 @@
           "kind": "technology",
           "id": 213,
           "name": "Wheelbarrow",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
           "count": 1
         }
       ]

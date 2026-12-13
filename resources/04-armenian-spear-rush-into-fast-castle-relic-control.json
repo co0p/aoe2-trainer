@@ -2,7 +2,7 @@
   "id": "04-armenian-spear-rush-into-fast-castle-relic-control",
   "name": "Armenian Spear Rush Into Fast Castle Relic Control",
   "sourceUrl": "https://aoebuddy.com/build-orders/04-armenian-spear-rush-into-fast-castle-relic-control",
-  "extractedAt": "2026-12-13T11:24:59.212891Z",
+  "extractedAt": "2026-12-13T12:18:26.101932Z",
   "author": "Hera",
   "signature": true,
   "summary": "Follow the Armenian Spear Rush Into Fast Castle Relic Control AoE2 build order across 27 executable steps, with population and resource splits.",
@@ -198,15 +198,7 @@
       "number": 14,
       "age": "Dark Age",
       "text": "Start making farms as sheep run out",
-      "icon": "Sheep",
-      "signals": [
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        }
-      ]
+      "icon": "Sheep"
     },
     {
       "number": 15,
@@ -265,21 +257,7 @@
       "number": 19,
       "age": "Feudal Age",
       "text": "Feudal buildings with 3 straggler vils (Recommend to do market + blacksmith)",
-      "icon": "Wood",
-      "signals": [
-        {
-          "kind": "building",
-          "id": 84,
-          "name": "Market",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 18,
-          "name": "Blacksmith",
-          "count": 1
-        }
-      ]
+      "icon": "Wood"
     },
     {
       "number": 20,
@@ -301,15 +279,15 @@
       "icon": "Castle Age",
       "signals": [
         {
-          "kind": "technology",
-          "id": 102,
-          "name": "Castle Age",
-          "count": 1
-        },
-        {
           "kind": "building",
           "id": 84,
           "name": "Market",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
           "count": 1
         }
       ]

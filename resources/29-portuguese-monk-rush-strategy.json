@@ -2,7 +2,7 @@
   "id": "29-portuguese-monk-rush-strategy",
   "name": "Portuguese Monk Rush Strategy",
   "sourceUrl": "https://aoebuddy.com/build-orders/29-portuguese-monk-rush-strategy",
-  "extractedAt": "2026-12-13T11:25:06.658554Z",
+  "extractedAt": "2026-12-13T12:18:33.162503Z",
   "author": "Hera",
   "signature": true,
   "summary": "Follow the Portuguese Monk Rush Strategy AoE2 build order across 29 executable steps, with population and resource splits.",
@@ -80,12 +80,6 @@
           "id": 70,
           "name": "House",
           "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 68,
-          "name": "Mill",
-          "count": 1
         }
       ]
     },
@@ -119,15 +113,7 @@
       "number": 8,
       "age": "Dark Age",
       "text": "NOTE: lure deer if there are, or send 3 villagers from hunt to mill the chickens after both boars run out.",
-      "icon": "Deer",
-      "signals": [
-        {
-          "kind": "building",
-          "id": 68,
-          "name": "Mill",
-          "count": 1
-        }
-      ]
+      "icon": "Deer"
     },
     {
       "number": 9,
@@ -186,15 +172,7 @@
       "number": 13,
       "age": "Feudal Age",
       "text": "Take one sheep at a time and keep your villagers efficient while you wait for Feudal age to hit",
-      "icon": "Sheep",
-      "signals": [
-        {
-          "kind": "technology",
-          "id": 101,
-          "name": "Feudal Age",
-          "count": 1
-        }
-      ]
+      "icon": "Sheep"
     },
     {
       "number": 14,

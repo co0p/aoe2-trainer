@@ -2,7 +2,7 @@
   "id": "40-scout-rush-fast-castle",
   "name": "3 Scouts → Fast Castle",
   "sourceUrl": "https://aoebuddy.com/build-orders/40-scout-rush-fast-castle",
-  "extractedAt": "2026-12-13T11:25:10.801412Z",
+  "extractedAt": "2026-12-13T12:18:37.59984Z",
   "author": "Sitaux",
   "guideUrl": "https://www.youtube.com/watch?v=jS5gr92wg7Y",
   "summary": "Follow the 3 Scouts → Fast Castle AoE2 build order across 22 executable steps, with population and resource splits.",
@@ -29,12 +29,6 @@
           "kind": "building",
           "id": 70,
           "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
           "count": 1
         }
       ]
@@ -84,15 +78,7 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 5,
@@ -134,15 +120,7 @@
       "number": 7,
       "age": "Dark Age",
       "text": "Lure the second boar before the first one runs out so food remains under the Town Center",
-      "icon": "Boar",
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      "icon": "Boar"
     },
     {
       "number": 8,
@@ -239,12 +217,6 @@
       },
       "signals": [
         {
-          "kind": "technology",
-          "id": 101,
-          "name": "Feudal Age",
-          "count": 1
-        },
-        {
           "kind": "building",
           "id": 86,
           "name": "Stable",
@@ -261,6 +233,12 @@
           "id": 14,
           "name": "Horse Collar",
           "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
         }
       ]
     },
@@ -270,12 +248,6 @@
       "text": "Produce exactly 3 new Scouts, then stop Stable production: the starting Scout makes this a group of 4",
       "icon": "Scout Cavalry",
       "signals": [
-        {
-          "kind": "building",
-          "id": 86,
-          "name": "Stable",
-          "count": 1
-        },
         {
           "kind": "unit",
           "id": 448,
@@ -290,12 +262,6 @@
       "text": "Move out as one group, avoid Spearmen and Town Center fire, and use the threat to finish walling your own base",
       "icon": "Palisade Wall",
       "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        },
         {
           "kind": "building",
           "id": 72,
@@ -332,12 +298,6 @@
       "icon": "Bloodlines",
       "signals": [
         {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        },
-        {
           "kind": "technology",
           "id": 435,
           "name": "Bloodlines",
@@ -362,12 +322,6 @@
           "kind": "building",
           "id": 584,
           "name": "Mining Camp",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
           "count": 1
         }
       ]
@@ -410,15 +364,7 @@
         "food": 13,
         "gold": 6,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 20,
@@ -453,12 +399,6 @@
       "icon": "Castle Age",
       "signals": [
         {
-          "kind": "technology",
-          "id": 102,
-          "name": "Castle Age",
-          "count": 1
-        },
-        {
           "kind": "unit",
           "id": 38,
           "name": "Knight",
@@ -469,6 +409,12 @@
           "id": 435,
           "name": "Bloodlines",
           "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
         }
       ]
     },
@@ -478,12 +424,6 @@
       "text": "Use the surviving Scouts for vision and surrounds while the Knights raid; add a Town Center only after military production is stable",
       "icon": "Scout Cavalry",
       "signals": [
-        {
-          "kind": "unit",
-          "id": 38,
-          "name": "Knight",
-          "count": 1
-        },
         {
           "kind": "building",
           "id": 71,

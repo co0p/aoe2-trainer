@@ -2,7 +2,7 @@
   "id": "30-romans-fast-castle-double-scorpion",
   "name": "Romans 20-pop FC Double Scorpions",
   "sourceUrl": "https://aoebuddy.com/build-orders/30-romans-fast-castle-double-scorpion",
-  "extractedAt": "2026-12-13T11:25:07.371516Z",
+  "extractedAt": "2026-12-13T12:18:33.881518Z",
   "author": "Morley Games",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=OvKf2teF004",
@@ -24,15 +24,7 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 2,
@@ -72,15 +64,7 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 71,
-          "name": "Town Center",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 4,
@@ -178,12 +162,6 @@
       "villagers": 20,
       "signals": [
         {
-          "kind": "building",
-          "id": 84,
-          "name": "Market",
-          "count": 1
-        },
-        {
           "kind": "technology",
           "id": 102,
           "name": "Castle Age",
@@ -225,15 +203,15 @@
       "icon": "Castle Age",
       "signals": [
         {
-          "kind": "technology",
-          "id": 102,
-          "name": "Castle Age",
-          "count": 1
-        },
-        {
           "kind": "building",
           "id": 49,
           "name": "Siege Workshop",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
           "count": 1
         }
       ]
@@ -249,12 +227,6 @@
           "id": 279,
           "name": "Scorpion",
           "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 84,
-          "name": "Market",
-          "count": 1
         }
       ]
     },
@@ -265,15 +237,15 @@
       "icon": "Scorpion",
       "signals": [
         {
-          "kind": "unit",
-          "id": 279,
-          "name": "Scorpion",
-          "count": 1
-        },
-        {
           "kind": "building",
           "id": 71,
           "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 279,
+          "name": "Scorpion",
           "count": 1
         }
       ]

@@ -172,7 +172,7 @@ func TestNeedsAction(t *testing.T) {
 func TestTrackerAdvancesOnTimeout(t *testing.T) {
 	steps := []buildorder.Step{
 		{Number: 1, Villagers: villagers(6)},
-		{Number: 2},          // No villager signal
+		{Number: 2}, // No villager signal
 		{Number: 3, Villagers: villagers(10)},
 	}
 

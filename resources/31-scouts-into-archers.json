@@ -2,7 +2,7 @@
   "id": "31-scouts-into-archers",
   "name": "Scouts → Archers",
   "sourceUrl": "https://aoebuddy.com/build-orders/31-scouts-into-archers",
-  "extractedAt": "2026-12-13T11:25:07.727131Z",
+  "extractedAt": "2026-12-13T12:18:34.408711Z",
   "author": "Morley Games",
   "guideUrl": "https://www.youtube.com/watch?v=d565j04Jn6E",
   "summary": "An open-map transition that uses Archers to clear the Spearmen made against your Scouts. This version advances with 18 villagers plus the Scout: 19 total population. Two ranges and eight gold miners are a substantial Feudal commitment.",
@@ -81,12 +81,6 @@
           "kind": "building",
           "id": 70,
           "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 68,
-          "name": "Mill",
           "count": 1
         }
       ]
@@ -169,15 +163,7 @@
         "food": 10,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 562,
-          "name": "Lumber Camp",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 12,
@@ -355,15 +341,7 @@
       "number": 24,
       "age": "Feudal Age",
       "text": "When berries run out send them to either wood or farms",
-      "icon": "Mill on berries",
-      "signals": [
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
-          "count": 1
-        }
-      ]
+      "icon": "Mill on berries"
     },
     {
       "number": 25,

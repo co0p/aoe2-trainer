@@ -2,7 +2,7 @@
   "id": "22-jurchens-fast-castle-fire-lancer-rush",
   "name": "Fast Castle into Fire Lancers",
   "sourceUrl": "https://aoebuddy.com/build-orders/22-jurchens-fast-castle-fire-lancer-rush",
-  "extractedAt": "2026-12-13T11:25:04.511718Z",
+  "extractedAt": "2026-12-13T12:18:31.163063Z",
   "author": "Morley Games",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=9ZF-vpOUiIE",
@@ -67,12 +67,6 @@
           "kind": "building",
           "id": 70,
           "name": "House",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 68,
-          "name": "Mill",
           "count": 1
         }
       ]

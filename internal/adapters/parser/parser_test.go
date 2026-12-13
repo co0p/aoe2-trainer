@@ -124,10 +124,10 @@ func TestParseStepSignals(t *testing.T) {
 
 	tests := map[int][]signal.Signal{
 		12: {
-			{Kind: signal.Technology, ID: 101, Name: "Feudal Age", Count: 1},
 			{Kind: signal.Building, ID: 86, Name: "Stable", Count: 1},
 			{Kind: signal.Technology, ID: 202, Name: "Double-Bit Axe", Count: 1},
 			{Kind: signal.Technology, ID: 14, Name: "Horse Collar", Count: 1},
+			{Kind: signal.Technology, ID: 101, Name: "Feudal Age", Count: 1},
 		},
 		17: {
 			{Kind: signal.Building, ID: 584, Name: "Mining Camp", Count: 1},
@@ -135,14 +135,13 @@ func TestParseStepSignals(t *testing.T) {
 			{Kind: signal.Technology, ID: 102, Name: "Castle Age", Count: 1},
 		},
 		18: {
-			{Kind: signal.Building, ID: 562, Name: "Lumber Camp", Count: 1},
 			{Kind: signal.Building, ID: 86, Name: "Stable", Count: 2},
 			{Kind: signal.Technology, ID: 435, Name: "Bloodlines", Count: 1},
 		},
 		19: {
-			{Kind: signal.Technology, ID: 102, Name: "Castle Age", Count: 1},
 			{Kind: signal.Unit, ID: 38, Name: "Knight", Count: 1},
 			{Kind: signal.Building, ID: 71, Name: "Town Center", Count: 1},
+			{Kind: signal.Technology, ID: 102, Name: "Castle Age", Count: 1},
 		},
 	}
 
@@ -150,6 +149,26 @@ func TestParseStepSignals(t *testing.T) {
 		step := order.Steps[number-1]
 		if !reflect.DeepEqual(step.Signals, want) {
 			t.Errorf("step %d signals = %+v, want %+v", number, step.Signals, want)
+		}
+	}
+}
+
+func TestSignalsNeedABuildVerbBeforeTheName(t *testing.T) {
+	tests := []struct {
+		text string
+		want []string
+	}{
+		{"Send villagers 11 and 12 to food under the Town Center", nil},
+		{"Build a Mining Camp and a Blacksmith, then click Castle Age", []string{"Mining Camp", "Blacksmith", "Castle Age"}},
+		{"Move out with 4 Scouts; refresh the Lumber Camp", nil},
+	}
+	for _, tt := range tests {
+		var names []string
+		for _, sig := range signalsFor(tt.text, "") {
+			names = append(names, sig.Name)
+		}
+		if !reflect.DeepEqual(names, tt.want) {
+			t.Errorf("signals for %q = %v, want %v", tt.text, names, tt.want)
 		}
 	}
 }

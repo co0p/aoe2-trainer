@@ -2,7 +2,7 @@
   "id": "30-romans-5-man-at-arms-rush",
   "name": "Romans 5 Man-at-Arms Rush",
   "sourceUrl": "https://aoebuddy.com/build-orders/30-romans-5-man-at-arms-rush",
-  "extractedAt": "2026-12-13T11:25:07.024859Z",
+  "extractedAt": "2026-12-13T12:18:33.493245Z",
   "author": "DauT",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=aHBhsuLk5Mk",
@@ -70,12 +70,6 @@
           "id": 70,
           "name": "House",
           "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 68,
-          "name": "Mill",
-          "count": 1
         }
       ]
     },
@@ -108,12 +102,6 @@
           "kind": "building",
           "id": 12,
           "name": "Barracks",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 70,
-          "name": "House",
           "count": 1
         }
       ]

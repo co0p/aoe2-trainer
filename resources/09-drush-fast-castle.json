@@ -2,7 +2,7 @@
   "id": "09-drush-fast-castle",
   "name": "Drush Fast Castle → Crossbow",
   "sourceUrl": "https://aoebuddy.com/build-orders/09-drush-fast-castle",
-  "extractedAt": "2026-12-13T11:25:00.70653Z",
+  "extractedAt": "2026-12-13T12:18:27.468383Z",
   "author": "Liereyy",
   "guideUrl": "https://www.youtube.com/watch?v=ewxs37O5ECM",
   "summary": "Follow the Drush Fast Castle → Crossbow AoE2 build order across 26 executable steps, with population and resource splits.",
@@ -143,15 +143,7 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      },
-      "signals": [
-        {
-          "kind": "building",
-          "id": 562,
-          "name": "Lumber Camp",
-          "count": 1
-        }
-      ]
+      }
     },
     {
       "number": 10,
@@ -377,12 +369,6 @@
       "icon": "Castle Age",
       "signals": [
         {
-          "kind": "technology",
-          "id": 102,
-          "name": "Castle Age",
-          "count": 1
-        },
-        {
           "kind": "unit",
           "id": 24,
           "name": "Crossbowman",
@@ -392,6 +378,12 @@
           "kind": "technology",
           "id": 200,
           "name": "Bodkin Arrow",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
           "count": 1
         }
       ]
@@ -412,12 +404,6 @@
           "kind": "building",
           "id": 71,
           "name": "Town Center",
-          "count": 1
-        },
-        {
-          "kind": "building",
-          "id": 50,
-          "name": "Farm",
           "count": 1
         }
       ]
