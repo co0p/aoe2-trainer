@@ -10,6 +10,7 @@ import (
 	"github.com/co0p/aoe2-trainer/internal/adapters/jsonfile"
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
 	"github.com/co0p/aoe2-trainer/internal/domain/gamestate"
+	"github.com/co0p/aoe2-trainer/internal/domain/signal"
 	"github.com/co0p/aoe2-trainer/resources"
 )
 
@@ -214,4 +215,61 @@ func TestPNG(t *testing.T) {
 	if got := img.Bounds().Dy(); got != Height {
 		t.Fatalf("decoded height = %d, want %d", got, Height)
 	}
+}
+
+func TestRenderDrawsSignalIcons(t *testing.T) {
+	step := buildorder.Step{
+		Icon: "Castle Age",
+		Signals: []signal.Signal{
+			{Kind: signal.Unit, ID: 38, Name: "Knight", Count: 1},
+			{Kind: signal.Building, ID: 71, Name: "Town Center", Count: 1},
+		},
+	}
+	img := Render(step, nil, nil, StatusIdle)
+
+	for i := range 2 {
+		x := textStart + i*(signalIconSize+signalIconGap)
+		if !hasIconPixels(img, x, x+signalIconSize) {
+			t.Fatalf("signal icon %d is empty, want an icon drawn", i+1)
+		}
+	}
+}
+
+func TestRenderSkipsSignalIconMatchingStepIcon(t *testing.T) {
+	step := buildorder.Step{
+		Icon:    "Castle Age",
+		Signals: []signal.Signal{{Kind: signal.Technology, ID: 102, Name: "Castle Age", Count: 1}},
+	}
+	img := Render(step, nil, nil, StatusIdle)
+
+	x := textStart + signalIconSize + signalIconGap
+	if hasIconPixels(img, x, x+signalIconSize) {
+		t.Fatal("step icon repeated as a signal icon")
+	}
+}
+
+func TestSignalIconsCoverCatalog(t *testing.T) {
+	// Dock has no icon file; see fixme.md.
+	for _, entry := range signal.Default().Entries() {
+		if entry.Name == "Dock" {
+			continue
+		}
+		if _, ok := stepIconImage(entry.Name); !ok {
+			t.Errorf("no icon for %s %q", entry.Kind, entry.Name)
+		}
+	}
+}
+
+// hasIconPixels reports whether the signal icon slot from x0 to x1 has any
+// pixel that is not the strip background.
+func hasIconPixels(img *image.RGBA, x0, x1 int) bool {
+	y0 := actionY + (actionHeight-signalIconSize)/2
+	for y := y0; y < y0+signalIconSize; y++ {
+		for x := x0; x < x1; x++ {
+			if img.RGBAAt(x, y) != background {
+				return true
+			}
+		}
+	}
+	return false
 }

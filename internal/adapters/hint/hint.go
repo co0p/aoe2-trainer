@@ -43,6 +43,10 @@ const (
 	textStart    = stepIconX + stepIconSize + 10
 	textEnd      = Width - 10
 
+	signalIconSize = 28
+	signalIconGap  = 6
+	maxSignalIcons = 4
+
 	bannerHeight   = 48
 	bannerY        = actionY + (actionHeight-bannerHeight)/2
 	textLineHeight = 22
@@ -203,10 +207,14 @@ func Render(step buildorder.Step, previous *buildorder.Step, live *gamestate.Vil
 	if hasIcon {
 		drawStepIcon(dst, icon, stepIconX, actionY+(actionHeight-stepIconSize)/2, stepIconSize)
 	}
+	textX := textStart
+	if status != StatusComplete {
+		textX = drawSignalIcons(dst, step, textStart)
+	}
 	if status == StatusComplete {
 		drawCompleteBanner(dst, textStart, textEnd)
 	} else if step.Text != "" {
-		drawStepText(dst, step.Text, textStart, textEnd)
+		drawStepText(dst, step.Text, textX, textEnd)
 	}
 
 	return dst
@@ -219,6 +227,32 @@ func PNG(step buildorder.Step, previous *buildorder.Step, live *gamestate.Villag
 		return nil, fmt.Errorf("encode hint: %w", err)
 	}
 	return buf.Bytes(), nil
+}
+
+// drawSignalIcons draws the icons of the step's signals from x and returns the
+// x where the step text starts. A signal that repeats the step icon or has no
+// icon is skipped.
+func drawSignalIcons(dst *image.RGBA, step buildorder.Step, x int) int {
+	y := actionY + (actionHeight-signalIconSize)/2
+	drawn := 0
+	for _, sig := range step.Signals {
+		if drawn == maxSignalIcons {
+			break
+		}
+		if sig.Name == step.Icon {
+			continue
+		}
+		icon, ok := stepIconImage(sig.Name)
+		if !ok {
+			continue
+		}
+		drawStepIcon(dst, icon, x+drawn*(signalIconSize+signalIconGap), y, signalIconSize)
+		drawn++
+	}
+	if drawn == 0 {
+		return x
+	}
+	return x + drawn*(signalIconSize+signalIconGap)
 }
 
 func drawStepIcon(dst *image.RGBA, icon image.Image, x, y, size int) {

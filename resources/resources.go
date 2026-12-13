@@ -43,6 +43,7 @@ var StepIcons = map[string]string{
 	"Man-at-Arms":     "icons/objects/75.png",
 	"Market":          "icons/objects/84.png",
 	"Militia":         "icons/objects/74.png",
+	"Mill":            "icons/objects/68.png",
 	"Mill on berries": "icons/objects/68.png",
 	"Mining Camp":     "icons/objects/584.png",
 	"Monastery":       "icons/objects/30.png",
