@@ -20,3 +20,4 @@ Plain paths, in order. Records marked superseded are kept as history.
 - `0016-string-constants-for-long-text.md` — Long text as constants for readability.
 - `0019-xs-military-unit-telemetry.md` — XS telemetry for military units. Amends 0011.
 - `0020-signal-driven-progression.md` — Step progression on telemetry signals. Amends 0007, 0011.
+- `0021-step-signal-icons.md` — Step signal icons in the action strip. Amends 0004, 0010.
