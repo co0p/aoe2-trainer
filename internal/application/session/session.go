@@ -108,14 +108,14 @@ func guide(ctx context.Context, tracker *progression.Tracker, source Source, wri
 		}
 		errors.reset()
 
-		advanced := tracker.Update(state.Villagers.Total)
+		advanced := tracker.Update(state)
 		current := tracker.Current()
 		if advanced && current.Text != "" {
 			fmt.Fprintf(out, "step %d: %s\n", current.Number, current.Text)
 		}
 
 		if !complete {
-			complete = tracker.Complete(state.Villagers)
+			complete = tracker.Complete(state)
 			if complete {
 				completedAt = time.Now()
 				fmt.Fprintln(out, "build order complete")
