@@ -2,7 +2,7 @@
   "id": "38-phosphoru-fast-castle-organ-guns",
   "name": "Fast Castle → Organ Guns",
   "sourceUrl": "https://aoebuddy.com/build-orders/38-phosphoru-fast-castle-organ-guns",
-  "extractedAt": "2026-12-10T09:11:03.087822Z",
+  "extractedAt": "2026-12-13T11:25:10.144485Z",
   "author": "Red Phosphorus",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=LK1bnJh7qAA",
@@ -20,7 +20,15 @@
         "food": 3,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 2,
@@ -59,7 +67,27 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -72,7 +100,15 @@
         "food": 12,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 6,
@@ -85,7 +121,21 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 7,
@@ -98,7 +148,21 @@
         "food": 12,
         "gold": 0,
         "stone": 6
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 584,
+          "name": "Mining Camp",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
@@ -111,7 +175,15 @@
         "food": 12,
         "gold": 0,
         "stone": 6
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 72,
+          "name": "Palisade Wall",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
@@ -124,37 +196,103 @@
         "food": 12,
         "gold": 0,
         "stone": 6
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
       "age": "Feudal Age",
       "text": "Against Men-at-Arms or archers, build a defensive tower covering the stone and overload the protected stone rather than surrendering it",
-      "icon": "Man-at-Arms"
+      "icon": "Man-at-Arms",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 75,
+          "name": "Man-at-Arms",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
       "age": "Feudal Age",
       "text": "Build the market with 2 villagers and the blacksmith with 1. Make up to 2 Feudal villagers only when safe; make none under heavy pressure",
-      "icon": "Blacksmith"
+      "icon": "Blacksmith",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
       "age": "Feudal Age",
       "text": "Use the market to force the Castle click. Under Feudal pressure, usually sell 100 stone and 100 wood. Against another Fast Castle, sell 300 stone and 100 wood, then buy 100 food",
-      "icon": "Market"
+      "icon": "Market",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
       "age": "Feudal Age",
       "text": "If stone access was badly damaged, do not sell stone: sell roughly 300 wood or food instead, accept a later click and preserve the 650 stone required for the castle",
-      "icon": "Market"
+      "icon": "Market",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
       "age": "Feudal Age",
       "text": "Click Castle Age. The target state is Castle Age by 14:30 or earlier, 650 stone, 20+ surviving villagers and enough resources banked for the first units",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
@@ -166,43 +304,123 @@
       "number": 16,
       "age": "Castle Age",
       "text": "On reaching Castle Age, use the stone miners to place a defensive castle that protects both stone and wood whenever possible",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
       "age": "Castle Age",
       "text": "Shift the economy toward wood and gold and produce Organ Guns continuously. Sell food when a critical military tool is missing instead of growing the economy",
-      "icon": "Organ Gun"
+      "icon": "Organ Gun",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 1001,
+          "name": "Organ Gun",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 18,
       "age": "Castle Age",
       "text": "Circle an open base and deny wood, gold, berries and farms. Break palisades while denying re-walls; if the opponent is stonewalled, make the 3rd or 4th castle unit a Petard",
-      "icon": "Castle"
+      "icon": "Castle",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
       "age": "Castle Age",
       "text": "Against extended Feudal and defensive towers, camp with 2 mutually covering Organ Guns and add a Siege Workshop. Prefer a Mangonel normally; use Rams when urgently forcing the Town Center",
-      "icon": "Battering Ram"
+      "icon": "Battering Ram",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 1001,
+          "name": "Organ Gun",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 49,
+          "name": "Siege Workshop",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 35,
+          "name": "Battering Ram",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 20,
       "age": "Castle Age",
       "text": "Once the opponent reaches Castle Age, usually open a Monastery: research Sanctity, then idle the castle and sell wood if necessary to afford Redemption and convert enemy Mangonels",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 30,
+          "name": "Monastery",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 21,
       "age": "Castle Age",
       "text": "Against defensive monks, add Rams quickly and send one repair villager with the push. Keep monks from repairing the Town Center while the Rams attack",
-      "icon": "Monk"
+      "icon": "Monk",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 22,
       "age": "Castle Age",
       "text": "Resume farms and villager production only when the push already has every tool it needs. This is an all-in timing attack: do not boom while a missing unit or technology would decide the game",
-      "icon": "Farm"
+      "icon": "Farm",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     }
   ]
 }

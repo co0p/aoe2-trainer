@@ -2,9 +2,11 @@ package parser
 
 import (
 	"os"
+	"reflect"
 	"testing"
 
 	"github.com/co0p/aoe2-trainer/internal/domain/buildorder"
+	"github.com/co0p/aoe2-trainer/internal/domain/signal"
 )
 
 const sourceURL = "https://aoebuddy.com/build-orders/02-1-stable-scouts"
@@ -106,5 +108,48 @@ func TestParseStandardStrategyIsNotSignature(t *testing.T) {
 	}
 	if order.Signature {
 		t.Error("signature = true, want false for a standard strategy")
+	}
+}
+
+func TestParseStepSignals(t *testing.T) {
+	page, err := os.ReadFile("../../../testdata/02-1-stable-scouts.html")
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	order, err := New().Parse(page, sourceURL)
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	tests := map[int][]signal.Signal{
+		12: {
+			{Kind: signal.Technology, ID: 101, Name: "Feudal Age", Count: 1},
+			{Kind: signal.Building, ID: 86, Name: "Stable", Count: 1},
+			{Kind: signal.Technology, ID: 202, Name: "Double-Bit Axe", Count: 1},
+			{Kind: signal.Technology, ID: 14, Name: "Horse Collar", Count: 1},
+		},
+		17: {
+			{Kind: signal.Building, ID: 584, Name: "Mining Camp", Count: 1},
+			{Kind: signal.Building, ID: 18, Name: "Blacksmith", Count: 1},
+			{Kind: signal.Technology, ID: 102, Name: "Castle Age", Count: 1},
+		},
+		18: {
+			{Kind: signal.Building, ID: 562, Name: "Lumber Camp", Count: 1},
+			{Kind: signal.Building, ID: 86, Name: "Stable", Count: 2},
+			{Kind: signal.Technology, ID: 435, Name: "Bloodlines", Count: 1},
+		},
+		19: {
+			{Kind: signal.Technology, ID: 102, Name: "Castle Age", Count: 1},
+			{Kind: signal.Unit, ID: 38, Name: "Knight", Count: 1},
+			{Kind: signal.Building, ID: 71, Name: "Town Center", Count: 1},
+		},
+	}
+
+	for number, want := range tests {
+		step := order.Steps[number-1]
+		if !reflect.DeepEqual(step.Signals, want) {
+			t.Errorf("step %d signals = %+v, want %+v", number, step.Signals, want)
+		}
 	}
 }

@@ -2,7 +2,7 @@
   "id": "34-teuton-tower-rush",
   "name": "Teuton Tower Rush",
   "sourceUrl": "https://aoebuddy.com/build-orders/34-teuton-tower-rush",
-  "extractedAt": "2026-12-10T09:11:01.779395Z",
+  "extractedAt": "2026-12-13T11:25:08.700298Z",
   "author": "Dragonstar",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=efm0Cp8vRy8",
@@ -74,7 +74,21 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 6,
@@ -106,13 +120,29 @@
       "number": 8,
       "age": "Dark Age",
       "text": "Research Loom",
-      "icon": "Loom"
+      "icon": "Loom",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
       "age": "Dark Age",
       "text": "NOTE: You MUST find your opponent with the scout before you click up to Feudal age, so you know where to send your villagers",
-      "icon": "Feudal Age"
+      "icon": "Feudal Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -125,7 +155,15 @@
         "food": 15,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
@@ -151,7 +189,15 @@
         "food": 12,
         "gold": 0,
         "stone": 2
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 584,
+          "name": "Mining Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
@@ -170,7 +216,15 @@
       "number": 14,
       "age": "Feudal Age",
       "text": "if he runs his scout past. Most players wont realize you have only 1 vil and will continue running away from the TC",
-      "icon": "Scout Cavalry"
+      "icon": "Scout Cavalry",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
@@ -193,13 +247,35 @@
       "number": 18,
       "age": "Feudal Age",
       "text": "Send villagers to stone/wood/food as you see fit, and make farms and houses as you can afford them",
-      "icon": "Farm"
+      "icon": "Farm",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
       "age": "Feudal Age",
       "text": "NOTE: Try to make houses with the forward villagers, allowing your few vils at home to focus on resource collection",
-      "icon": "House"
+      "icon": "House",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     }
   ]
 }

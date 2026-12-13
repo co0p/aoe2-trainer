@@ -2,7 +2,7 @@
   "id": "24-khmer-super-fast-scout-rush",
   "name": "Khmer 18-pop Fast Scouts → Knights",
   "sourceUrl": "https://aoebuddy.com/build-orders/24-khmer-super-fast-scout-rush",
-  "extractedAt": "2026-12-10T09:10:58.561973Z",
+  "extractedAt": "2026-12-13T11:25:05.278206Z",
   "author": "St4rk",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=hL3spWaAgYw",
@@ -24,7 +24,15 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 2,
@@ -37,7 +45,15 @@
         "food": 10,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 3,
@@ -56,7 +72,15 @@
         "food": 15,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -69,7 +93,15 @@
         "food": 5,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 6,
@@ -82,7 +114,21 @@
         "food": 5,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 7,
@@ -95,7 +141,15 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
@@ -108,13 +162,41 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 14,
+          "name": "Horse Collar",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
       "age": "Feudal Age",
       "text": "Continue toward 8 Scouts only if they can still raid or win map control; use houses to protect the key resources",
-      "icon": "Scout Cavalry"
+      "icon": "Scout Cavalry",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -127,7 +209,15 @@
         "food": 12,
         "gold": 4,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
@@ -140,19 +230,91 @@
         "food": 20,
         "gold": 4,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 213,
+          "name": "Wheelbarrow",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 435,
+          "name": "Bloodlines",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
       "age": "Feudal Age",
       "text": "Click Castle Age directly, Khmer need no Blacksmith or Market, then add a second Stable during the transition",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 2
+        }
+      ]
     },
     {
       "number": 13,
       "age": "Castle Age",
       "text": "On reaching Castle Age, upgrade Light Cavalry if the Scouts survived and produce Knights from 2 Stables; add Town Centers only after military production is secure",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 38,
+          "name": "Knight",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     }
   ]
 }

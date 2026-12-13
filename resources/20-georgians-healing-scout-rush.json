@@ -2,7 +2,7 @@
   "id": "20-georgians-healing-scout-rush",
   "name": "Georgians 17-pop Fast Scout Rush",
   "sourceUrl": "https://aoebuddy.com/build-orders/20-georgians-healing-scout-rush",
-  "extractedAt": "2026-12-10T09:10:56.783811Z",
+  "extractedAt": "2026-12-13T11:25:03.855363Z",
   "author": "Survivalist",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=3l2rqXQdt-4",
@@ -24,13 +24,35 @@
         "food": 16,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 2,
       "age": "Dark Age",
       "text": "Use the Town Center to kill the first boar quickly. Letting a sheep decay is acceptable because the entire timing is limited by immediate food",
-      "icon": "Boar"
+      "icon": "Boar",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 3,
@@ -43,7 +65,15 @@
         "food": 16,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 4,
@@ -56,7 +86,15 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -69,7 +107,33 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 6,
@@ -82,7 +146,27 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 7,
@@ -95,19 +179,73 @@
         "food": 12,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
       "age": "Feudal Age",
       "text": "Exploit regeneration: attack a selected villager, then shift-queue the Scouts away so they disengage while attention returns to the economy",
-      "icon": "Scout Cavalry"
+      "icon": "Scout Cavalry",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
       "age": "Feudal Age",
       "text": "Against Militia or archers, add an Archery Range and choose archers or skirmishers; otherwise continue Scouts and add Horse Collar later",
-      "icon": "Horse Collar"
+      "icon": "Horse Collar",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 74,
+          "name": "Militia",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 10,
+          "name": "Archery Range",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 7,
+          "name": "Skirmisher",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 14,
+          "name": "Horse Collar",
+          "count": 1
+        }
+      ]
     }
   ]
 }

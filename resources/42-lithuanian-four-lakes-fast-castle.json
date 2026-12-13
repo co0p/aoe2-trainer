@@ -2,7 +2,7 @@
   "id": "42-lithuanian-four-lakes-fast-castle",
   "name": "Lithuanian Four Lakes Fast Castle",
   "sourceUrl": "https://aoebuddy.com/build-orders/42-lithuanian-four-lakes-fast-castle",
-  "extractedAt": "2026-12-10T09:11:04.432328Z",
+  "extractedAt": "2026-12-13T11:25:11.58426Z",
   "author": "Survivalist",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=ek7-ojHwBI4",
@@ -24,7 +24,27 @@
         "food": 0,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 2,
@@ -37,7 +57,15 @@
         "food": 1,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 45,
+          "name": "Dock",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 3,
@@ -63,7 +91,15 @@
         "food": 5,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -76,7 +112,15 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 6,
@@ -89,7 +133,15 @@
         "food": 10,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 7,
@@ -102,7 +154,15 @@
         "food": 10,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
@@ -115,7 +175,15 @@
         "food": 10,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
@@ -128,7 +196,21 @@
         "food": 10,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -154,7 +236,15 @@
         "food": 7,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
@@ -167,7 +257,15 @@
         "food": 9,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
@@ -180,7 +278,21 @@
         "food": 9,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
@@ -193,7 +305,15 @@
         "food": 9,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
@@ -206,7 +326,27 @@
         "food": 9,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 16,
@@ -219,7 +359,39 @@
         "food": 9,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 435,
+          "name": "Bloodlines",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 38,
+          "name": "Knight",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 30,
+          "name": "Monastery",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
@@ -232,7 +404,39 @@
         "food": 9,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 203,
+          "name": "Bow Saw",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 45,
+          "name": "Dock",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 38,
+          "name": "Knight",
+          "count": 1
+        }
+      ]
     }
   ]
 }

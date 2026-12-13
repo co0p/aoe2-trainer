@@ -2,7 +2,7 @@
   "id": "35-turk-fast-imperial",
   "name": "Turk Fast Imperial",
   "sourceUrl": "https://aoebuddy.com/build-orders/35-turk-fast-imperial",
-  "extractedAt": "2026-12-10T09:11:02.077057Z",
+  "extractedAt": "2026-12-13T11:25:09.068188Z",
   "author": "Morley Games",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=7TVgpsKBxWk",
@@ -61,7 +61,21 @@
         "food": 8,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -106,7 +120,15 @@
         "food": 12,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
@@ -138,7 +160,15 @@
       "number": 11,
       "age": "Dark Age",
       "text": "Make farms with your sheep vils gradually as your sheep start to run out",
-      "icon": "Sheep"
+      "icon": "Sheep",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
@@ -164,7 +194,15 @@
         "food": 15,
         "gold": 5,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
@@ -183,13 +221,29 @@
       "number": 15,
       "age": "Feudal Age",
       "text": "Send 1 villager to make a blacksmith",
-      "icon": "Blacksmith"
+      "icon": "Blacksmith",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 16,
       "age": "Feudal Age",
       "text": "Send 2 villagers to make a market (usually the ones on straggler trees)",
-      "icon": "Market"
+      "icon": "Market",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
@@ -208,7 +262,15 @@
       "number": 18,
       "age": "Feudal Age",
       "text": "Research Castle Age (perfect landing time: 16:05)",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
@@ -221,13 +283,29 @@
         "food": 15,
         "gold": 7,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 20,
       "age": "Castle Age",
       "text": "Research Double-Bit Axe",
-      "icon": "Double-Bit Axe"
+      "icon": "Double-Bit Axe",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 21,
@@ -258,13 +336,35 @@
       "number": 24,
       "age": "Castle Age",
       "text": "Send 3 vils from wood to make a siege workshop and monastery",
-      "icon": "Siege Workshop"
+      "icon": "Siege Workshop",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 49,
+          "name": "Siege Workshop",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 30,
+          "name": "Monastery",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 25,
       "age": "Castle Age",
       "text": "Research Imperial Age (perfect landing time: 20:05)",
-      "icon": "Imperial Age"
+      "icon": "Imperial Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 103,
+          "name": "Imperial Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 26,
@@ -277,19 +377,55 @@
         "food": 11,
         "gold": 13,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 584,
+          "name": "Mining Camp",
+          "count": 2
+        }
+      ]
     },
     {
       "number": 27,
       "age": "Imperial Age",
       "text": "Use the market to get enough wood to make a barracks and 2 ranges",
-      "icon": "Archery Range"
+      "icon": "Archery Range",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 10,
+          "name": "Archery Range",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 28,
       "age": "Imperial Age",
       "text": "Get the first archer armor upgrade",
-      "icon": "Archer"
+      "icon": "Archer",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 29,
@@ -307,7 +443,15 @@
       "number": 31,
       "age": "Imperial Age",
       "text": "Make hand cannoneers from 2 ranges and make 1-2 bombard cannons",
-      "icon": "Hand Cannoneer"
+      "icon": "Hand Cannoneer",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 5,
+          "name": "Hand Cannoneer",
+          "count": 1
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "id": "30-romans-fast-castle-double-scorpion",
   "name": "Romans 20-pop FC Double Scorpions",
   "sourceUrl": "https://aoebuddy.com/build-orders/30-romans-fast-castle-double-scorpion",
-  "extractedAt": "2026-12-10T09:11:00.520931Z",
+  "extractedAt": "2026-12-13T11:25:07.371516Z",
   "author": "Morley Games",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=OvKf2teF004",
@@ -24,7 +24,15 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 2,
@@ -37,7 +45,21 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 3,
@@ -50,7 +72,15 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 4,
@@ -63,7 +93,15 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -89,7 +127,15 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 7,
@@ -102,14 +148,48 @@
         "food": 15,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
       "age": "Feudal Age",
       "text": "Sell 200 stone at the Market and click Castle Age immediately; no food purchase should be required",
       "icon": "Castle Age",
-      "villagers": 20
+      "villagers": 20,
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
@@ -122,7 +202,15 @@
         "food": 5,
         "gold": 5,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -134,19 +222,61 @@
       "number": 11,
       "age": "Castle Age",
       "text": "Reach Castle Age around 12:23 and immediately build 2 forward Siege Workshops; small-wall the builders against Scouts",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 49,
+          "name": "Siege Workshop",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
       "age": "Castle Age",
       "text": "Spam Scorpions from both Workshops and buy wood at the Market whenever production would stop; moving out with the first 3 can clear light units",
-      "icon": "Scorpion"
+      "icon": "Scorpion",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 279,
+          "name": "Scorpion",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
       "age": "Castle Age",
       "text": "After 6–7 Scorpions, add a Ram and push production buildings before the Town Center. Use the forward villagers to repair it",
-      "icon": "Scorpion"
+      "icon": "Scorpion",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 279,
+          "name": "Scorpion",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     }
   ]
 }

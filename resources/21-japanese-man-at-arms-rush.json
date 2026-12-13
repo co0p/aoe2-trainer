@@ -2,7 +2,7 @@
   "id": "21-japanese-man-at-arms-rush",
   "name": "Japanese 20-pop MAA into Archers",
   "sourceUrl": "https://aoebuddy.com/build-orders/21-japanese-man-at-arms-rush",
-  "extractedAt": "2026-12-10T09:10:57.161645Z",
+  "extractedAt": "2026-12-13T11:25:04.216731Z",
   "author": "Morley Games",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=WKxwOYb589g",
@@ -24,7 +24,15 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 2,
@@ -37,7 +45,15 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 3,
@@ -63,7 +79,21 @@
         "food": 12,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -76,7 +106,15 @@
         "food": 13,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 6,
@@ -102,7 +140,15 @@
         "food": 13,
         "gold": 1,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
@@ -115,7 +161,15 @@
         "food": 13,
         "gold": 2,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
@@ -128,7 +182,15 @@
         "food": 13,
         "gold": 2,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -141,7 +203,21 @@
         "food": 7,
         "gold": 2,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 74,
+          "name": "Militia",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 2
+        }
+      ]
     },
     {
       "number": 11,
@@ -154,19 +230,49 @@
         "food": 7,
         "gold": 4,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
       "age": "Feudal Age",
       "text": "Research Man-at-Arms immediately, then Double-Bit Axe. Keep the infantry on stand-ground or controlled patrol around the enemy resources",
-      "icon": "Double-Bit Axe"
+      "icon": "Double-Bit Axe",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 75,
+          "name": "Man-at-Arms",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
       "age": "Feudal Age",
       "text": "Build the first Archery Range as soon as the economy allows; a forward Range shortens reinforcement time but is a higher-risk option",
-      "icon": "Archery Range"
+      "icon": "Archery Range",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 10,
+          "name": "Archery Range",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
@@ -179,13 +285,47 @@
         "food": 7,
         "gold": 6,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 14,
+          "name": "Horse Collar",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
       "age": "Feudal Age",
       "text": "Add the second Archery Range only after the economy supports it; mass archers behind the surviving Men-at-Arms",
-      "icon": "Man-at-Arms"
+      "icon": "Man-at-Arms",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 10,
+          "name": "Archery Range",
+          "count": 2
+        },
+        {
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 75,
+          "name": "Man-at-Arms",
+          "count": 1
+        }
+      ]
     }
   ]
 }

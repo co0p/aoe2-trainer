@@ -2,7 +2,7 @@
   "id": "08-double-stable-scouts",
   "name": "Double Stable Scouts",
   "sourceUrl": "https://aoebuddy.com/build-orders/08-double-stable-scouts",
-  "extractedAt": "2026-12-10T09:10:53.535355Z",
+  "extractedAt": "2026-12-13T11:25:00.276538Z",
   "author": "Dragonstar",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=9mxLeB-nvHg",
@@ -61,7 +61,21 @@
         "food": 8,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -99,7 +113,15 @@
       "number": 8,
       "age": "Dark Age",
       "text": "Research Loom",
-      "icon": "Loom"
+      "icon": "Loom",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
@@ -112,7 +134,15 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -125,7 +155,15 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 2
+        }
+      ]
     },
     {
       "number": 11,
@@ -151,7 +189,15 @@
         "food": 8,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
@@ -164,49 +210,119 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
       "age": "Feudal Age",
       "text": "Research Double-Bit Axe",
-      "icon": "Double-Bit Axe"
+      "icon": "Double-Bit Axe",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
       "age": "Feudal Age",
       "text": "Research Horse Collar",
-      "icon": "Horse Collar"
+      "icon": "Horse Collar",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 14,
+          "name": "Horse Collar",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 16,
       "age": "Feudal Age",
       "text": "Use the 2 vils that build the stable to wall opposite sides of your base",
-      "icon": "Stable"
+      "icon": "Stable",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
       "age": "Feudal Age",
       "text": "Start seeding farms as soon as you have extra wood in the bank",
-      "icon": "Farm"
+      "icon": "Farm",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 18,
       "age": "Feudal Age",
       "text": "Keep adding scouts and use them to attack your opponent or defend",
-      "icon": "Scout Cavalry"
+      "icon": "Scout Cavalry",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
       "age": "Feudal Age",
       "text": "[Optional] Make 1-4 spears if you are scared of enemy scouts",
-      "icon": "Spearman"
+      "icon": "Spearman",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 93,
+          "name": "Spearman",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 20,
       "age": "Feudal Age",
       "text": "At around 15 farms (+-2) add a second stable",
-      "icon": "Stable"
+      "icon": "Stable",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 2
+        }
+      ]
     },
     {
       "number": 21,
@@ -225,13 +341,29 @@
       "number": 22,
       "age": "Feudal Age",
       "text": "Go back to making more farms",
-      "icon": "Farm"
+      "icon": "Farm",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 23,
       "age": "Feudal Age",
       "text": "Research bloodlines",
-      "icon": "Bloodlines"
+      "icon": "Bloodlines",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 435,
+          "name": "Bloodlines",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 24,
@@ -243,25 +375,63 @@
       "number": 25,
       "age": "Feudal Age",
       "text": "Make a blacksmith",
-      "icon": "Blacksmith"
+      "icon": "Blacksmith",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 26,
       "age": "Feudal Age",
       "text": "Get armor and attack in the order you prefer",
-      "icon": "Blacksmith"
+      "icon": "Blacksmith",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 27,
       "age": "Feudal Age",
       "text": "Get Wheelbarrow once were on 20 farms",
-      "icon": "Wheelbarrow"
+      "icon": "Wheelbarrow",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 213,
+          "name": "Wheelbarrow",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 28,
       "age": "Feudal Age",
       "text": "Be aggressive with your scouts, either aim for economy damage or try to kill enemy army",
-      "icon": "Scout Cavalry"
+      "icon": "Scout Cavalry",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     }
   ]
 }

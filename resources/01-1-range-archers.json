@@ -2,7 +2,7 @@
   "id": "01-1-range-archers",
   "name": "1-Range Archers",
   "sourceUrl": "https://aoebuddy.com/build-orders/01-1-range-archers",
-  "extractedAt": "2026-12-10T09:10:51.563284Z",
+  "extractedAt": "2026-12-13T11:24:58.287833Z",
   "author": "Survivalist",
   "guideUrl": "https://www.youtube.com/watch?v=9dYOn2oiTgU",
   "summary": "Follow the 1-Range Archers AoE2 build order across 21 executable steps, with population and resource splits.",
@@ -62,7 +62,21 @@
         "food": 8,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -100,7 +114,15 @@
       "number": 8,
       "age": "Dark Age",
       "text": "Research Loom",
-      "icon": "Loom"
+      "icon": "Loom",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
@@ -113,7 +135,15 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -126,7 +156,15 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
@@ -152,7 +190,21 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
@@ -165,19 +217,49 @@
         "food": 5,
         "gold": 2,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 584,
+          "name": "Mining Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
       "age": "Feudal Age",
       "text": "Get Double-Bit Axe (we will skip Horse Collar for now)",
-      "icon": "Double-Bit Axe"
+      "icon": "Double-Bit Axe",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 14,
+          "name": "Horse Collar",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
       "age": "Feudal Age",
       "text": "Make a range and start producing archers asap",
-      "icon": "Archer"
+      "icon": "Archer",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 16,
@@ -196,13 +278,35 @@
       "number": 17,
       "age": "Feudal Age",
       "text": "Make a blacksmith and get Fletching when you can afford it",
-      "icon": "Fletching"
+      "icon": "Fletching",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 199,
+          "name": "Fletching",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 18,
       "age": "Feudal Age",
       "text": "[Optional] Make 1-4 spears if you are scared of enemy scouts",
-      "icon": "Spearman"
+      "icon": "Spearman",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 93,
+          "name": "Spearman",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
@@ -221,13 +325,35 @@
       "number": 20,
       "age": "Feudal Age",
       "text": "Start making farms as soon as you have the wood for it",
-      "icon": "Farm"
+      "icon": "Farm",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 21,
       "age": "Feudal Age",
       "text": "Start walling with 2-3 vils using a mix of houses and palisades",
-      "icon": "Palisade Wall"
+      "icon": "Palisade Wall",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 72,
+          "name": "Palisade Wall",
+          "count": 1
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "id": "12-fast-castle-boom",
   "name": "27-pop Fast Castle Boom",
   "sourceUrl": "https://aoebuddy.com/build-orders/12-fast-castle-boom",
-  "extractedAt": "2026-12-10T09:10:54.545836Z",
+  "extractedAt": "2026-12-13T11:25:01.391498Z",
   "author": "Morley Games",
   "guideUrl": "https://www.youtube.com/watch?v=Ae2k3ah1mRA",
   "summary": "An economic route for closed maps such as Arena: 26 villagers plus the Scout when advancing to Feudal, then two more villagers before Castle Age. The goal is three working Town Centers, not just three buildings.",
@@ -23,7 +23,15 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 2,
@@ -36,7 +44,15 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 3,
@@ -62,7 +78,21 @@
         "food": 12,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -75,7 +105,15 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 6,
@@ -88,7 +126,15 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 2
+        }
+      ]
     },
     {
       "number": 7,
@@ -101,7 +147,15 @@
         "food": 14,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 584,
+          "name": "Mining Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
@@ -114,7 +168,15 @@
         "food": 14,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
@@ -127,7 +189,15 @@
         "food": 14,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -140,7 +210,21 @@
         "food": 14,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
@@ -153,26 +237,64 @@
         "food": 14,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
       "age": "Transition to Castle",
       "text": "Wall vulnerable entrances during the Castle transition, especially on an open map",
-      "icon": "Palisade Wall"
+      "icon": "Palisade Wall",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 72,
+          "name": "Palisade Wall",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
       "age": "Castle Age",
       "text": "On reaching Castle Age, place 2 additional Town Centers immediately, one on a strong woodline and one covering gold, stone or another key resource",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
       "age": "Castle Age",
       "text": "Keep all 3 Town Centers producing and grow toward 100–120 villagers before committing to a large late-game army",
       "icon": "Villager",
-      "villagers": 100
+      "villagers": 100,
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     }
   ]
 }

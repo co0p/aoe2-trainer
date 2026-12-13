@@ -2,7 +2,7 @@
   "id": "11-2-range-archer-flank-team-game",
   "name": "2-Range Archer Flank: Team Game",
   "sourceUrl": "https://aoebuddy.com/build-orders/11-2-range-archer-flank-team-game",
-  "extractedAt": "2026-12-10T09:10:54.186082Z",
+  "extractedAt": "2026-12-13T11:25:01.051088Z",
   "author": "Dragonstar",
   "guideUrl": "https://www.youtube.com/watch?v=icudl14VNUE",
   "summary": "Follow the 2-Range Archer Flank: Team Game AoE2 build order across 23 executable steps, with population and resource splits.",
@@ -75,7 +75,15 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 6,
@@ -88,7 +96,15 @@
         "food": 9,
         "gold": 1,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 584,
+          "name": "Mining Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 7,
@@ -101,7 +117,15 @@
         "food": 14,
         "gold": 1,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
@@ -114,7 +138,15 @@
         "food": 14,
         "gold": 1,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
@@ -140,7 +172,21 @@
         "food": 9,
         "gold": 1,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
@@ -153,7 +199,27 @@
         "food": 9,
         "gold": 1,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 10,
+          "name": "Archery Range",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 93,
+          "name": "Spearman",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
@@ -166,7 +232,15 @@
         "food": 9,
         "gold": 7,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
@@ -179,7 +253,33 @@
         "food": 9,
         "gold": 7,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 199,
+          "name": "Fletching",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 93,
+          "name": "Spearman",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
@@ -192,61 +292,225 @@
         "food": 9,
         "gold": 7,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
       "age": "Feudal Age",
       "text": "After reaching 7 on gold, rally new villagers to stragglers until the Mill is affordable, then build toward 8 on berries",
-      "icon": "Mill on berries"
+      "icon": "Mill on berries",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 16,
       "age": "Feudal Age",
       "text": "Keep 7 on gold, reach 8 on berries and seed 7 farms while maintaining two-range Archer production",
-      "icon": "Archer"
+      "icon": "Archer",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
       "age": "Feudal Age",
       "text": "Stop Archer production around 14–15 Archers, build a Market, sell the starting stone and buy only the food needed to click Castle Age",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 18,
       "age": "Feudal Age",
       "text": "During the Castle transition, aim for 13 on gold, keep the initial wood economy, add up to 10 farms, research Double-Bit Axe and Gold Mining, and resume Archer production",
-      "icon": "Double-Bit Axe"
+      "icon": "Double-Bit Axe",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
       "age": "Feudal Age",
       "text": "Add a third range only if the mass fell below 15 Archers; the Castle Age target is at least 15 Crossbowmen",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 20,
       "age": "Castle Age",
       "text": "On reaching Castle Age, research Crossbowman and Bodkin Arrow, then build a University",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 24,
+          "name": "Crossbowman",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 200,
+          "name": "Bodkin Arrow",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 21,
       "age": "Castle Age",
       "text": "Research Wheelbarrow, Ballistics and finally Horse Collar while maintaining two-range Crossbowman production",
-      "icon": "Horse Collar"
+      "icon": "Horse Collar",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 213,
+          "name": "Wheelbarrow",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 14,
+          "name": "Horse Collar",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 24,
+          "name": "Crossbowman",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 22,
       "age": "Castle Age",
       "text": "Stay on 1 Town Center, build toward 20 farms and preserve 35–40 Crossbowmen before clicking Imperial Age",
-      "icon": "Imperial Age"
+      "icon": "Imperial Age",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 103,
+          "name": "Imperial Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 23,
       "age": "Imperial Age",
       "text": "During the Imperial transition, add 2 more ranges, research Thumb Ring and the second Gold Mining upgrade; on arrival get Bracer, Chemistry and Arbalester before adding Town Centers",
-      "icon": "Archery Range"
+      "icon": "Archery Range",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 10,
+          "name": "Archery Range",
+          "count": 1
+        }
+      ]
     }
   ]
 }

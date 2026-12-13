@@ -153,6 +153,8 @@ func parseStep(li *html.Node, age string) buildorder.Step {
 		step.Icon = attr(icon, "title")
 	}
 
+	step.Signals = signalsFor(step.Text, step.Icon)
+
 	if villagers := find(li, isSpanWithTitle("Villagers")); villagers != nil {
 		if value, ok := numberValue(villagers); ok {
 			step.Villagers = &value

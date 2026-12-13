@@ -2,7 +2,7 @@
   "id": "41-black-forest-fish-boom",
   "name": "Black Forest Fish Boom",
   "sourceUrl": "https://aoebuddy.com/build-orders/41-black-forest-fish-boom",
-  "extractedAt": "2026-12-10T09:11:04.066817Z",
+  "extractedAt": "2026-12-13T11:25:11.179612Z",
   "author": "Ganji",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=KgQtLQzutwA",
@@ -23,7 +23,15 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 2,
@@ -36,7 +44,15 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 3,
@@ -49,13 +65,29 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 45,
+          "name": "Dock",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 4,
       "age": "Dark Age",
       "text": "Produce Fishing Ships continuously up to 4–5 in Dark Age and add houses before either production building is blocked",
-      "icon": "Fishing"
+      "icon": "Fishing",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -81,7 +113,15 @@
         "food": 10,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 7,
@@ -120,7 +160,15 @@
         "food": 15,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 2
+        }
+      ]
     },
     {
       "number": 10,
@@ -133,13 +181,41 @@
         "food": 15,
         "gold": 2,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
       "age": "Transition to Feudal",
       "text": "During the Feudal transition, finish securing the gap without idling the Dock or delaying the age-up",
-      "icon": "Palisade Wall"
+      "icon": "Palisade Wall",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 45,
+          "name": "Dock",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 72,
+          "name": "Palisade Wall",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
@@ -152,63 +228,227 @@
         "food": 15,
         "gold": 2,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
       "age": "Feudal Age",
       "text": "Build a Market with 2 wood villagers and a Blacksmith with 1; keep mining the normal 200 gold while learning the build",
       "icon": "Blacksmith",
-      "villagers": 27
+      "villagers": 27,
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
       "age": "Feudal Age",
       "text": "Click Castle Age as soon as both buildings and 800 food / 200 gold are ready; a clean one-pond version lands around 15:40–16:10",
       "icon": "Castle Age",
-      "villagers": 27
+      "villagers": 27,
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
       "age": "Transition to Castle",
       "text": "After clicking Castle, research Double-Bit Axe Double-Bit Axe Feudal Age Lumber Camp Improves Villager wood gathering. 50 100 and Gillnets Gillnets Castle Age · Feudal for Burgundians Dock Fishing Ships gather food 25% faster. 125 100 ; place Fish Traps as shore fish expires and never let the current ships idle.",
-      "icon": "Fishing"
+      "icon": "Fishing",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 45,
+          "name": "Dock",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 16,
       "age": "Transition to Castle",
       "text": "Move villagers from exhausted hunt to wood, keeping only enough on food and gold to avoid delaying Castle Age",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
       "age": "Castle Age",
       "text": "On reaching Castle Age, add 2 Town Centers on separate woodlines and research Bow Saw Bow Saw Castle Age · Feudal for Burgundians Lumber Camp Further improves Villager wood gathering. 100 150 .",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 203,
+          "name": "Bow Saw",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 18,
       "age": "Castle Age",
       "text": "Rally all three Town Centers to wood at first and maintain uninterrupted Villager production",
-      "icon": "Wood"
+      "icon": "Wood",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
       "age": "Castle Age",
       "text": "Add Docks 2 through 4 progressively; add the fifth only when every new Fishing Ship can immediately build a Fish Trap",
-      "icon": "Fishing"
+      "icon": "Fishing",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 45,
+          "name": "Dock",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 20,
       "age": "Castle Age",
       "text": "Pair every queued Fishing Ship with 100 wood for its trap; stop ship production before either Town Centers or existing ships become idle",
-      "icon": "Fishing"
+      "icon": "Fishing",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 21,
       "age": "Castle Age",
       "text": "Research Wheelbarrow Wheelbarrow Feudal Age Town Center Villagers move faster and carry more resources. 50 175 after three-Town-Center production is stable; avoid farms until Heavy Plow Heavy Plow Castle Age · Feudal for Burgundians Mill Farms contain more food and Farmers carry more. 125 125 while the fish economy remains healthy.",
-      "icon": "Wheelbarrow"
+      "icon": "Wheelbarrow",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 213,
+          "name": "Wheelbarrow",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 22,
@@ -220,7 +460,15 @@
       "number": 23,
       "age": "Castle Age",
       "text": "Choose the military and Imperial timing from the civilization and frontline; the fish boom is the economy engine, not the final game plan",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     }
   ]
 }

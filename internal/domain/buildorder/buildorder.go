@@ -1,7 +1,11 @@
 // Package buildorder defines the build order domain model.
 package buildorder
 
-import "time"
+import (
+	"time"
+
+	"github.com/co0p/aoe2-trainer/internal/domain/signal"
+)
 
 // BuildOrder is the extracted representation of a build order.
 type BuildOrder struct {
@@ -26,12 +30,13 @@ type Target struct {
 
 // Step is a single action in a build order.
 type Step struct {
-	Number        int            `json:"number"`
-	Age           string         `json:"age"`
-	Text          string         `json:"text"`
-	Icon          string         `json:"icon,omitempty"`
-	Villagers     *int           `json:"villagers,omitempty"`
-	VillagerSplit *VillagerSplit `json:"villagerSplit,omitempty"`
+	Number        int             `json:"number"`
+	Age           string          `json:"age"`
+	Text          string          `json:"text"`
+	Icon          string          `json:"icon,omitempty"`
+	Villagers     *int            `json:"villagers,omitempty"`
+	VillagerSplit *VillagerSplit  `json:"villagerSplit,omitempty"`
+	Signals       []signal.Signal `json:"signals,omitempty"`
 }
 
 // VillagerSplit is the villager count assigned to each resource at a step.

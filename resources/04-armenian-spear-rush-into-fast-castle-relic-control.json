@@ -2,7 +2,7 @@
   "id": "04-armenian-spear-rush-into-fast-castle-relic-control",
   "name": "Armenian Spear Rush Into Fast Castle Relic Control",
   "sourceUrl": "https://aoebuddy.com/build-orders/04-armenian-spear-rush-into-fast-castle-relic-control",
-  "extractedAt": "2026-12-10T09:10:52.589232Z",
+  "extractedAt": "2026-12-13T11:24:59.212891Z",
   "author": "Hera",
   "signature": true,
   "summary": "Follow the Armenian Spear Rush Into Fast Castle Relic Control AoE2 build order across 27 executable steps, with population and resource splits.",
@@ -53,7 +53,21 @@
       "number": 4,
       "age": "Dark Age",
       "text": "Send 1 vil to build house\u003ebarracks\u003ehouse in front and start walling slowly",
-      "icon": "Barracks"
+      "icon": "Barracks",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -104,7 +118,21 @@
       "number": 9,
       "age": "Dark Age",
       "text": "Make 2-3 spears from barracks and send them to harass with your scout",
-      "icon": "Spearman"
+      "icon": "Spearman",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 93,
+          "name": "Spearman",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -117,7 +145,15 @@
         "food": 18,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
@@ -162,13 +198,29 @@
       "number": 14,
       "age": "Dark Age",
       "text": "Start making farms as sheep run out",
-      "icon": "Sheep"
+      "icon": "Sheep",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
       "age": "Dark Age",
       "text": "Research Loom",
-      "icon": "Loom"
+      "icon": "Loom",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 16,
@@ -181,7 +233,15 @@
         "food": 11,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
@@ -205,7 +265,21 @@
       "number": 19,
       "age": "Feudal Age",
       "text": "Feudal buildings with 3 straggler vils (Recommend to do market + blacksmith)",
-      "icon": "Wood"
+      "icon": "Wood",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 20,
@@ -224,25 +298,63 @@
       "number": 21,
       "age": "Feudal Age",
       "text": "NOTE: If you can't afford Castle Age, make 1-2 more vils or use the market",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 22,
       "age": "Feudal Age",
       "text": "Research Castle Age (perfect landing time: 15:40)",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 23,
       "age": "Castle Age",
       "text": "Research Double-Bit Axe",
-      "icon": "Double-Bit Axe"
+      "icon": "Double-Bit Axe",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 24,
       "age": "Castle Age",
       "text": "Research Horse Collar",
-      "icon": "Horse Collar"
+      "icon": "Horse Collar",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 14,
+          "name": "Horse Collar",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 25,
@@ -260,7 +372,15 @@
       "number": 27,
       "age": "Castle Age",
       "text": "Research Bow Saw",
-      "icon": "Bow Saw"
+      "icon": "Bow Saw",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 203,
+          "name": "Bow Saw",
+          "count": 1
+        }
+      ]
     }
   ]
 }

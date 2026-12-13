@@ -2,7 +2,7 @@
   "id": "30-romans-5-man-at-arms-rush",
   "name": "Romans 5 Man-at-Arms Rush",
   "sourceUrl": "https://aoebuddy.com/build-orders/30-romans-5-man-at-arms-rush",
-  "extractedAt": "2026-12-10T09:11:00.230733Z",
+  "extractedAt": "2026-12-13T11:25:07.024859Z",
   "author": "DauT",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=aHBhsuLk5Mk",
@@ -63,7 +63,21 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -88,7 +102,21 @@
       "number": 7,
       "age": "Dark Age",
       "text": "1 to make barracks then a house at the front of the base",
-      "icon": "Barracks"
+      "icon": "Barracks",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
@@ -107,7 +135,15 @@
       "number": 9,
       "age": "Dark Age",
       "text": "Research Loom",
-      "icon": "Loom"
+      "icon": "Loom",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -120,7 +156,15 @@
         "food": 13,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
@@ -152,25 +196,57 @@
       "number": 13,
       "age": "Feudal Age",
       "text": "Start making militia, up to 5, then send them out towards opponent",
-      "icon": "Militia"
+      "icon": "Militia",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 74,
+          "name": "Militia",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
       "age": "Feudal Age",
       "text": "NOTE: when hunt under tc runs out, send vils to straggler and start seeding farms until you have 5",
-      "icon": "Farm"
+      "icon": "Farm",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
       "age": "Feudal Age",
       "text": "Research Man-at-Arms",
-      "icon": "Man-at-Arms"
+      "icon": "Man-at-Arms",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 75,
+          "name": "Man-at-Arms",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 16,
       "age": "Feudal Age",
       "text": "Research Double-Bit Axe",
-      "icon": "Double-Bit Axe"
+      "icon": "Double-Bit Axe",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
@@ -182,19 +258,49 @@
       "number": 18,
       "age": "Feudal Age",
       "text": "Make an blacksmith once you have 5 farms",
-      "icon": "Blacksmith"
+      "icon": "Blacksmith",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
       "age": "Feudal Age",
       "text": "Get infantry armor",
-      "icon": "Blacksmith"
+      "icon": "Blacksmith",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 20,
       "age": "Feudal Age",
       "text": "Keep pressuring with scout and maa",
-      "icon": "Scout Cavalry"
+      "icon": "Scout Cavalry",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 21,

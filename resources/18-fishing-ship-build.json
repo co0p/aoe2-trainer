@@ -2,7 +2,7 @@
   "id": "18-fishing-ship-build",
   "name": "Generic 19-pop Hybrid Opening",
   "sourceUrl": "https://aoebuddy.com/build-orders/18-fishing-ship-build",
-  "extractedAt": "2026-12-10T09:10:56.142152Z",
+  "extractedAt": "2026-12-13T11:25:03.154094Z",
   "author": "Survivalist",
   "guideUrl": "https://www.youtube.com/watch?v=5KBobgUFNdw",
   "summary": "Follow the Generic 19-pop Hybrid Opening AoE2 build order across 12 executable steps, with population and resource splits.",
@@ -35,7 +35,15 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 3,
@@ -48,13 +56,35 @@
         "food": 7,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 45,
+          "name": "Dock",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 4,
       "age": "Dark Age",
       "text": "Build the Dock, small-wall the dock villager when possible, and produce Fishing Ships continuously",
-      "icon": "Dock"
+      "icon": "Dock",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 45,
+          "name": "Dock",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -67,7 +97,15 @@
         "food": 11,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 6,
@@ -80,13 +118,35 @@
         "food": 11,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 7,
       "age": "Transition to Feudal",
       "text": "During Loom, send 1 villager across the map toward the opponent’s pond to contest or place a dock",
-      "icon": "Loom"
+      "icon": "Loom",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 45,
+          "name": "Dock",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
@@ -112,25 +172,81 @@
         "food": 0,
         "gold": 4,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 45,
+          "name": "Dock",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
       "age": "Feudal Age",
       "text": "If land aggression is coming, add a Barracks for Spearmen. Otherwise an Archery Range is the natural follow-up because the economy is already on wood and gold",
-      "icon": "Archery Range"
+      "icon": "Archery Range",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 10,
+          "name": "Archery Range",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
       "age": "Feudal Age",
       "text": "Keep spending wood on houses and Fishing Ships; add a Mill before the Market, then use the strong fish economy to click Castle quickly",
-      "icon": "Market"
+      "icon": "Market",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
       "age": "Castle Age",
       "text": "A ranged continuation aims for 8–10 Crossbowmen at the Castle timing; avoid an automatic 3-TC boom because the fish already represents extra economy",
-      "icon": "Crossbowman"
+      "icon": "Crossbowman",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 24,
+          "name": "Crossbowman",
+          "count": 1
+        }
+      ]
     }
   ]
 }

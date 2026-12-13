@@ -2,7 +2,7 @@
   "id": "03-anti-lame-fast-up-dark-age-advanced",
   "name": "Anti-Lame Fast Up Dark Age (Advanced)",
   "sourceUrl": "https://aoebuddy.com/build-orders/03-anti-lame-fast-up-dark-age-advanced",
-  "extractedAt": "2026-12-10T09:10:52.270485Z",
+  "extractedAt": "2026-12-13T11:24:58.950246Z",
   "author": "Hera",
   "signature": true,
   "summary": "Follow the Anti-Lame Fast Up Dark Age (Advanced) AoE2 build order across 14 executable steps, with population and resource splits.",
@@ -86,7 +86,21 @@
         "food": 10,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 7,
@@ -111,7 +125,15 @@
       "number": 9,
       "age": "Dark Age",
       "text": "Add 1 villager to wood or get Loom",
-      "icon": "Loom"
+      "icon": "Loom",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -124,7 +146,15 @@
         "food": 15,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
@@ -137,13 +167,29 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
       "age": "Feudal Age",
       "text": "Only make 2 lumber camps if your woodline is terrible",
-      "icon": "Lumber Camp"
+      "icon": "Lumber Camp",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
@@ -169,7 +215,21 @@
         "food": 5,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     }
   ]
 }

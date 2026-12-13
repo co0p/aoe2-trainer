@@ -2,7 +2,7 @@
   "id": "31-scouts-into-archers",
   "name": "Scouts → Archers",
   "sourceUrl": "https://aoebuddy.com/build-orders/31-scouts-into-archers",
-  "extractedAt": "2026-12-10T09:11:00.847934Z",
+  "extractedAt": "2026-12-13T11:25:07.727131Z",
   "author": "Morley Games",
   "guideUrl": "https://www.youtube.com/watch?v=d565j04Jn6E",
   "summary": "An open-map transition that uses Archers to clear the Spearmen made against your Scouts. This version advances with 18 villagers plus the Scout: 19 total population. Two ranges and eight gold miners are a substantial Feudal commitment.",
@@ -75,7 +75,21 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 6,
@@ -113,7 +127,15 @@
       "number": 9,
       "age": "Dark Age",
       "text": "Research Loom",
-      "icon": "Loom"
+      "icon": "Loom",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -126,7 +148,15 @@
         "food": 16,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
@@ -139,7 +169,15 @@
         "food": 10,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
@@ -165,25 +203,63 @@
         "food": 8,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
       "age": "Feudal Age",
       "text": "Research Double-Bit Axe",
-      "icon": "Double-Bit Axe"
+      "icon": "Double-Bit Axe",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
       "age": "Feudal Age",
       "text": "[Optional] Get Horse Collar",
-      "icon": "Horse Collar"
+      "icon": "Horse Collar",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 14,
+          "name": "Horse Collar",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 16,
       "age": "Feudal Age",
       "text": "Make a stable",
-      "icon": "Stable"
+      "icon": "Stable",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
@@ -195,55 +271,133 @@
       "number": 18,
       "age": "Feudal Age",
       "text": "Make 1 spear minimum, more is optional depending on situation",
-      "icon": "Spearman"
+      "icon": "Spearman",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 93,
+          "name": "Spearman",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
       "age": "Feudal Age",
       "text": "Make scouts",
-      "icon": "Scout Cavalry"
+      "icon": "Scout Cavalry",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 20,
       "age": "Feudal Age",
       "text": "Start making farms as soon as you can afford them, until around 8 farms",
-      "icon": "Farm"
+      "icon": "Farm",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 21,
       "age": "Feudal Age",
       "text": "Send 8 vils from tc to gold and make a mining camp",
-      "icon": "Mining Camp"
+      "icon": "Mining Camp",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 584,
+          "name": "Mining Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 22,
       "age": "Feudal Age",
       "text": "Make 2 ranges as soon as you can afford them",
-      "icon": "Archery Range"
+      "icon": "Archery Range",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 10,
+          "name": "Archery Range",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 23,
       "age": "Feudal Age",
       "text": "Start making archers",
-      "icon": "Archer"
+      "icon": "Archer",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 4,
+          "name": "Archer",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 24,
       "age": "Feudal Age",
       "text": "When berries run out send them to either wood or farms",
-      "icon": "Mill on berries"
+      "icon": "Mill on berries",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 25,
       "age": "Feudal Age",
       "text": "Make a blacksmith and get Fletching",
-      "icon": "Fletching"
+      "icon": "Fletching",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 199,
+          "name": "Fletching",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 26,
       "age": "Feudal Age",
       "text": "Vils from the TC go back to making farms",
-      "icon": "Farm"
+      "icon": "Farm",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     }
   ]
 }

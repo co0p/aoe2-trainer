@@ -2,7 +2,7 @@
   "id": "22-jurchens-fast-castle-fire-lancer-rush",
   "name": "Fast Castle into Fire Lancers",
   "sourceUrl": "https://aoebuddy.com/build-orders/22-jurchens-fast-castle-fire-lancer-rush",
-  "extractedAt": "2026-12-10T09:10:57.513712Z",
+  "extractedAt": "2026-12-13T11:25:04.511718Z",
   "author": "Morley Games",
   "signature": true,
   "guideUrl": "https://www.youtube.com/watch?v=9ZF-vpOUiIE",
@@ -61,7 +61,21 @@
         "food": 8,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -125,7 +139,15 @@
       "number": 10,
       "age": "Dark Age",
       "text": "Research Loom",
-      "icon": "Loom"
+      "icon": "Loom",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
@@ -138,7 +160,15 @@
         "food": 15,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
@@ -156,7 +186,21 @@
       "number": 14,
       "age": "Feudal Age",
       "text": "Take 3 wood villagers and make a market and a blacksmith (2 on market, 1 on blacksmith)",
-      "icon": "Blacksmith"
+      "icon": "Blacksmith",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
@@ -175,7 +219,15 @@
       "number": 16,
       "age": "Feudal Age",
       "text": "Research Castle Age (perfect landing time: 14:00)",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
@@ -194,19 +246,43 @@
         "food": 5,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
       "age": "Castle Age",
       "text": "Make 2 barracks",
-      "icon": "Barracks"
+      "icon": "Barracks",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 20,
       "age": "Castle Age",
       "text": "Get infantry armor",
-      "icon": "Blacksmith"
+      "icon": "Blacksmith",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 21,
@@ -217,13 +293,29 @@
       "number": 22,
       "age": "Castle Age",
       "text": "Make Fire Lancers from both barracks",
-      "icon": "Barracks"
+      "icon": "Barracks",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 23,
       "age": "Castle Age",
       "text": "When you get control of the map, send a villager forward to make a siege workshop close to opponents base",
-      "icon": "Siege Workshop"
+      "icon": "Siege Workshop",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 49,
+          "name": "Siege Workshop",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 24,
@@ -235,13 +327,29 @@
       "number": 25,
       "age": "Castle Age",
       "text": "when berries run out make farms around the TC with them",
-      "icon": "Mill on berries"
+      "icon": "Mill on berries",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 26,
       "age": "Castle Age",
       "text": "Get Squires When you can afford it (buy 100 food from market if needed)",
-      "icon": "Market"
+      "icon": "Market",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        }
+      ]
     }
   ]
 }

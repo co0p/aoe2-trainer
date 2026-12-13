@@ -2,7 +2,7 @@
   "id": "13-fast-castle-light-cav-relic-control",
   "name": "Arena 27+2 Light Cav \u0026 Relic Boom",
   "sourceUrl": "https://aoebuddy.com/build-orders/13-fast-castle-light-cav-relic-control",
-  "extractedAt": "2026-12-10T09:10:54.883925Z",
+  "extractedAt": "2026-12-13T11:25:01.766441Z",
   "author": "Survivalist",
   "guideUrl": "https://www.youtube.com/watch?v=bJKtl1bg50c",
   "summary": "Follow the Arena 27+2 Light Cav \u0026 Relic Boom AoE2 build order across 14 executable steps, with population and resource splits.",
@@ -36,13 +36,35 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 3,
       "age": "Dark Age",
       "text": "Bring both boars under the Town Center and prioritize efficient hunt; start farms whenever hunters cannot fit cleanly",
-      "icon": "Boar"
+      "icon": "Boar",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 4,
@@ -55,7 +77,15 @@
         "food": 16,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -81,14 +111,36 @@
         "food": 16,
         "gold": 2,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 7,
       "age": "Transition to Feudal",
       "text": "At about 60% of the Feudal transition, build a Barracks where the opponent cannot see it; keep scouting relics and return the Scout before the enemy reaches Feudal",
       "icon": "Scout Cavalry",
-      "villagers": 26
+      "villagers": 26,
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
@@ -101,26 +153,88 @@
         "food": 16,
         "gold": 2,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 84,
+          "name": "Market",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
       "age": "Feudal Age",
       "text": "Click Castle Age as soon as the two Feudal buildings finish; research Horse Collar after the click if it would delay the uptime",
       "icon": "Castle Age",
-      "villagers": 28
+      "villagers": 28,
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 14,
+          "name": "Horse Collar",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
       "age": "Transition to Castle",
       "text": "During the Castle transition, add farms according to the plan: more farms sustain more Scouts, fewer farms preserve wood for faster Town Centers",
-      "icon": "Scout Cavalry"
+      "icon": "Scout Cavalry",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
       "age": "Castle Age",
       "text": "Produce about 6 Scouts, upgrade them to Light Cavalry on reaching Castle Age, and use them to watch the gates and stop forward villagers",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
@@ -133,13 +247,41 @@
         "food": 16,
         "gold": 2,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 30,
+          "name": "Monastery",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
       "age": "Castle Age",
       "text": "Add the second and third Town Centers as wood allows, then spend wood continuously on farms and houses while all Town Centers produce",
-      "icon": "Town Center"
+      "icon": "Town Center",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
@@ -152,7 +294,21 @@
         "food": 18,
         "gold": 2,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     }
   ]
 }

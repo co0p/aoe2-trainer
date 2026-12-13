@@ -2,7 +2,7 @@
   "id": "40-scout-rush-fast-castle",
   "name": "3 Scouts → Fast Castle",
   "sourceUrl": "https://aoebuddy.com/build-orders/40-scout-rush-fast-castle",
-  "extractedAt": "2026-12-10T09:11:03.772635Z",
+  "extractedAt": "2026-12-13T11:25:10.801412Z",
   "author": "Sitaux",
   "guideUrl": "https://www.youtube.com/watch?v=jS5gr92wg7Y",
   "summary": "Follow the 3 Scouts → Fast Castle AoE2 build order across 22 executable steps, with population and resource splits.",
@@ -23,7 +23,21 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 2,
@@ -36,7 +50,15 @@
         "food": 6,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 3,
@@ -62,14 +84,30 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
       "age": "Dark Age",
       "text": "At 13 population, take one food villager to build 2 houses, then return it to food",
       "icon": "House",
-      "villagers": 12
+      "villagers": 12,
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 6,
@@ -82,13 +120,29 @@
         "food": 13,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 7,
       "age": "Dark Age",
       "text": "Lure the second boar before the first one runs out so food remains under the Town Center",
-      "icon": "Boar"
+      "icon": "Boar",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
@@ -101,7 +155,21 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 9,
@@ -114,7 +182,15 @@
         "food": 14,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 10,
@@ -127,7 +203,21 @@
         "food": 12,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
@@ -146,19 +236,73 @@
         "food": 12,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 14,
+          "name": "Horse Collar",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
       "age": "Feudal Age",
       "text": "Produce exactly 3 new Scouts, then stop Stable production: the starting Scout makes this a group of 4",
-      "icon": "Scout Cavalry"
+      "icon": "Scout Cavalry",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
       "age": "Feudal Age",
       "text": "Move out as one group, avoid Spearmen and Town Center fire, and use the threat to finish walling your own base",
-      "icon": "Palisade Wall"
+      "icon": "Palisade Wall",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 72,
+          "name": "Palisade Wall",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
@@ -171,13 +315,35 @@
         "food": 16,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 16,
       "age": "Feudal Age",
       "text": "Stabilize at 10–12 farms; do not buy Bloodlines, Forging or additional Scouts before the Castle click",
-      "icon": "Bloodlines"
+      "icon": "Bloodlines",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 435,
+          "name": "Bloodlines",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
@@ -190,7 +356,21 @@
         "food": 16,
         "gold": 5,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 584,
+          "name": "Mining Camp",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 18,
@@ -203,7 +383,21 @@
         "food": 16,
         "gold": 5,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
@@ -216,25 +410,99 @@
         "food": 13,
         "gold": 6,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 20,
       "age": "Feudal Age",
       "text": "Add the second Stable during the transition only if you can still queue a Knight immediately on reaching Castle Age",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 2
+        },
+        {
+          "kind": "unit",
+          "id": 38,
+          "name": "Knight",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 21,
       "age": "Castle Age",
       "text": "On reaching Castle Age, queue the first Knight immediately; add Bloodlines after the first units rather than delaying the initial power spike",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 38,
+          "name": "Knight",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 435,
+          "name": "Bloodlines",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 22,
       "age": "Castle Age",
       "text": "Use the surviving Scouts for vision and surrounds while the Knights raid; add a Town Center only after military production is stable",
-      "icon": "Scout Cavalry"
+      "icon": "Scout Cavalry",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 38,
+          "name": "Knight",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "id": "25-knight-rush-beginner",
   "name": "Fast Castle Knights",
   "sourceUrl": "https://aoebuddy.com/build-orders/25-knight-rush-beginner",
-  "extractedAt": "2026-12-10T09:10:58.858375Z",
+  "extractedAt": "2026-12-13T11:25:05.632038Z",
   "author": "Dragonstar",
   "guideUrl": "https://www.youtube.com/watch?v=J0A2cWxPMLg",
   "summary": "Follow the Fast Castle Knights AoE2 build order across 26 executable steps, with population and resource splits.",
@@ -16,7 +16,15 @@
       "number": 1,
       "age": "Dark Age",
       "text": "Make 2 houses to start",
-      "icon": "House"
+      "icon": "House",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 2,
@@ -48,7 +56,15 @@
       "number": 4,
       "age": "Dark Age",
       "text": "[Optional] Get Loom before luring boar if you need it",
-      "icon": "Boar"
+      "icon": "Boar",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -74,7 +90,21 @@
         "food": 8,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 7,
@@ -132,7 +162,15 @@
       "number": 11,
       "age": "Dark Age",
       "text": "Make a house",
-      "icon": "House"
+      "icon": "House",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
@@ -151,7 +189,15 @@
       "number": 13,
       "age": "Dark Age",
       "text": "Get Loom if you didn't get it earlier",
-      "icon": "Loom"
+      "icon": "Loom",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
@@ -164,31 +210,83 @@
         "food": 14,
         "gold": 3,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
       "age": "Feudal Age",
       "text": "Make a barracks and a house",
-      "icon": "Barracks"
+      "icon": "Barracks",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 16,
       "age": "Feudal Age",
       "text": "[Optional] Wall up your base slightly to defend yourself if you need to",
-      "icon": "Palisade Wall"
+      "icon": "Palisade Wall",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 72,
+          "name": "Palisade Wall",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
       "age": "Feudal Age",
       "text": "When food runs our under tc make a few farms and send the rest to wood",
-      "icon": "Farm"
+      "icon": "Farm",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 18,
       "age": "Feudal Age",
       "text": "Build a Stable and Blacksmith with 2 villagers",
-      "icon": "Stable"
+      "icon": "Stable",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 18,
+          "name": "Blacksmith",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
@@ -207,19 +305,73 @@
       "number": 20,
       "age": "Feudal Age",
       "text": "Research Castle Age (perfect landing time: 16:05)",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 21,
       "age": "Feudal Age",
       "text": "During the Castle transition, research Double-Bit Axe and Horse Collar, reach 8 farms and add the second Stable",
-      "icon": "Double-Bit Axe"
+      "icon": "Double-Bit Axe",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 14,
+          "name": "Horse Collar",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 2
+        }
+      ]
     },
     {
       "number": 22,
       "age": "Castle Age",
       "text": "On reaching Castle Age, make Knights from both Stables and research Scale Barding Armor when the opponent can fight back",
-      "icon": "Castle Age"
+      "icon": "Castle Age",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 102,
+          "name": "Castle Age",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 38,
+          "name": "Knight",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 23,
@@ -232,25 +384,99 @@
         "food": 14,
         "gold": 6,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 24,
       "age": "Castle Age",
       "text": "After the first 6–10 Knights, add a second Town Center on wood and preserve the army for raids and ally support",
-      "icon": "Knight"
+      "icon": "Knight",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 38,
+          "name": "Knight",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 2
+        }
+      ]
     },
     {
       "number": 25,
       "age": "Castle Age",
       "text": "Add the third Town Center and build toward 25 farms before sustaining 3 Town Centers and both Stables continuously",
-      "icon": "Stable"
+      "icon": "Stable",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 71,
+          "name": "Town Center",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 26,
       "age": "Castle Age",
       "text": "Once the farm economy is stable, resume constant Knight production and add Bloodlines, attack and armor upgrades according to the fights",
-      "icon": "Bloodlines"
+      "icon": "Bloodlines",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 50,
+          "name": "Farm",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 86,
+          "name": "Stable",
+          "count": 1
+        },
+        {
+          "kind": "unit",
+          "id": 38,
+          "name": "Knight",
+          "count": 1
+        },
+        {
+          "kind": "technology",
+          "id": 435,
+          "name": "Bloodlines",
+          "count": 1
+        }
+      ]
     }
   ]
 }

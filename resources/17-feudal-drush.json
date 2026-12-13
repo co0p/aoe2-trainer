@@ -2,7 +2,7 @@
   "id": "17-feudal-drush",
   "name": "Feudal Drush",
   "sourceUrl": "https://aoebuddy.com/build-orders/17-feudal-drush",
-  "extractedAt": "2026-12-10T09:10:55.792258Z",
+  "extractedAt": "2026-12-13T11:25:02.770738Z",
   "author": "Hera",
   "summary": "Follow the Feudal Drush AoE2 build order across 21 executable steps, with population and resource splits.",
   "target": {
@@ -59,7 +59,15 @@
         "food": 8,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 5,
@@ -84,7 +92,21 @@
       "number": 7,
       "age": "Dark Age",
       "text": "1 vil to make a barracks in the front of our base and a house next to it",
-      "icon": "Barracks"
+      "icon": "Barracks",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 12,
+          "name": "Barracks",
+          "count": 1
+        },
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 8,
@@ -116,7 +138,15 @@
       "number": 10,
       "age": "Dark Age",
       "text": "Research Loom",
-      "icon": "Loom"
+      "icon": "Loom",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 22,
+          "name": "Loom",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 11,
@@ -129,19 +159,43 @@
         "food": 13,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 101,
+          "name": "Feudal Age",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 12,
       "age": "Feudal Age",
       "text": "Make sure you find where your opponent is asap with your scout",
-      "icon": "Scout Cavalry"
+      "icon": "Scout Cavalry",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 448,
+          "name": "Scout Cavalry",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 13,
       "age": "Feudal Age",
       "text": "Make 2 militia right away then send them to your opponent's base",
-      "icon": "Militia"
+      "icon": "Militia",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 74,
+          "name": "Militia",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 14,
@@ -154,7 +208,15 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 562,
+          "name": "Lumber Camp",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 15,
@@ -167,13 +229,29 @@
         "food": 9,
         "gold": 0,
         "stone": 0
-      }
+      },
+      "signals": [
+        {
+          "kind": "building",
+          "id": 68,
+          "name": "Mill",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 16,
       "age": "Feudal Age",
       "text": "Use your Feudal scout and militia to harass opponent and pick off villagers",
-      "icon": "Militia"
+      "icon": "Militia",
+      "signals": [
+        {
+          "kind": "unit",
+          "id": 74,
+          "name": "Militia",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 17,
@@ -184,13 +262,29 @@
       "number": 18,
       "age": "Feudal Age",
       "text": "Research Double-Bit Axe",
-      "icon": "Double-Bit Axe"
+      "icon": "Double-Bit Axe",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 202,
+          "name": "Double-Bit Axe",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 19,
       "age": "Feudal Age",
       "text": "[Optional] Get Horse Collar",
-      "icon": "Horse Collar"
+      "icon": "Horse Collar",
+      "signals": [
+        {
+          "kind": "technology",
+          "id": 14,
+          "name": "Horse Collar",
+          "count": 1
+        }
+      ]
     },
     {
       "number": 20,
@@ -201,7 +295,15 @@
       "number": 21,
       "age": "Feudal Age",
       "text": "Start to slowly wall up your base with 1-2 villagers using houses and walls",
-      "icon": "Villager"
+      "icon": "Villager",
+      "signals": [
+        {
+          "kind": "building",
+          "id": 70,
+          "name": "House",
+          "count": 1
+        }
+      ]
     }
   ]
 }
