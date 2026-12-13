@@ -28,4 +28,6 @@ type State struct {
 	Researched map[int]bool
 	// Buildings counts the alive buildings of each tracked object ID.
 	Buildings map[int]int
+	// Units counts the alive military units of each tracked object ID.
+	Units map[int]int
 }

@@ -88,6 +88,7 @@ examples:
 
 	// Status messages
 	msgBuildOrderStarted    = "build order started: %s\n"
+	msgTelemetryVersion     = "telemetry version: %d\n"
 	msgBuildOrderStopped    = "\nbuild order stopped"
 	msgGameInstall          = "game install: %s\n"
 	msgProfile              = "profile:      %s\n"
@@ -168,6 +169,7 @@ func trainCmd(path string) {
 		fmt.Fprint(os.Stdout, msgBuildOrderStopped)
 		return
 	}
+	fmt.Fprintf(os.Stdout, msgTelemetryVersion, xsdata.Version)
 	fmt.Fprintf(os.Stdout, msgBuildOrderStarted, order.Name)
 
 	reader := xsdata.NewReader(path)

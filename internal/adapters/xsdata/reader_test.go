@@ -2,9 +2,15 @@ package xsdata
 
 import (
 	"encoding/binary"
+	"fmt"
+	"os"
+	"regexp"
+	"strconv"
+	"strings"
 	"testing"
 
 	"github.com/co0p/aoe2-trainer/internal/domain/gamestate"
+	"github.com/co0p/aoe2-trainer/internal/domain/signal"
 )
 
 func TestParseReturnsLatestCompleteSnapshot(t *testing.T) {
@@ -12,15 +18,15 @@ func TestParseReturnsLatestCompleteSnapshot(t *testing.T) {
 		Resources: gamestate.Resources{Wood: 100, Food: 200, Gold: 50, Stone: 10},
 		Villagers: gamestate.Villagers{Wood: 8, Food: 5, Gold: 2, Stone: 1, Total: 16, Idle: 0},
 		Age:       "Dark Age",
-	}, 0, 0, nil)
+	}, 0, 0, nil, nil)
 	second := encodeRecord(2, 75, gamestate.State{
 		Resources: gamestate.Resources{Wood: 123, Food: 456, Gold: 78, Stone: 9},
 		Villagers: gamestate.Villagers{Wood: 10, Food: 6, Gold: 3, Stone: 1, Total: 20, Idle: 1},
 		Age:       "Feudal Age",
-	}, 1, 0, nil)
+	}, 1, 0, nil, nil)
 
 	// A partial trailing record must be ignored instead of failing the read.
-	data := append(append(first, second...), encodeRecord(3, 76, gamestate.State{}, 1, 0, nil)[:12]...)
+	data := append(append(first, second...), encodeRecord(3, 76, gamestate.State{}, 1, 0, nil, nil)[:12]...)
 
 	got, err := Parse(data)
 	if err != nil {
@@ -46,7 +52,7 @@ func TestParseReadsResearchedTechsAndBuildings(t *testing.T) {
 	// index 1 of the building list, and Town Center (71) is at index 7.
 	techBits := 1<<1 | 1<<5
 	buildings := map[int]int{1: 2, 7: 1}
-	data := encodeRecord(1, 60, gamestate.State{}, 0, techBits, buildings)
+	data := encodeRecord(1, 60, gamestate.State{}, 0, techBits, buildings, nil)
 
 	got, err := Parse(data)
 	if err != nil {
@@ -67,8 +73,26 @@ func TestParseReadsResearchedTechsAndBuildings(t *testing.T) {
 	}
 }
 
+func TestParseReadsMilitaryUnits(t *testing.T) {
+	// Index 5 of the unit list is Knight (38).
+	units := map[int]int{5: 3}
+	data := encodeRecord(1, 60, gamestate.State{}, 0, 0, nil, units)
+
+	got, err := Parse(data)
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	if got.State.Units[38] != 3 {
+		t.Errorf("units = %v, want Knight 3", got.State.Units)
+	}
+	if got.State.Units[448] != 0 {
+		t.Errorf("Scout Cavalry = %d, want 0", got.State.Units[448])
+	}
+}
+
 func TestParseRejectsVersionOne(t *testing.T) {
-	data := encodeRecord(1, 10, gamestate.State{}, 0, 0, nil)
+	data := encodeRecord(1, 10, gamestate.State{}, 0, 0, nil, nil)
 	binary.LittleEndian.PutUint32(data[4:], 1)
 
 	if _, err := Parse(data); err == nil {
@@ -76,8 +100,17 @@ func TestParseRejectsVersionOne(t *testing.T) {
 	}
 }
 
+func TestParseRejectsVersionTwo(t *testing.T) {
+	data := encodeRecord(1, 10, gamestate.State{}, 0, 0, nil, nil)
+	binary.LittleEndian.PutUint32(data[4:], 2)
+
+	if _, err := Parse(data); err == nil {
+		t.Fatal("expected an error for a version 2 record")
+	}
+}
+
 func TestParseRejectsCorruptChecksum(t *testing.T) {
-	record := encodeRecord(1, 10, gamestate.State{}, 0, 0, nil)
+	record := encodeRecord(1, 10, gamestate.State{}, 0, 0, nil, nil)
 	record[len(record)-1] ^= 0xff
 
 	if _, err := Parse(record); err == nil {
@@ -114,9 +147,9 @@ func TestReadFile(t *testing.T) {
 	}
 }
 
-// encodeRecord writes one version 2 record. buildings maps a building index
-// to its count.
-func encodeRecord(sequence, gameTime int, state gamestate.State, age, techBits int, buildings map[int]int) []byte {
+// encodeRecord writes one version 3 record. buildings and units map an index
+// in their telemetry list to a count.
+func encodeRecord(sequence, gameTime int, state gamestate.State, age, techBits int, buildings, units map[int]int) []byte {
 	fields := []int32{
 		snapshotMagic,
 		snapshotVersion,
@@ -138,6 +171,9 @@ func encodeRecord(sequence, gameTime int, state gamestate.State, age, techBits i
 	for i := range telemetryBuildings {
 		fields = append(fields, int32(buildings[i]))
 	}
+	for i := range telemetryUnits {
+		fields = append(fields, int32(units[i]))
+	}
 
 	var check int32
 	for _, value := range fields[2:] {
@@ -150,4 +186,46 @@ func encodeRecord(sequence, gameTime int, state gamestate.State, age, techBits i
 		binary.LittleEndian.PutUint32(data[i*4:], uint32(value))
 	}
 	return data
+}
+
+func TestVersionMatchesXSScript(t *testing.T) {
+	script, err := os.ReadFile("../../../resources/xs/xsdata.xs")
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	match := regexp.MustCompile(`const int XSD_VERSION = (\d+);`).FindSubmatch(script)
+	if match == nil {
+		t.Fatal("XSD_VERSION not found in xsdata.xs")
+	}
+	if got := string(match[1]); got != strconv.Itoa(Version) {
+		t.Fatalf("XSD_VERSION = %s, want %d", got, Version)
+	}
+
+	chat := fmt.Sprintf(`"xsdata: writing snapshots, version %d"`, Version)
+	if !strings.Contains(string(script), chat) {
+		t.Fatalf("xsdata.xs does not write %s to the game chat", chat)
+	}
+}
+
+func TestXSScriptDefinesEveryCatalogID(t *testing.T) {
+	script, err := os.ReadFile("../../../resources/xs/xsdata.xs")
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	defined := make(map[int]bool)
+	for _, match := range regexp.MustCompile(`const int XSD_\w+ = (\d+);`).FindAllSubmatch(script, -1) {
+		id, err := strconv.Atoi(string(match[1]))
+		if err != nil {
+			t.Fatal(err)
+		}
+		defined[id] = true
+	}
+
+	for _, entry := range signal.Default().Entries() {
+		if !defined[entry.ID] {
+			t.Errorf("%s %q (%d) is in the catalog but not defined in xsdata.xs", entry.Kind, entry.Name, entry.ID)
+		}
+	}
 }

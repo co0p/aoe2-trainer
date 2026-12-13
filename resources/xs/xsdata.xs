@@ -10,14 +10,15 @@
 //	wood, food, gold, stone,
 //	woodVillagers, foodVillagers, goldVillagers, stoneVillagers,
 //	totalVillagers, idleVillagers, age, techBits,
-//	one count per building in xsdataBuildings order, check
+//	one count per building in xsdataBuildings order,
+//	one count per military unit in xsdataUnits order, check
 //
 // techBits sets bit i when xsdataTechs[i] is done. check is the sum of every
-// field from sequence to the building counts. It is written last so a partial
+// field from sequence to the unit counts. It is written last so a partial
 // write is rejected by internal/adapters/xsdata, which keeps the same orders.
 
 const int XSD_MAGIC = 481851953;
-const int XSD_VERSION = 2;
+const int XSD_VERSION = 3;
 
 // Player resource IDs.
 const int XSD_FOOD = 0;
@@ -74,6 +75,21 @@ const int XSD_MONASTERY = 30;
 const int XSD_DOCK = 45;
 const int XSD_LUMBER_CAMP = 562;
 const int XSD_MINING_CAMP = 584;
+
+// Tracked military units, in record order. Each is an object ID.
+const int XSD_ARCHER = 4;
+const int XSD_CAVALRY_ARCHER = 39;
+const int XSD_CROSSBOWMAN = 24;
+const int XSD_HAND_CANNONEER = 5;
+const int XSD_BATTERING_RAM = 35;
+const int XSD_KNIGHT = 38;
+const int XSD_MAN_AT_ARMS = 75;
+const int XSD_MILITIA = 74;
+const int XSD_SCORPION = 279;
+const int XSD_SCOUT_CAVALRY = 448;
+const int XSD_SKIRMISHER = 7;
+const int XSD_SPEARMAN = 93;
+const int XSD_ORGAN_GUN = 1001;
 
 int xsdataSequence = 0;
 int xsdataVillagers = -1;
@@ -184,9 +200,25 @@ void xsdataWriteSnapshot()
 
     int buildingSum = archeryRange + barracks + blacksmith + farm + siegeWorkshop + mill + house + townCenter + palisadeWall + watchTower + castle + market + stable + monastery + dock + lumberCamp + miningCamp;
 
+    int archer = xsGetObjectCount(player, XSD_ARCHER);
+    int cavalryArcher = xsGetObjectCount(player, XSD_CAVALRY_ARCHER);
+    int crossbowman = xsGetObjectCount(player, XSD_CROSSBOWMAN);
+    int handCannoneer = xsGetObjectCount(player, XSD_HAND_CANNONEER);
+    int batteringRam = xsGetObjectCount(player, XSD_BATTERING_RAM);
+    int knight = xsGetObjectCount(player, XSD_KNIGHT);
+    int manAtArms = xsGetObjectCount(player, XSD_MAN_AT_ARMS);
+    int militia = xsGetObjectCount(player, XSD_MILITIA);
+    int scorpion = xsGetObjectCount(player, XSD_SCORPION);
+    int scoutCavalry = xsGetObjectCount(player, XSD_SCOUT_CAVALRY);
+    int skirmisher = xsGetObjectCount(player, XSD_SKIRMISHER);
+    int spearman = xsGetObjectCount(player, XSD_SPEARMAN);
+    int organGun = xsGetObjectCount(player, XSD_ORGAN_GUN);
+
+    int unitSum = archer + cavalryArcher + crossbowman + handCannoneer + batteringRam + knight + manAtArms + militia + scorpion + scoutCavalry + skirmisher + spearman + organGun;
+
     int gameTime = xsGetGameTime();
     int sequence = xsdataSequence;
-    int check = sequence + gameTime + wood + food + gold + stone + onWood + onFood + onGold + onStone + total + idle + age + techBits + buildingSum;
+    int check = sequence + gameTime + wood + food + gold + stone + onWood + onFood + onGold + onStone + total + idle + age + techBits + buildingSum + unitSum;
 
     // Overwrite instead of append: the file always holds one complete snapshot,
     // which keeps it far below the 1 MB limit and avoids a partial record in the
@@ -235,6 +267,19 @@ void xsdataWriteSnapshot()
     xsWriteInt(dock);
     xsWriteInt(lumberCamp);
     xsWriteInt(miningCamp);
+    xsWriteInt(archer);
+    xsWriteInt(cavalryArcher);
+    xsWriteInt(crossbowman);
+    xsWriteInt(handCannoneer);
+    xsWriteInt(batteringRam);
+    xsWriteInt(knight);
+    xsWriteInt(manAtArms);
+    xsWriteInt(militia);
+    xsWriteInt(scorpion);
+    xsWriteInt(scoutCavalry);
+    xsWriteInt(skirmisher);
+    xsWriteInt(spearman);
+    xsWriteInt(organGun);
     xsWriteInt(check);
 
     xsCloseFile();
@@ -243,7 +288,7 @@ void xsdataWriteSnapshot()
     if (xsdataWroteOnce == 0)
     {
         xsdataWroteOnce = 1;
-        xsChatData("xsdata: writing snapshots", 0);
+        xsChatData("xsdata: writing snapshots, version 3", 0);
     }
 }
 

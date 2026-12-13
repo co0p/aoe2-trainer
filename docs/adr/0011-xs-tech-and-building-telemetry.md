@@ -1,6 +1,7 @@
 # 0011 — XS telemetry for techs and buildings
 
 - Amends: 0007
+- Amended by: 0019
 - Date: 2026-12-10
 
 ## Context

@@ -7,28 +7,38 @@ import (
 	"os"
 
 	"github.com/co0p/aoe2-trainer/internal/domain/gamestate"
+	"github.com/co0p/aoe2-trainer/internal/domain/signal"
 )
 
-// telemetryTechs are the tech IDs in bit order: bit i of techBits reports
-// telemetryTechs[i]. The XS script uses the same order.
-var telemetryTechs = [...]int{14, 22, 101, 102, 103, 199, 200, 203, 202, 435, 213}
-
-// telemetryBuildings are the building object IDs in record order. The XS
-// script writes one count for each, in this order.
-var telemetryBuildings = [...]int{10, 12, 18, 50, 49, 68, 70, 71, 72, 79, 82, 84, 86, 30, 45, 562, 584}
+// The telemetry order comes from the signal catalog. Bit i of techBits reports
+// telemetryTechs[i]; each building and unit count is written in the order of
+// its list. The XS script uses the same order.
+var (
+	telemetryTechs     = signal.Default().IDs(signal.Technology)
+	telemetryBuildings = signal.Default().IDs(signal.Building)
+	telemetryUnits     = signal.Default().IDs(signal.Unit)
+)
 
 const (
 	// snapshotMagic identifies an xsdata record. In the XS script the same
 	// value is written as a decimal literal.
 	snapshotMagic   = 481851953
-	snapshotVersion = 2
+	snapshotVersion = 3
 
-	headerFields   = 15
+	headerFields = 15
+)
+
+var (
 	techBitsField  = headerFields
 	buildingsField = headerFields + 1
-	recordFields   = buildingsField + len(telemetryBuildings) + 1
+	unitsField     = buildingsField + len(telemetryBuildings)
+	recordFields   = unitsField + len(telemetryUnits) + 1
 	recordSize     = recordFields * 4
 )
+
+// Version is the snapshot record version this reader accepts. It matches
+// XSD_VERSION in resources/xs/xsdata.xs.
+const Version = snapshotVersion
 
 var ages = [...]string{"Dark Age", "Feudal Age", "Castle Age", "Imperial Age"}
 
@@ -86,7 +96,7 @@ func Parse(data []byte) (Snapshot, error) {
 }
 
 func parseRecord(data []byte) (Snapshot, bool) {
-	var fields [recordFields]int32
+	fields := make([]int32, recordFields)
 	for i := range fields {
 		fields[i] = int32(binary.LittleEndian.Uint32(data[i*4:]))
 	}
@@ -113,6 +123,10 @@ func parseRecord(data []byte) (Snapshot, bool) {
 	for i, id := range telemetryBuildings {
 		buildings[id] = int(fields[buildingsField+i])
 	}
+	units := make(map[int]int, len(telemetryUnits))
+	for i, id := range telemetryUnits {
+		units[id] = int(fields[unitsField+i])
+	}
 
 	return Snapshot{
 		Sequence: int(fields[2]),
@@ -135,6 +149,7 @@ func parseRecord(data []byte) (Snapshot, bool) {
 			Age:        ageName(fields[14]),
 			Researched: researched,
 			Buildings:  buildings,
+			Units:      units,
 		},
 	}, true
 }
