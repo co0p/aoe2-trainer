@@ -12,10 +12,11 @@ Plain paths, in order. Records marked superseded are kept as history.
 - `0008-embedded-resources.md` — Embedded resources. Amended by 0009.
 - `0009-embedded-build-orders.md` — Embedded build orders. Amends 0008.
 - `0010-step-text-strip.md` — Step text in the action strip. Amends 0004.
-- `0011-xs-tech-and-building-telemetry.md` — XS telemetry for techs and buildings. Amends 0007. Amended by 0019.
+- `0011-xs-tech-and-building-telemetry.md` — XS telemetry for techs and buildings. Amends 0007. Amended by 0019, 0020.
 - `0012-` — (reserved)
 - `0013-build-process-and-distribution.md` — Build process and release workflow.
 - `0014-extensible-map-support.md` — Multi-map support via prepare-map command.
 - `0015-use-cases-and-cli-targets.md` — Use cases separated into their own packages.
 - `0016-string-constants-for-long-text.md` — Long text as constants for readability.
 - `0019-xs-military-unit-telemetry.md` — XS telemetry for military units. Amends 0011.
+- `0020-signal-driven-progression.md` — Step progression on telemetry signals. Amends 0007, 0011.
