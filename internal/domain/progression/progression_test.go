@@ -69,6 +69,26 @@ func TestTrackerSkipsStepsWithoutVillagers(t *testing.T) {
 	}
 }
 
+func TestTrackerDoesNotJumpToLastStepWhenTargetsAreMet(t *testing.T) {
+	steps := []buildorder.Step{
+		{Number: 1, Villagers: villagers(6)},
+		{Number: 2, Villagers: villagers(20)},
+		{Number: 3, Villagers: villagers(20)},
+		{Number: 4},
+		{Number: 5},
+	}
+
+	tracker := New(steps)
+	tracker.Update(20)
+
+	if got := tracker.Current().Number; got != 4 {
+		t.Fatalf("step after 20 villagers = %d, want 4", got)
+	}
+	if tracker.AtLast() {
+		t.Fatal("AtLast() = true after 20 villagers, want the steps without targets to run first")
+	}
+}
+
 func TestTrackerPrevious(t *testing.T) {
 	steps := []buildorder.Step{
 		{Number: 1, Villagers: villagers(6)},

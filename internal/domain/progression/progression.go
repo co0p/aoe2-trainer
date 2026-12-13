@@ -65,7 +65,7 @@ func (t *Tracker) Update(totalVillagers int) bool {
 		return false
 	}
 
-	next := selectStep(t.steps, totalVillagers)
+	next := selectStep(t.steps, t.index, totalVillagers)
 	if next > t.index {
 		t.index = next
 		t.stepStartTime = time.Now()
@@ -83,9 +83,17 @@ func (t *Tracker) Update(totalVillagers int) bool {
 	return false
 }
 
-func selectStep(steps []buildorder.Step, totalVillagers int) int {
+// selectStep returns the first step whose target is above the total. When every
+// target is met, it returns the first step without a target from index from
+// onwards, so those steps advance on their timers instead of jumping to the end.
+func selectStep(steps []buildorder.Step, from, totalVillagers int) int {
 	for i, step := range steps {
 		if step.Villagers != nil && *step.Villagers > totalVillagers {
+			return i
+		}
+	}
+	for i := from; i < len(steps); i++ {
+		if steps[i].Villagers == nil {
 			return i
 		}
 	}
