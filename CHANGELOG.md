@@ -1,6 +1,6 @@
 # Releases
 
-## 0.2.0
+## 0.1.4
 
 - Overlay shows how many more villagers each resource needs, as a green +x
 - Overlay shows the icons of the technologies, buildings and units a step needs
