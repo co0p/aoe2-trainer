@@ -65,6 +65,7 @@ jobs:
         env:
           GOOS: ${{ matrix.goos }}
           GOARCH: ${{ matrix.goarch }}
+          CGO_ENABLED: 1
         run: go build -o dist/aoe2-trainer${{ matrix.artifact_suffix }} ./cmd/aoe2-trainer
 
       - name: Build xs-lint
