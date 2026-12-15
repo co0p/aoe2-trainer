@@ -61,7 +61,7 @@ See individual test files for details: `*_integration_test.go` in adapter packag
 ## Placement
 
 - Tests live next to the package they test, in `_test.go` files.
-- Unit tests in `*_test.go`; integration tests in `*_integration_test.go` (guarded by `// +build integration`).
+- Unit tests in `*_test.go`; integration tests in `*_integration_test.go` (guarded by `//go:build integration`).
 - Test the public behaviour of a package, not its internals, unless the test is in the same package and needs unexported helpers.
 - Parser and extractor tests use local fixtures. Unit tests must not call the network.
 - Integration tests that need the game live in adapter packages and use the `integration` build tag.
@@ -81,4 +81,4 @@ See individual test files for details: `*_integration_test.go` in adapter packag
 
 Prefer table-driven tests for input/output cases. A bug fix gets a regression test that fails before the fix.
 
-See [docs/TESTING_QUICK_START.md](TESTING_QUICK_START.md) for a quick reference of commands.
+The commands above are the quick reference.

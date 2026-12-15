@@ -118,7 +118,7 @@ The trainer never modifies the game — it only reads the telemetry file and dis
 - **Live villager tracking** via XS telemetry script
 - **Step signals**: steps advance when the game reports the buildings, technologies and units they name
 - **Sound cues** for each finished step and for the completed build order
-- **Multi-platform**: works on macOS, Linux, and Windows
+- **Multi-platform builds**: macOS, Linux, and Windows; the overlay runs on macOS
 - **No game modifications**: the trainer reads game state without changing it
 - **Single binary**: no dependencies or external files after installation
 
@@ -189,17 +189,20 @@ make build
 
 ```sh
 make build              # Compile every app to bin/
+make build-cross        # Build the release apps for darwin and windows into dist/
 make extract-build-orders  # Re-extract all build orders from their source pages
-go test ./...           # Run all unit tests
+make test               # Run unit tests on this platform
+make test-cross         # Check the build for the other platforms
 go vet ./...            # Check for suspicious constructs
 make lint-xs            # Validate XS telemetry scripts
-make release VERSION=0.2.0  # Create a release tag and push (CI builds binaries)
+make release VERSION=<version>  # Create a release tag and push (CI builds binaries)
 ```
 
 ### Project Structure
 
 - **cmd/** — Command-line apps
   - `aoe2-trainer/` — Main app with subcommands: train, install, dump
+  - `build-order-extract/` — Fetches build orders from AoEbuddy pages
   - `xs-lint/` — Validates XS scripts
 
 - **internal/** — Packages that implement the trainer
@@ -208,7 +211,7 @@ make release VERSION=0.2.0  # Create a release tag and push (CI builds binaries)
   - `domain/` — Core business logic (build orders, game state, step tracking)
 
 - **resources/** — Embedded data
-  - `build-orders/` — 39 JSON files from professional players
+  - `*.json` — 39 build order files from professional players
   - `icons/` — Step icons (PNG)
   - `xs/` — XS telemetry script
 
@@ -246,7 +249,7 @@ go test -tags integration -run '^$' ./...
 go test -tags integration ./...
 ```
 
-See [docs/integration-tests.md](docs/integration-tests.md) for details on running and writing integration tests.
+See [docs/testing.md](docs/testing.md) for details on running and writing integration tests.
 
 ### Adding Build Orders
 
@@ -264,7 +267,7 @@ Releases are automated via GitHub Actions:
 
 1. Update any dependencies: `go get -u ./...`
 2. Run all tests: `go test ./...`
-3. Create a release tag and push: `make release VERSION=0.1.0`
+3. Create a release tag and push: `make release VERSION=<version>`
 4. GitHub Actions builds for all platforms and publishes artifacts
 
 See [docs/adr/0013-build-process-and-distribution.md](docs/adr/0013-build-process-and-distribution.md) for details.

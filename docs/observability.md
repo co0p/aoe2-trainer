@@ -15,20 +15,10 @@ went wrong. Messages must be useful without reading the source.
 
 ## Status updates
 
-Tell the user where the process is at each meaningful transition:
-
-- selecting and loading the build order
-- waiting for the telemetry data file
-- build order started
-- waiting for the game window
-- opening the hint overlay
-- tracking the telemetry data
-- the current step when it changes
-- build order complete
-- build order stopped
-
-A status line describes what the trainer is doing now, not what it might do
-later. Keep it short and use the terms from docs/glossary.md.
+Report each meaningful transition, such as loading the build order, waiting for
+telemetry, opening the overlay, a step change, completion, or stop. A status
+line describes what the trainer is doing now, not what it might do later. Keep
+it short and use the terms from docs/glossary.md.
 
 ## Polling
 

@@ -50,9 +50,15 @@ jobs:
         run: go vet ./...
 
       - name: Build and validate XS
+        if: runner.os != 'Windows'
         run: make lint-xs
 
+      - name: Build and validate XS
+        if: runner.os == 'Windows'
+        run: go run ./cmd/xs-lint resources/xs/xsdata.xs
+
       - name: Create dist directory
+        shell: bash
         run: mkdir -p dist
 
       - name: Build aoe2-trainer
@@ -68,6 +74,7 @@ jobs:
         run: go build -o dist/xs-lint${{ matrix.artifact_suffix }} ./cmd/xs-lint
 
       - name: Copy README to dist
+        shell: bash
         run: cp README.md dist/
 
       - name: Create archive (Linux/macOS)

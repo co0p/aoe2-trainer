@@ -164,49 +164,16 @@ int big = 1234567890;       // ERROR: 10 digits
 
 ## XS Linting
 
-The `cmd/xs-lint` tool provides validation of XS scripts using a proper lexer and parser:
+`cmd/xs-lint` validates XS scripts with a lexer and a recursive-descent parser.
 
 ```bash
 ./bin/xs-lint script.xs
 ```
 
-**Architecture:**
-
-The linter consists of three components:
-
-1. **Lexer** (`lexer.go`): Tokenizes XS source code using Go's `text/scanner`. It handles:
-   - Keywords (int, void, bool, etc.)
-   - Identifiers and numbers
-   - Operators (==, &&, <<, etc.)
-   - Comments (single-line `//` and multi-line `/* */`)
-   - Strings
-   - Punctuation
-
-2. **Parser** (`parser.go`): A recursive descent parser that validates:
-   - Function declarations and bodies
-   - Return statements require parentheses: `return (value);`
-   - Block structure (matching braces)
-   - Basic statement forms
-
-3. **Main** (`main.go`): Entry point that lexes, parses, and reports errors.
-
-**What it catches:**
-
-- Invalid tokens or malformed input
-- Unterminated strings or comments
-- Unbalanced braces
-- Return statements without parentheses
-- Missing semicolons on certain statements
-
-**Limitations:**
-
-The parser is intentionally simplified to avoid complexity and infinite loops. It does not validate:
-- Full expression structure
-- Type checking
-- Function parameter types
-- Variable initialization
-
-The game's XS parser is the ultimate authority for correctness.
+It catches malformed tokens, unterminated strings and comments, unbalanced
+braces, return statements without parentheses, and missing semicolons. It does
+not check expressions, types, parameter types, or variable initialisation. The
+game's XS parser is the ultimate authority for correctness.
 
 ## References
 

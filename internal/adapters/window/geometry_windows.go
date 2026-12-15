@@ -11,9 +11,9 @@ import (
 var (
 	kernel32          = syscall.NewLazyDLL("kernel32.dll")
 	user32            = syscall.NewLazyDLL("user32.dll")
-	procFindWindowW   = user32.NewLazyProc("FindWindowW")
-	procGetWindowRect = user32.NewLazyProc("GetWindowRect")
-	procGetForeground = user32.NewLazyProc("GetForegroundWindow")
+	procFindWindowW   = user32.NewProc("FindWindowW")
+	procGetWindowRect = user32.NewProc("GetWindowRect")
+	procGetForeground = user32.NewProc("GetForegroundWindow")
 )
 
 type rect struct {

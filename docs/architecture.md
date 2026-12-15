@@ -10,9 +10,9 @@ The architecture follows domain-driven design with three layers:
 - **train, install, dump commands** — Parse arguments and route to use cases
 
 ### Application Layer (Use Cases)
-- **train use case** (`session.Run`) — Runs a build order training session with real-time overlay
-- **install use case** (`install.InstallMod`) — Installs the telemetry mod into the game
-- **dump use case** (`dump.DumpSnapshot`) — Prints the latest game state snapshot to stdout
+- **train use case** — Runs a build order training session with the live overlay
+- **install use case** — Installs the telemetry mod into the game
+- **dump use case** — Prints the latest game state snapshot
 
 ### Domain Layer
 - **Build Order** — Immutable playbook defining steps, triggers, and progression
@@ -21,13 +21,13 @@ The architecture follows domain-driven design with three layers:
 - **Signal Catalog** — The technologies, buildings and units the telemetry reports, and the signals a step can wait for
 
 ### Adapter Layer
-- **Window Geometry** — Detects the game window dimensions using platform-specific APIs (ScreenCaptureKit on macOS, X11 on Linux, Windows API on Windows)
-- **XS Telemetry Reader** — Reads and parses XS telemetry snapshots from `.xsdat` files
-- **Hint Renderer** — Draws the current step and next moves as a PNG image
-- **Install Helper** — Sets up mod structure and embeds the telemetry script
-- **Parser** — Loads and validates build order definitions from JSON, and extracts each step's signals from its text
-- **Sound Player** — Plays the step and build order completion sounds with `afplay`
-- **Overlay API** — macOS overlay window management
+- **Window Geometry** — Detects the game window size on each platform
+- **XS Telemetry Reader** — Reads and parses telemetry snapshots from `.xsdat` files
+- **Hint Renderer** — Draws the current step and next moves
+- **Install Helper** — Sets up the mod and embeds the telemetry script
+- **Parser** — Loads build orders and extracts each step's signals
+- **Sound Player** — Plays the step and completion cues
+- **Overlay API** — Manages the macOS overlay window
 
 ### External Systems
 - **Age of Empires II** — The running game (read-only)
@@ -36,64 +36,19 @@ The architecture follows domain-driven design with three layers:
 - **User Profile** — Directory where the mod is installed
 
 ### Embedded Resources
-- **Build Orders** — 39 JSON definitions from AoEbuddy
-- **Step Icons** — 23 PNG images for step visualization (2 missing: Dock, Fortified Church; see `fixme.md`)
+- **Build Orders** — Build order definitions from AoEbuddy
+- **Step Icons** — PNG images for step visualization; gaps are tracked in `fixme.md`
 - **XS Telemetry Script** — Script executed by the game mod
 
 ## Data Flow
 
-### Training Session
+The train use case loads the build orders, waits for the telemetry file, opens
+the overlay, and follows the game state until the build order completes or the
+user cancels. The install use case finds the game and profile, writes the
+telemetry script and mod, and wraps the stock map. The dump use case reads the
+latest snapshot and prints it.
 
-```
-User runs: aoe2-trainer train <file>
-  ↓
-CLI routes to train use case
-  ↓
-Use case:
-  1. Loads build orders from embedded JSON
-  2. Waits for telemetry file to appear
-  3. Detects game window dimensions
-  4. Opens overlay window
-  ↓
-Main loop (runs until cancelled or build order complete):
-  1. XS reader reads latest snapshot from telemetry file
-  2. Game state is parsed (resources, villagers, age, techs, buildings)
-  3. Progression tracks current step based on state
-  4. Hint renderer draws current step + next moves
-  5. Overlay displays the hint image
-  ↓
-Exit: build order complete or user cancels (Ctrl+C)
-```
-
-### Installation
-
-```
-User runs: aoe2-trainer install
-  ↓
-CLI routes to install use case
-  ↓
-Use case:
-  1. Detects game install and profile paths (auto-detect or -flags)
-  2. Reads telemetry XS script from embedded resources
-  3. Creates mod structure in profile/mods/local/Trainer Telemetry
-  4. Wraps stock Arabia.rms with #includeXS directive
-  ↓
-Result: Trainer Telemetry mod appears in-game, ready to use
-```
-
-### Dumping State
-
-```
-User runs: aoe2-trainer dump <file>
-  ↓
-CLI routes to dump use case
-  ↓
-Use case:
-  1. Reads latest snapshot from telemetry file
-  2. Formats and prints: sequence, game time, age, resources, villagers, techs, buildings
-  ↓
-Output to stdout
-```
+The code is the source of truth for the order of calls within each use case.
 
 ## Component Diagram
 
@@ -106,9 +61,9 @@ graph TB
     end
 
     subgraph UseCase["Application Layer (Use Cases)"]
-        TrainUC["train use case<br/>(session.Run)"]
-        InstallUC["install use case<br/>(install.InstallMod)"]
-        DumpUC["dump use case<br/>(dump.DumpSnapshot)"]
+        TrainUC["train use case"]
+        InstallUC["install use case"]
+        DumpUC["dump use case"]
     end
 
     subgraph Domain["Domain Layer"]
@@ -134,8 +89,8 @@ graph TB
     end
 
     subgraph Embedded["Embedded Resources"]
-        BO_JSON["Build Orders<br/>(39 JSON files)"]
-        Icons["Step Icons<br/>(23 images)"]
+        BO_JSON["Build Orders<br/>(JSON)"]
+        Icons["Step Icons<br/>(PNG)"]
         XS_Script["XS Script<br/>(telemetry)"]
     end
 
@@ -191,7 +146,7 @@ graph TB
 2. **Immutable playbook** — Build order doesn't change during the session
 3. **Read-only observation** — Trainer observes the game but never controls it
 4. **Embedded self-contained** — No external build order files or resources needed after installation
-5. **Platform-specific adapters** — Window geometry detection (ScreenCaptureKit on macOS, X11 on Linux, Windows API on Windows) and overlay rendering (macOS only)
+5. **Platform-specific adapters** — Window geometry has per-platform implementations; the overlay is macOS-only
 
 ## References
 

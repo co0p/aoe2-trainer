@@ -18,6 +18,8 @@ Plain paths, in order. Records marked superseded are kept as history.
 - `0014-extensible-map-support.md` — Multi-map support via prepare-map command.
 - `0015-use-cases-and-cli-targets.md` — Use cases separated into their own packages.
 - `0016-string-constants-for-long-text.md` — Long text as constants for readability.
+- `0017-changelog-management.md` — Changelog management.
+- `0018-platform-specific-window-geometry.md` — Platform-specific window geometry detection.
 - `0019-xs-military-unit-telemetry.md` — XS telemetry for military units. Amends 0011.
 - `0020-signal-driven-progression.md` — Step progression on telemetry signals. Amends 0007, 0011.
 - `0021-step-signal-icons.md` — Step signal icons in the action strip. Amends 0004, 0010.

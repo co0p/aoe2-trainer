@@ -42,6 +42,12 @@ Guidance for AI agents working in this repository.
 - README is for users who want to use the tool. Keep it simple, action-oriented, and focused on the happy path.
 - Technical details, platform-specific requirements (unless they block users), and future work belong in ADRs or docs/, not README.
 
+## Detail level
+
+- Documents stay high level: describe intent, boundaries, and the shape of the system. The code is the source of truth for how it works.
+- Do not reproduce implementation in prose. Numbered walkthroughs of a loop, per-field behaviour, exact counts, and call sequences are too detailed; a short paragraph explaining the purpose is enough.
+- When a specific detail matters, state the rule and refer to the code or the relevant ADR instead of restating it.
+
 ## Git
 
 - Do not commit and push on your own. Only commit and push when explicitly asked by the user.

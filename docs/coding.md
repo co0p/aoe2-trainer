@@ -37,60 +37,44 @@ The metaphor sets the boundary between the domain and the game:
 
 ## Know the bounded contexts
 
-- Domain: `internal/domain/buildorder`, `internal/domain/progression`,
-  `internal/domain/gamestate`.
-- Application: `internal/application/extractor`, `internal/application/session`,
-  `internal/application/install`, and `cmd/aoe2-trainer`, `cmd/install`.
-- Adapters: `internal/adapters/pagefetch`, `internal/adapters/parser`,
-  `internal/adapters/jsonfile`, `internal/adapters/screencapture`,
-  `internal/adapters/hint`, `internal/adapters/overlay`,
-  `internal/adapters/xsdata`, and `internal/adapters/gamepath`.
-- `BuildOrder` is the aggregate root. `Step`, `VillagerSplit`, `Move`, and
-  `Target` are value objects.
+- Domain: build orders, progression, and game state. `BuildOrder` is the
+  aggregate root; `Step`, `VillagerSplit`, `Move`, and `Target` are value
+  objects.
+- Application: use cases that coordinate the domain and adapters.
+- Adapters: platform and I/O concerns such as parsing, telemetry, rendering,
+  installation, and window geometry.
 - `gamestate.State` is a read model of the live game, not a second playbook.
 - Keep adapter types out of the domain: no HTML nodes, PNG bytes, XS records, or
-  AppKit windows in `buildorder`, `progression`, or `gamestate`.
-- `jsonfile` is the repository for Build orders. `parser` is the
-  anti-corruption layer between aoebuddy HTML and the domain. `extractor` is the
-  application service that coordinates fetch, parse, and store.
+  AppKit windows in domain packages.
+- Keep the repository, the AoEbuddy anti-corruption layer, and the application
+  service that coordinates them separate.
 
 ## Add code only when the domain needs it
 
 - Write the caller first, then the helper. Do not add a type, interface, or
   cache because a future feature might want it.
-- Delete an abstraction when its replacement lands. `overlay.Show` was replaced
-  by `HintOverlay`, but both window adapters stayed alive. One is enough.
-- Do not store state that no policy reads. `gamestate.Tracker` held a mutex and
-  a cached `State` that no production path used.
+- Delete an abstraction when its replacement lands; keep one path.
+- Do not store state that no policy reads.
 - Add a repository method only when an application service calls it.
 
 ## Keep one path per domain operation
 
-- Put a shared domain policy in one helper. `needsAction` and
-  `buildOrderComplete` each compared villager splits. `splitMatches` is now the
-  single definition.
-- Handle an empty aggregate once. The step selector no longer checks for an
-  empty slice before returning `len(steps)-1`; the general case already covers
-  it.
-- Delete guards that cannot be reached. After rejecting `fits < 1`, the code no
-  longer needs to clamp `fits-1` to zero.
-- Keep build-tagged adapters in sync. Removing a function from the macOS file
-  also means removing its stub from the `!darwin` file.
+- Put a shared domain policy in one helper.
+- Handle an empty aggregate once.
+- Delete guards that cannot be reached.
+- Keep build-tagged adapters in sync.
 
 ## Reuse what is already there
 
 - Use the standard library or an existing dependency before writing a loop.
-  `xdraw.NearestNeighbor` replaces a hand-written nearest-neighbour scaler.
-- Do not shadow names from the predeclared identifiers. Calling a capacity
-  `max` hides the `max` builtin; name it for what it means, such as `fits`.
-- Hand-roll only the parts a dependency cannot express. The hint strip's panels
-  and the wrapped step text are drawn by hand because no library draws those shapes for us.
+- Do not shadow names from the predeclared identifiers.
+- Hand-roll only the parts a dependency cannot express. The hint strip and
+  wrapped step text are drawn by hand because no library draws those shapes for
+  us.
 
 ## Let the domain data shape the code
 
-- Use a slice when the order does not matter. The parser iterated a map of
-  resource field names to destinations; a slice states the fields in a fixed
-  order and avoids closure churn.
+- Use a slice when order matters and a map when it does not.
 - Use a small helper instead of repeating the same expression in every branch.
 - Prefer a named struct or table when a loop needs a name and a destination.
   Do not build anonymous flag combinations just to avoid one field.
